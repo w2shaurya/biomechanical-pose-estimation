@@ -1,0 +1,16 @@
+{
+  "best_offset_seconds": 0.0500000000000016,
+  "synchronization_fit_correlation": 0.983007612988972,
+  "fit_fraction": 0.3,
+  "fit_time_range_seconds": [
+    0.0,
+    3.8333333333333335
+  ],
+  "score_time_range_seconds": [
+    3.85,
+    12.75
+  ],
+  "fit_frame_count": 231,
+  "score_frame_count": 535,
+  "lab_extrapolation_used": false
+}

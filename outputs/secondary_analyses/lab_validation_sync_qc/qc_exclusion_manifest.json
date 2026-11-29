@@ -1,0 +1,844 @@
+{
+  "exclusion_rule": "Researcher-specified locked synchronization audit; fixed trial IDs, no outcome-based threshold or refitting",
+  "excluded_trials": [
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "angle_degrees": -45,
+      "saved_offset_seconds": -1.3399999999999994,
+      "candidate_fit_frame_count": 142,
+      "excluded": true,
+      "finite_overlapping_fit_pairs": 61
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "angle_degrees": 45,
+      "saved_offset_seconds": -1.3699999999999994,
+      "candidate_fit_frame_count": 142,
+      "excluded": true,
+      "finite_overlapping_fit_pairs": 59
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "angle_degrees": 70,
+      "saved_offset_seconds": -1.2999999999999994,
+      "candidate_fit_frame_count": 142,
+      "excluded": true,
+      "finite_overlapping_fit_pairs": 64
+    }
+  ],
+  "subject2_fitting_support": [
+    {
+      "subject": "subject2",
+      "camera": "Cam0",
+      "angle_degrees": -70,
+      "saved_offset_seconds": 0.030000000000002025,
+      "candidate_fit_frame_count": 142,
+      "excluded": false,
+      "finite_overlapping_fit_pairs": 142
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "angle_degrees": -45,
+      "saved_offset_seconds": -1.3399999999999994,
+      "candidate_fit_frame_count": 142,
+      "excluded": true,
+      "finite_overlapping_fit_pairs": 61
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam2",
+      "angle_degrees": 0,
+      "saved_offset_seconds": 0.06000000000000183,
+      "candidate_fit_frame_count": 142,
+      "excluded": false,
+      "finite_overlapping_fit_pairs": 142
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "angle_degrees": 45,
+      "saved_offset_seconds": -1.3699999999999994,
+      "candidate_fit_frame_count": 142,
+      "excluded": true,
+      "finite_overlapping_fit_pairs": 59
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "angle_degrees": 70,
+      "saved_offset_seconds": -1.2999999999999994,
+      "candidate_fit_frame_count": 142,
+      "excluded": true,
+      "finite_overlapping_fit_pairs": 64
+    }
+  ],
+  "synchronization_by_trial": [
+    {
+      "subject": "subject2",
+      "camera": "Cam0",
+      "angle_degrees": -70,
+      "saved_offset_seconds": 0.030000000000002025,
+      "candidate_fit_frame_count": 142,
+      "excluded": false,
+      "finite_overlapping_fit_pairs": 142
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "angle_degrees": -45,
+      "saved_offset_seconds": -1.3399999999999994,
+      "candidate_fit_frame_count": 142,
+      "excluded": true,
+      "finite_overlapping_fit_pairs": 61
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam2",
+      "angle_degrees": 0,
+      "saved_offset_seconds": 0.06000000000000183,
+      "candidate_fit_frame_count": 142,
+      "excluded": false,
+      "finite_overlapping_fit_pairs": 142
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "angle_degrees": 45,
+      "saved_offset_seconds": -1.3699999999999994,
+      "candidate_fit_frame_count": 142,
+      "excluded": true,
+      "finite_overlapping_fit_pairs": 59
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "angle_degrees": 70,
+      "saved_offset_seconds": -1.2999999999999994,
+      "candidate_fit_frame_count": 142,
+      "excluded": true,
+      "finite_overlapping_fit_pairs": 64
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam0",
+      "angle_degrees": -70,
+      "saved_offset_seconds": 0.3400000000000021,
+      "candidate_fit_frame_count": 210,
+      "excluded": false
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam1",
+      "angle_degrees": -45,
+      "saved_offset_seconds": 0.4800000000000022,
+      "candidate_fit_frame_count": 210,
+      "excluded": false
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam2",
+      "angle_degrees": 0,
+      "saved_offset_seconds": 0.45000000000000195,
+      "candidate_fit_frame_count": 210,
+      "excluded": false
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam3",
+      "angle_degrees": 45,
+      "saved_offset_seconds": 0.40000000000000213,
+      "candidate_fit_frame_count": 210,
+      "excluded": false
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam4",
+      "angle_degrees": 70,
+      "saved_offset_seconds": 0.2500000000000018,
+      "candidate_fit_frame_count": 210,
+      "excluded": false
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam0",
+      "angle_degrees": -70,
+      "saved_offset_seconds": 0.12000000000000188,
+      "candidate_fit_frame_count": 240,
+      "excluded": false
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam1",
+      "angle_degrees": -45,
+      "saved_offset_seconds": 0.07000000000000206,
+      "candidate_fit_frame_count": 240,
+      "excluded": false
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam2",
+      "angle_degrees": 0,
+      "saved_offset_seconds": 0.04000000000000181,
+      "candidate_fit_frame_count": 240,
+      "excluded": false
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam3",
+      "angle_degrees": 45,
+      "saved_offset_seconds": 0.20000000000000195,
+      "candidate_fit_frame_count": 240,
+      "excluded": false
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam4",
+      "angle_degrees": 70,
+      "saved_offset_seconds": 0.1400000000000019,
+      "candidate_fit_frame_count": 240,
+      "excluded": false
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam0",
+      "angle_degrees": -70,
+      "saved_offset_seconds": 0.07000000000000206,
+      "candidate_fit_frame_count": 290,
+      "excluded": false
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam1",
+      "angle_degrees": -45,
+      "saved_offset_seconds": 0.10000000000000187,
+      "candidate_fit_frame_count": 290,
+      "excluded": false
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam2",
+      "angle_degrees": 0,
+      "saved_offset_seconds": 0.16000000000000192,
+      "candidate_fit_frame_count": 290,
+      "excluded": false
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam3",
+      "angle_degrees": 45,
+      "saved_offset_seconds": 0.16000000000000192,
+      "candidate_fit_frame_count": 290,
+      "excluded": false
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam4",
+      "angle_degrees": 70,
+      "saved_offset_seconds": 0.12000000000000188,
+      "candidate_fit_frame_count": 290,
+      "excluded": false
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam0",
+      "angle_degrees": -70,
+      "saved_offset_seconds": -0.02999999999999825,
+      "candidate_fit_frame_count": 231,
+      "excluded": false
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam1",
+      "angle_degrees": -45,
+      "saved_offset_seconds": 0.0500000000000016,
+      "candidate_fit_frame_count": 231,
+      "excluded": false
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam2",
+      "angle_degrees": 0,
+      "saved_offset_seconds": -0.14999999999999836,
+      "candidate_fit_frame_count": 231,
+      "excluded": false
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam3",
+      "angle_degrees": 45,
+      "saved_offset_seconds": -0.03999999999999826,
+      "candidate_fit_frame_count": 231,
+      "excluded": false
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam4",
+      "angle_degrees": 70,
+      "saved_offset_seconds": -0.11999999999999833,
+      "candidate_fit_frame_count": 231,
+      "excluded": false
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam0",
+      "angle_degrees": -70,
+      "saved_offset_seconds": -0.04999999999999827,
+      "candidate_fit_frame_count": 237,
+      "excluded": false
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam1",
+      "angle_degrees": -45,
+      "saved_offset_seconds": 0.030000000000002025,
+      "candidate_fit_frame_count": 237,
+      "excluded": false
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam2",
+      "angle_degrees": 0,
+      "saved_offset_seconds": -0.12999999999999834,
+      "candidate_fit_frame_count": 237,
+      "excluded": false
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam3",
+      "angle_degrees": 45,
+      "saved_offset_seconds": -0.09999999999999831,
+      "candidate_fit_frame_count": 237,
+      "excluded": false
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam4",
+      "angle_degrees": 70,
+      "saved_offset_seconds": 0.020000000000001794,
+      "candidate_fit_frame_count": 237,
+      "excluded": false
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam0",
+      "angle_degrees": -70,
+      "saved_offset_seconds": -0.11999999999999833,
+      "candidate_fit_frame_count": 234,
+      "excluded": false
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam1",
+      "angle_degrees": -45,
+      "saved_offset_seconds": 0.06000000000000183,
+      "candidate_fit_frame_count": 234,
+      "excluded": false
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam2",
+      "angle_degrees": 0,
+      "saved_offset_seconds": 0.04000000000000181,
+      "candidate_fit_frame_count": 234,
+      "excluded": false
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam3",
+      "angle_degrees": 45,
+      "saved_offset_seconds": -0.04999999999999827,
+      "candidate_fit_frame_count": 234,
+      "excluded": false
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam4",
+      "angle_degrees": 70,
+      "saved_offset_seconds": -0.06999999999999829,
+      "candidate_fit_frame_count": 234,
+      "excluded": false
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam0",
+      "angle_degrees": -70,
+      "saved_offset_seconds": -0.06999999999999829,
+      "candidate_fit_frame_count": 232,
+      "excluded": false
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam1",
+      "angle_degrees": -45,
+      "saved_offset_seconds": 0.020000000000001794,
+      "candidate_fit_frame_count": 232,
+      "excluded": false
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam2",
+      "angle_degrees": 0,
+      "saved_offset_seconds": -0.04999999999999827,
+      "candidate_fit_frame_count": 232,
+      "excluded": false
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam3",
+      "angle_degrees": 45,
+      "saved_offset_seconds": -0.06999999999999829,
+      "candidate_fit_frame_count": 232,
+      "excluded": false
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam4",
+      "angle_degrees": 70,
+      "saved_offset_seconds": -0.06999999999999829,
+      "candidate_fit_frame_count": 232,
+      "excluded": false
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam0",
+      "angle_degrees": -70,
+      "saved_offset_seconds": 0.010000000000001563,
+      "candidate_fit_frame_count": 240,
+      "excluded": false
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam1",
+      "angle_degrees": -45,
+      "saved_offset_seconds": 0.10000000000000187,
+      "candidate_fit_frame_count": 240,
+      "excluded": false
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam2",
+      "angle_degrees": 0,
+      "saved_offset_seconds": 0.12000000000000188,
+      "candidate_fit_frame_count": 240,
+      "excluded": false
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam3",
+      "angle_degrees": 45,
+      "saved_offset_seconds": 0.1700000000000017,
+      "candidate_fit_frame_count": 240,
+      "excluded": false
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam4",
+      "angle_degrees": 70,
+      "saved_offset_seconds": 0.16000000000000192,
+      "candidate_fit_frame_count": 240,
+      "excluded": false
+    }
+  ],
+  "inter_camera_offset_spans": [
+    {
+      "subject": "subject2",
+      "offset_span_seconds": 1.4300000000000013
+    },
+    {
+      "subject": "subject3",
+      "offset_span_seconds": 0.23000000000000043
+    },
+    {
+      "subject": "subject4",
+      "offset_span_seconds": 0.16000000000000014
+    },
+    {
+      "subject": "subject5",
+      "offset_span_seconds": 0.08999999999999986
+    },
+    {
+      "subject": "subject7",
+      "offset_span_seconds": 0.19999999999999996
+    },
+    {
+      "subject": "subject8",
+      "offset_span_seconds": 0.16000000000000036
+    },
+    {
+      "subject": "subject9",
+      "offset_span_seconds": 0.18000000000000016
+    },
+    {
+      "subject": "subject10",
+      "offset_span_seconds": 0.09000000000000008
+    },
+    {
+      "subject": "subject11",
+      "offset_span_seconds": 0.16000000000000014
+    }
+  ],
+  "other_subject_span_range_seconds": [
+    0.08999999999999986,
+    0.23000000000000043
+  ],
+  "retained_trials": [
+    {
+      "subject": "subject2",
+      "camera": "Cam0"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam2"
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam0"
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam1"
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam2"
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam3"
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam4"
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam0"
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam1"
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam2"
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam3"
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam4"
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam0"
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam1"
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam2"
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam3"
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam4"
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam0"
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam1"
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam2"
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam3"
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam4"
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam0"
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam1"
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam2"
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam3"
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam4"
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam0"
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam1"
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam2"
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam3"
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam4"
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam0"
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam1"
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam2"
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam3"
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam4"
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam0"
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam1"
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam2"
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam3"
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam4"
+    }
+  ],
+  "complete_subjects": [
+    "subject3",
+    "subject4",
+    "subject5",
+    "subject7",
+    "subject8",
+    "subject9",
+    "subject10",
+    "subject11"
+  ],
+  "camera_denominators": {
+    "Cam0": 9,
+    "Cam1": 8,
+    "Cam2": 9,
+    "Cam3": 8,
+    "Cam4": 8
+  },
+  "denominators": {
+    "unfiltered_45": {
+      "subject_count": 9,
+      "trial_count": 45,
+      "continuous": {
+        "right_knee": {
+          "total_paired_frames": 23847,
+          "min_frames_per_trial": 329,
+          "max_frames_per_trial": 675
+        },
+        "left_knee": {
+          "total_paired_frames": 23847,
+          "min_frames_per_trial": 329,
+          "max_frames_per_trial": 675
+        },
+        "right_hip": {
+          "total_paired_frames": 23847,
+          "min_frames_per_trial": 329,
+          "max_frames_per_trial": 675
+        },
+        "left_hip": {
+          "total_paired_frames": 23847,
+          "min_frames_per_trial": 329,
+          "max_frames_per_trial": 675
+        },
+        "trunk_inclination": {
+          "total_paired_frames": 23847,
+          "min_frames_per_trial": 329,
+          "max_frames_per_trial": 675
+        }
+      },
+      "matched_repetition_view_pairs": 140,
+      "joint_peak_repetition_counts": {
+        "right_knee": 140,
+        "left_knee": 140,
+        "right_hip": 140,
+        "left_hip": 140
+      },
+      "excluded_lab_bottom_detection_count": 2,
+      "excluded_lab_bottom_detections": [
+        {
+          "subject": "subject8",
+          "camera": "Cam2",
+          "trough_index": 15,
+          "reason": "no pre-descent upright extension peak"
+        },
+        {
+          "subject": "subject8",
+          "camera": "Cam3",
+          "trough_index": 14,
+          "reason": "no pre-descent upright extension peak"
+        }
+      ],
+      "supplementary_lumbar_paired_frames": 23847
+    },
+    "complete_5view_n8": {
+      "subject_count": 8,
+      "trial_count": 40,
+      "continuous": {
+        "right_knee": {
+          "total_paired_frames": 22202,
+          "min_frames_per_trial": 471,
+          "max_frames_per_trial": 675
+        },
+        "left_knee": {
+          "total_paired_frames": 22202,
+          "min_frames_per_trial": 471,
+          "max_frames_per_trial": 675
+        },
+        "right_hip": {
+          "total_paired_frames": 22202,
+          "min_frames_per_trial": 471,
+          "max_frames_per_trial": 675
+        },
+        "left_hip": {
+          "total_paired_frames": 22202,
+          "min_frames_per_trial": 471,
+          "max_frames_per_trial": 675
+        },
+        "trunk_inclination": {
+          "total_paired_frames": 22202,
+          "min_frames_per_trial": 471,
+          "max_frames_per_trial": 675
+        }
+      },
+      "matched_repetition_view_pairs": 125,
+      "joint_peak_repetition_counts": {
+        "right_knee": 125,
+        "left_knee": 125,
+        "right_hip": 125,
+        "left_hip": 125
+      },
+      "excluded_lab_bottom_detection_count": 2,
+      "excluded_lab_bottom_detections": [
+        {
+          "subject": "subject8",
+          "camera": "Cam2",
+          "trough_index": 15,
+          "reason": "no pre-descent upright extension peak"
+        },
+        {
+          "subject": "subject8",
+          "camera": "Cam3",
+          "trough_index": 14,
+          "reason": "no pre-descent upright extension peak"
+        }
+      ],
+      "supplementary_lumbar_paired_frames": 22202
+    },
+    "camera_balanced_42": {
+      "subject_count": 9,
+      "trial_count": 42,
+      "continuous": {
+        "right_knee": {
+          "total_paired_frames": 22860,
+          "min_frames_per_trial": 329,
+          "max_frames_per_trial": 675
+        },
+        "left_knee": {
+          "total_paired_frames": 22860,
+          "min_frames_per_trial": 329,
+          "max_frames_per_trial": 675
+        },
+        "right_hip": {
+          "total_paired_frames": 22860,
+          "min_frames_per_trial": 329,
+          "max_frames_per_trial": 675
+        },
+        "left_hip": {
+          "total_paired_frames": 22860,
+          "min_frames_per_trial": 329,
+          "max_frames_per_trial": 675
+        },
+        "trunk_inclination": {
+          "total_paired_frames": 22860,
+          "min_frames_per_trial": 329,
+          "max_frames_per_trial": 675
+        }
+      },
+      "matched_repetition_view_pairs": 131,
+      "joint_peak_repetition_counts": {
+        "right_knee": 131,
+        "left_knee": 131,
+        "right_hip": 131,
+        "left_hip": 131
+      },
+      "excluded_lab_bottom_detection_count": 2,
+      "excluded_lab_bottom_detections": [
+        {
+          "subject": "subject8",
+          "camera": "Cam2",
+          "trough_index": 15,
+          "reason": "no pre-descent upright extension peak"
+        },
+        {
+          "subject": "subject8",
+          "camera": "Cam3",
+          "trough_index": 14,
+          "reason": "no pre-descent upright extension peak"
+        }
+      ],
+      "supplementary_lumbar_paired_frames": 22860
+    }
+  },
+  "notes": [
+    "Candidate fitting frames and finite overlapping fitting pairs are distinct counts.",
+    "Signed camera angles are researcher-supplied. No source acquisition-video contents are opened.",
+    "The original locked 45-trial analysis and its artifacts remain intact."
+  ]
+}

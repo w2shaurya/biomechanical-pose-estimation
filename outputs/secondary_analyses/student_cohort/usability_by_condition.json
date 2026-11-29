@@ -1,0 +1,6333 @@
+{
+  "schema_version": 1,
+  "analysis": "usability_by_condition",
+  "conditions": [
+    {
+      "condition": "Base1",
+      "expected_recordings": 21,
+      "present_recordings": 21,
+      "missing_recordings": 0,
+      "missing_participants": [],
+      "recordings_2_reps": 21,
+      "recordings_1_rep": 0,
+      "recordings_0_reps": 0,
+      "accepted_repetitions": 42,
+      "expected_repetitions": 42,
+      "repetition_usability_percent": 100.0,
+      "present_repetition_usability_percent": 100.0,
+      "usable_recording_percent": 100.0,
+      "review_recordings": 0,
+      "review_participants": [],
+      "rejection_reason_counts": {},
+      "review_message_counts": {},
+      "anchor_method_counts": {
+        "standard_pre_descent_plateau": 42
+      }
+    },
+    {
+      "condition": "Base2",
+      "expected_recordings": 21,
+      "present_recordings": 21,
+      "missing_recordings": 0,
+      "missing_participants": [],
+      "recordings_2_reps": 20,
+      "recordings_1_rep": 0,
+      "recordings_0_reps": 1,
+      "accepted_repetitions": 40,
+      "expected_repetitions": 42,
+      "repetition_usability_percent": 95.23809523809524,
+      "present_repetition_usability_percent": 95.23809523809524,
+      "usable_recording_percent": 95.23809523809524,
+      "review_recordings": 1,
+      "review_participants": [
+        "participant9"
+      ],
+      "rejection_reason_counts": {
+        "no_return_to_upright_plateau": 2,
+        "no_pre_descent_upright_plateau": 2
+      },
+      "review_message_counts": {
+        "0 of 2 expected repetitions accepted": 1
+      },
+      "anchor_method_counts": {
+        "standard_pre_descent_plateau": 42
+      }
+    },
+    {
+      "condition": "Base3",
+      "expected_recordings": 21,
+      "present_recordings": 21,
+      "missing_recordings": 0,
+      "missing_participants": [],
+      "recordings_2_reps": 21,
+      "recordings_1_rep": 0,
+      "recordings_0_reps": 0,
+      "accepted_repetitions": 42,
+      "expected_repetitions": 42,
+      "repetition_usability_percent": 100.0,
+      "present_repetition_usability_percent": 100.0,
+      "usable_recording_percent": 100.0,
+      "review_recordings": 0,
+      "review_participants": [],
+      "rejection_reason_counts": {},
+      "review_message_counts": {},
+      "anchor_method_counts": {
+        "standard_pre_descent_plateau": 42
+      }
+    },
+    {
+      "condition": "Base4",
+      "expected_recordings": 21,
+      "present_recordings": 21,
+      "missing_recordings": 0,
+      "missing_participants": [],
+      "recordings_2_reps": 21,
+      "recordings_1_rep": 0,
+      "recordings_0_reps": 0,
+      "accepted_repetitions": 42,
+      "expected_repetitions": 42,
+      "repetition_usability_percent": 100.0,
+      "present_repetition_usability_percent": 100.0,
+      "usable_recording_percent": 100.0,
+      "review_recordings": 0,
+      "review_participants": [],
+      "rejection_reason_counts": {},
+      "review_message_counts": {},
+      "anchor_method_counts": {
+        "standard_pre_descent_plateau": 42
+      }
+    },
+    {
+      "condition": "Base5",
+      "expected_recordings": 21,
+      "present_recordings": 19,
+      "missing_recordings": 2,
+      "missing_participants": [
+        "participant8",
+        "participant9"
+      ],
+      "recordings_2_reps": 19,
+      "recordings_1_rep": 0,
+      "recordings_0_reps": 0,
+      "accepted_repetitions": 38,
+      "expected_repetitions": 42,
+      "repetition_usability_percent": 90.47619047619048,
+      "present_repetition_usability_percent": 100.0,
+      "usable_recording_percent": 90.47619047619048,
+      "review_recordings": 1,
+      "review_participants": [
+        "participant2"
+      ],
+      "rejection_reason_counts": {},
+      "review_message_counts": {
+        "first repetition uses a short pre-descent upright anchor": 1
+      },
+      "anchor_method_counts": {
+        "standard_pre_descent_plateau": 37,
+        "short_pre_descent_plateau": 1
+      }
+    },
+    {
+      "condition": "Base6",
+      "expected_recordings": 21,
+      "present_recordings": 19,
+      "missing_recordings": 2,
+      "missing_participants": [
+        "participant8",
+        "participant9"
+      ],
+      "recordings_2_reps": 19,
+      "recordings_1_rep": 0,
+      "recordings_0_reps": 0,
+      "accepted_repetitions": 38,
+      "expected_repetitions": 42,
+      "repetition_usability_percent": 90.47619047619048,
+      "present_repetition_usability_percent": 100.0,
+      "usable_recording_percent": 90.47619047619048,
+      "review_recordings": 0,
+      "review_participants": [],
+      "rejection_reason_counts": {},
+      "review_message_counts": {},
+      "anchor_method_counts": {
+        "standard_pre_descent_plateau": 38
+      }
+    },
+    {
+      "condition": "Lighting1",
+      "expected_recordings": 21,
+      "present_recordings": 21,
+      "missing_recordings": 0,
+      "missing_participants": [],
+      "recordings_2_reps": 21,
+      "recordings_1_rep": 0,
+      "recordings_0_reps": 0,
+      "accepted_repetitions": 42,
+      "expected_repetitions": 42,
+      "repetition_usability_percent": 100.0,
+      "present_repetition_usability_percent": 100.0,
+      "usable_recording_percent": 100.0,
+      "review_recordings": 0,
+      "review_participants": [],
+      "rejection_reason_counts": {},
+      "review_message_counts": {},
+      "anchor_method_counts": {
+        "standard_pre_descent_plateau": 42
+      }
+    },
+    {
+      "condition": "Lighting2",
+      "expected_recordings": 21,
+      "present_recordings": 21,
+      "missing_recordings": 0,
+      "missing_participants": [],
+      "recordings_2_reps": 19,
+      "recordings_1_rep": 2,
+      "recordings_0_reps": 0,
+      "accepted_repetitions": 40,
+      "expected_repetitions": 42,
+      "repetition_usability_percent": 95.23809523809524,
+      "present_repetition_usability_percent": 95.23809523809524,
+      "usable_recording_percent": 100.0,
+      "review_recordings": 2,
+      "review_participants": [
+        "participant5",
+        "participant17"
+      ],
+      "rejection_reason_counts": {
+        "insufficient_knee_excursion": 1,
+        "no_pre_descent_upright_plateau": 1
+      },
+      "review_message_counts": {
+        "1 of 2 expected repetitions accepted": 2
+      },
+      "anchor_method_counts": {
+        "standard_pre_descent_plateau": 41
+      }
+    },
+    {
+      "condition": "Height1",
+      "expected_recordings": 21,
+      "present_recordings": 21,
+      "missing_recordings": 0,
+      "missing_participants": [],
+      "recordings_2_reps": 21,
+      "recordings_1_rep": 0,
+      "recordings_0_reps": 0,
+      "accepted_repetitions": 42,
+      "expected_repetitions": 42,
+      "repetition_usability_percent": 100.0,
+      "present_repetition_usability_percent": 100.0,
+      "usable_recording_percent": 100.0,
+      "review_recordings": 0,
+      "review_participants": [],
+      "rejection_reason_counts": {},
+      "review_message_counts": {},
+      "anchor_method_counts": {
+        "standard_pre_descent_plateau": 42
+      }
+    },
+    {
+      "condition": "Height2",
+      "expected_recordings": 21,
+      "present_recordings": 21,
+      "missing_recordings": 0,
+      "missing_participants": [],
+      "recordings_2_reps": 20,
+      "recordings_1_rep": 1,
+      "recordings_0_reps": 0,
+      "accepted_repetitions": 41,
+      "expected_repetitions": 42,
+      "repetition_usability_percent": 97.61904761904762,
+      "present_repetition_usability_percent": 97.61904761904762,
+      "usable_recording_percent": 100.0,
+      "review_recordings": 1,
+      "review_participants": [
+        "participant5"
+      ],
+      "rejection_reason_counts": {
+        "insufficient_knee_excursion": 2,
+        "insufficient_hip_descent": 1
+      },
+      "review_message_counts": {
+        "1 of 2 expected repetitions accepted": 1
+      },
+      "anchor_method_counts": {
+        "standard_pre_descent_plateau": 43
+      }
+    },
+    {
+      "condition": "Baggy",
+      "expected_recordings": 21,
+      "present_recordings": 21,
+      "missing_recordings": 0,
+      "missing_participants": [],
+      "recordings_2_reps": 20,
+      "recordings_1_rep": 0,
+      "recordings_0_reps": 1,
+      "accepted_repetitions": 40,
+      "expected_repetitions": 42,
+      "repetition_usability_percent": 95.23809523809524,
+      "present_repetition_usability_percent": 95.23809523809524,
+      "usable_recording_percent": 95.23809523809524,
+      "review_recordings": 1,
+      "review_participants": [
+        "participant19"
+      ],
+      "rejection_reason_counts": {
+        "insufficient_knee_excursion": 1
+      },
+      "review_message_counts": {
+        "0 of 2 expected repetitions accepted": 1
+      },
+      "anchor_method_counts": {
+        "standard_pre_descent_plateau": 41
+      }
+    },
+    {
+      "condition": "Distance1",
+      "expected_recordings": 21,
+      "present_recordings": 21,
+      "missing_recordings": 0,
+      "missing_participants": [],
+      "recordings_2_reps": 21,
+      "recordings_1_rep": 0,
+      "recordings_0_reps": 0,
+      "accepted_repetitions": 42,
+      "expected_repetitions": 42,
+      "repetition_usability_percent": 100.0,
+      "present_repetition_usability_percent": 100.0,
+      "usable_recording_percent": 100.0,
+      "review_recordings": 0,
+      "review_participants": [],
+      "rejection_reason_counts": {},
+      "review_message_counts": {},
+      "anchor_method_counts": {
+        "standard_pre_descent_plateau": 42
+      }
+    },
+    {
+      "condition": "Distance2",
+      "expected_recordings": 21,
+      "present_recordings": 21,
+      "missing_recordings": 0,
+      "missing_participants": [],
+      "recordings_2_reps": 20,
+      "recordings_1_rep": 1,
+      "recordings_0_reps": 0,
+      "accepted_repetitions": 41,
+      "expected_repetitions": 42,
+      "repetition_usability_percent": 97.61904761904762,
+      "present_repetition_usability_percent": 97.61904761904762,
+      "usable_recording_percent": 100.0,
+      "review_recordings": 1,
+      "review_participants": [
+        "participant3"
+      ],
+      "rejection_reason_counts": {
+        "no_pre_descent_upright_plateau": 1
+      },
+      "review_message_counts": {
+        "1 of 2 expected repetitions accepted": 1
+      },
+      "anchor_method_counts": {
+        "standard_pre_descent_plateau": 41
+      }
+    }
+  ],
+  "recordings": [
+    {
+      "participant": "participant1",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 42,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 115,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant2",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 81,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 141,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant3",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 49,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 107,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant4",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 77,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 141,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant5",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 49,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 98,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant6",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 53,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 124,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant7",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 54,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 119,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant8",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 40,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 100,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant9",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 34,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 118,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant10",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 52,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 142,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant11",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 54,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 147,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant12",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 57,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 133,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant13",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 65,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 139,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant14",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 45,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 116,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant15",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 37,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 129,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant16",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 49,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 132,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant17",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 51,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 127,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant18",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 45,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 123,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant19",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 46,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 109,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant20",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 104,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant21",
+      "condition": "Base1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 31,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 99,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant1",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 47,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 116,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant2",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 68,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 125,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant3",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 33,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 103,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant4",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 51,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 101,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant5",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 51,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 104,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant6",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 32,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 95,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant7",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 54,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 119,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant8",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 31,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 94,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant9",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 0,
+      "review_flag": true,
+      "review_reasons": [
+        "0 of 2 expected repetitions accepted"
+      ],
+      "candidates": [
+        {
+          "peak_frame": 35,
+          "accepted": false,
+          "reasons": [
+            "no_return_to_upright_plateau"
+          ],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 62,
+          "accepted": false,
+          "reasons": [
+            "no_pre_descent_upright_plateau"
+          ]
+        },
+        {
+          "peak_frame": 122,
+          "accepted": false,
+          "reasons": [
+            "no_return_to_upright_plateau"
+          ],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 145,
+          "accepted": false,
+          "reasons": [
+            "no_pre_descent_upright_plateau"
+          ]
+        }
+      ]
+    },
+    {
+      "participant": "participant10",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 145,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant11",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 46,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 139,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant12",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 110,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant13",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 33,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 107,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant14",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 52,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 126,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant15",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 57,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 144,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant16",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 50,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 124,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant17",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 45,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 129,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant18",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 31,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 126,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant19",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 42,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 110,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant20",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 36,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 99,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant21",
+      "condition": "Base2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 32,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 102,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant1",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 45,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 116,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant2",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 43,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 89,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant3",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 42,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 113,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant4",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 44,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 88,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant5",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 68,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 125,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant6",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 39,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 117,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant7",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 54,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 120,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant8",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 43,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 101,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant9",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 36,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 113,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant10",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 44,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 135,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant11",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 58,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 158,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant12",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 34,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 102,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant13",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 43,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 114,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant14",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 53,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 126,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant15",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 52,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 146,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant16",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 34,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 112,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant17",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 48,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 150,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant18",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 53,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 127,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant19",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 51,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 116,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant20",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 39,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 99,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant21",
+      "condition": "Base3",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 34,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 105,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant1",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 54,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 121,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant2",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 47,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 101,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant3",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 101,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant4",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 42,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 84,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant5",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 39,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 86,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant6",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 44,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 112,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant7",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 54,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 117,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant8",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 33,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 93,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant9",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 53,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 144,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant10",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 53,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 147,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant11",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 47,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 133,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant12",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 112,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant13",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 46,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 117,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant14",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 45,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 112,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant15",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 58,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 164,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant16",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 49,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 114,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant17",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 48,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 113,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant18",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 48,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 116,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant19",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 40,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 100,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant20",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 33,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 96,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant21",
+      "condition": "Base4",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 31,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 85,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant1",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 35,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 102,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant2",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": true,
+      "review_reasons": [
+        "first repetition uses a short pre-descent upright anchor"
+      ],
+      "candidates": [
+        {
+          "peak_frame": 32,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "short_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 85,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant3",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 36,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 96,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant4",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 47,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 89,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant5",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 43,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 91,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant6",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 38,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 112,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant7",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 40,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 102,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant8",
+      "condition": "Base5",
+      "status": "missing",
+      "accepted_repetitions": null,
+      "review_flag": true
+    },
+    {
+      "participant": "participant9",
+      "condition": "Base5",
+      "status": "missing",
+      "accepted_repetitions": null,
+      "review_flag": true
+    },
+    {
+      "participant": "participant10",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 57,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 141,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant11",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 38,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 127,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant12",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 40,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 110,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant13",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 45,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 120,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant14",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 48,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 118,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant15",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 56,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 161,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant16",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 43,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 107,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant17",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 43,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 118,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant18",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 44,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 115,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant19",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 40,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 101,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant20",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 38,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 101,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant21",
+      "condition": "Base5",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 34,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 87,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant1",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 40,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 117,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant2",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 44,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 103,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant3",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 34,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 101,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant4",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 31,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 73,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant5",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 38,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 89,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant6",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 33,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 104,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant7",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 104,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant8",
+      "condition": "Base6",
+      "status": "missing",
+      "accepted_repetitions": null,
+      "review_flag": true
+    },
+    {
+      "participant": "participant9",
+      "condition": "Base6",
+      "status": "missing",
+      "accepted_repetitions": null,
+      "review_flag": true
+    },
+    {
+      "participant": "participant10",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 46,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 145,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant11",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 45,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 123,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant12",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 40,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 105,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant13",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 55,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 135,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant14",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 50,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 117,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant15",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 62,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 160,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant16",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 38,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 101,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant17",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 40,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 105,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant18",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 55,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 127,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant19",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 42,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 107,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant20",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 33,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 92,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant21",
+      "condition": "Base6",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 36,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 90,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant1",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 61,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 144,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant2",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 57,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 114,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant3",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 30,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 94,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant4",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 52,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 95,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant5",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 56,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 108,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant6",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 56,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 125,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant7",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 53,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 119,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant8",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 44,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 104,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant9",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 52,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 139,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant10",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 53,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 142,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant11",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 139,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant12",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 47,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 116,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant13",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 56,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 128,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant14",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 58,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 139,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant15",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 57,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 147,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant16",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 47,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 122,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant17",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 43,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 127,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant18",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 53,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 126,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant19",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 44,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 112,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant20",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 39,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 100,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant21",
+      "condition": "Lighting1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 47,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 100,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant1",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 61,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 142,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant2",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 55,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 115,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant3",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 107,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant4",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 44,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 94,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant5",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 1,
+      "review_flag": true,
+      "review_reasons": [
+        "1 of 2 expected repetitions accepted"
+      ],
+      "candidates": [
+        {
+          "peak_frame": 52,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 106,
+          "accepted": false,
+          "reasons": [
+            "insufficient_knee_excursion"
+          ],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant6",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 50,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 121,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant7",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 48,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 119,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant8",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 101,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant9",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 56,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 147,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant10",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 57,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 157,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant11",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 43,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 132,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant12",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 52,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 123,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant13",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 62,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 139,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant14",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 45,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 112,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant15",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 58,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 155,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant16",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 44,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 109,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant17",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 1,
+      "review_flag": true,
+      "review_reasons": [
+        "1 of 2 expected repetitions accepted"
+      ],
+      "candidates": [
+        {
+          "peak_frame": 37,
+          "accepted": false,
+          "reasons": [
+            "no_pre_descent_upright_plateau"
+          ]
+        },
+        {
+          "peak_frame": 110,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant18",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 49,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 118,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant19",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 44,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 105,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant20",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 35,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 100,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant21",
+      "condition": "Lighting2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 45,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 105,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant1",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 46,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 112,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant2",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 62,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 119,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant3",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 35,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 93,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant4",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 52,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 96,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant5",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 43,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 88,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant6",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 24,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 96,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant7",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 50,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 117,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant8",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 33,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 89,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant9",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 55,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 140,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant10",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 53,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 152,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant11",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 55,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 132,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant12",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 52,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 116,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant13",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 52,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 128,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant14",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 52,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 115,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant15",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 54,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 150,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant16",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 44,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 110,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant17",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 105,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant18",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 35,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 103,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant19",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 44,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 110,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant20",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 44,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 102,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant21",
+      "condition": "Height1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 31,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 86,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant1",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 27,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 102,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant2",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 46,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 115,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant3",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 23,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 81,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant4",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 30,
+          "accepted": false,
+          "reasons": [
+            "insufficient_knee_excursion",
+            "insufficient_hip_descent"
+          ],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 69,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 111,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant5",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 1,
+      "review_flag": true,
+      "review_reasons": [
+        "1 of 2 expected repetitions accepted"
+      ],
+      "candidates": [
+        {
+          "peak_frame": 45,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 100,
+          "accepted": false,
+          "reasons": [
+            "insufficient_knee_excursion"
+          ],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant6",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 33,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 98,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant7",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 51,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 121,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant8",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 99,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant9",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 53,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 136,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant10",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 55,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 170,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant11",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 61,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 128,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant12",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 32,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 95,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant13",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 68,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 140,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant14",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 73,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 129,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant15",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 57,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 155,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant16",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 36,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 109,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant17",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 42,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 100,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant18",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 44,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 109,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant19",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 45,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 110,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant20",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 26,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 88,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant21",
+      "condition": "Height2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 32,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 90,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant1",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 51,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 114,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant2",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 48,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 99,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant3",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 26,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 84,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant4",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 43,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 88,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant5",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 28,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 72,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant6",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 45,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 113,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant7",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 56,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 119,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant8",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 39,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 91,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant9",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 58,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 155,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant10",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 52,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 157,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant11",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 45,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 119,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant12",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 48,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 114,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant13",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 46,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 129,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant14",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 120,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant15",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 54,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 158,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant16",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 34,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 97,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant17",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 37,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 97,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant18",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 53,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 121,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant19",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 0,
+      "review_flag": true,
+      "review_reasons": [
+        "0 of 2 expected repetitions accepted"
+      ],
+      "candidates": [
+        {
+          "peak_frame": 111,
+          "accepted": false,
+          "reasons": [
+            "insufficient_knee_excursion"
+          ],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant20",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 33,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 92,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant21",
+      "condition": "Baggy",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 39,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 89,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant1",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 39,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 107,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant2",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 33,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 96,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant3",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 40,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 98,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant4",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 60,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 95,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant5",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 42,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 88,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant6",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 36,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 102,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant7",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 43,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 104,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant8",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 46,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 105,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant9",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 54,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 146,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant10",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 58,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 163,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant11",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 45,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 128,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant12",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 39,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 100,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant13",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 58,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 132,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant14",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 47,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 121,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant15",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 61,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 153,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant16",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 118,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant17",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 102,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant18",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 55,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 129,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant19",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 37,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 105,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant20",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 32,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 90,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant21",
+      "condition": "Distance1",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 33,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 91,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant1",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 66,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 137,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant2",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 47,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 98,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant3",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 1,
+      "review_flag": true,
+      "review_reasons": [
+        "1 of 2 expected repetitions accepted"
+      ],
+      "candidates": [
+        {
+          "peak_frame": 25,
+          "accepted": false,
+          "reasons": [
+            "no_pre_descent_upright_plateau"
+          ]
+        },
+        {
+          "peak_frame": 90,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant4",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 88,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant5",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 48,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 95,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant6",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 39,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 107,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant7",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 56,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 124,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant8",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 30,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 94,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant9",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 59,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 159,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant10",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 54,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 153,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant11",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 32,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 130,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant12",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 49,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 110,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant13",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 56,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 138,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant14",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 52,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 124,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant15",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 60,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 170,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant16",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 109,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant17",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 106,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant18",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 54,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 121,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant19",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 41,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 113,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant20",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 39,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 103,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    },
+    {
+      "participant": "participant21",
+      "condition": "Distance2",
+      "status": "present",
+      "accepted_repetitions": 2,
+      "review_flag": false,
+      "review_reasons": [],
+      "candidates": [
+        {
+          "peak_frame": 33,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        },
+        {
+          "peak_frame": 89,
+          "accepted": true,
+          "reasons": [],
+          "baseline_anchor_method": "standard_pre_descent_plateau"
+        }
+      ]
+    }
+  ],
+  "cohort_n": 21,
+  "expected_recordings": 273,
+  "available_recordings": 269,
+  "accepted_repetitions": 530,
+  "note": "Candidate reasons are multi-label; review messages and missing recordings are separate."
+}

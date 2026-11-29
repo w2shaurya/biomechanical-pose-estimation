@@ -1,0 +1,1 @@
+frame,time,pose_detected,right_knee_angle,left_knee_angle,right_hip_angle,left_hip_angle,trunk_inclination,midpoint_hip_y_px,midpoint_ankle_y_px,midpoint_ankle_x_px,mean_knee_flexion_degrees,squat_depth,rep_id,in_repetition

@@ -1,0 +1,278 @@
+{
+  "schema_version": 4,
+  "subject": "subject9",
+  "camera": "Cam0",
+  "movement": "squats1",
+  "primary_raw_mediapipe_vs_lab": {
+    "right_knee": {
+      "MAE_degrees": 10.447074463716872,
+      "RMSE_degrees": 12.373299883515376,
+      "nRMSE_percent": 11.484790870200568,
+      "laboratory_range_degrees": 107.73639697367247,
+      "correlation": 0.986340196360208,
+      "ICC": 0.958602346780099,
+      "mean_bias_degrees": -9.145742822903253,
+      "upper_loa_95_degrees": 7.203740952082738,
+      "lower_loa_95_degrees": -25.495226597889243,
+      "frame_count": 544,
+      "peak_flexion_error": {
+        "repetition_count": 3,
+        "repetitions": [
+          {
+            "rep": 1,
+            "mediapipe_peak_degrees": 126.69288862518991,
+            "lab_peak_degrees": 116.99663915389296,
+            "signed_error_degrees": 9.696249471296952,
+            "absolute_error_degrees": 9.696249471296952
+          },
+          {
+            "rep": 2,
+            "mediapipe_peak_degrees": 124.91100414507326,
+            "lab_peak_degrees": 115.89447999256159,
+            "signed_error_degrees": 9.016524152511678,
+            "absolute_error_degrees": 9.016524152511678
+          },
+          {
+            "rep": 3,
+            "mediapipe_peak_degrees": 125.15852769530285,
+            "lab_peak_degrees": 114.13777097929609,
+            "signed_error_degrees": 11.020756716006758,
+            "absolute_error_degrees": 11.020756716006758
+          }
+        ],
+        "MAE_degrees": 9.911176779938463,
+        "RMSE_degrees": 9.946055167684337,
+        "rejected_repetitions": []
+      }
+    },
+    "left_knee": {
+      "MAE_degrees": 11.519675951453221,
+      "RMSE_degrees": 12.912364267145545,
+      "nRMSE_percent": 11.960876474212066,
+      "laboratory_range_degrees": 107.95500058030788,
+      "correlation": 0.9848384155274347,
+      "ICC": 0.9509095464896151,
+      "mean_bias_degrees": 10.818936694860906,
+      "upper_loa_95_degrees": 24.646490273064778,
+      "lower_loa_95_degrees": -3.0086168833429667,
+      "frame_count": 544,
+      "peak_flexion_error": {
+        "repetition_count": 3,
+        "repetitions": [
+          {
+            "rep": 1,
+            "mediapipe_peak_degrees": 110.24802112100744,
+            "lab_peak_degrees": 121.28432791836582,
+            "signed_error_degrees": -11.036306797358378,
+            "absolute_error_degrees": 11.036306797358378
+          },
+          {
+            "rep": 2,
+            "mediapipe_peak_degrees": 110.5811395473405,
+            "lab_peak_degrees": 120.2645075619881,
+            "signed_error_degrees": -9.683368014647598,
+            "absolute_error_degrees": 9.683368014647598
+          },
+          {
+            "rep": 3,
+            "mediapipe_peak_degrees": 101.262849542715,
+            "lab_peak_degrees": 119.26974540644214,
+            "signed_error_degrees": -18.006895863727138,
+            "absolute_error_degrees": 18.006895863727138
+          }
+        ],
+        "MAE_degrees": 12.908856891911038,
+        "RMSE_degrees": 13.4141216941902,
+        "rejected_repetitions": []
+      }
+    },
+    "right_hip": {
+      "MAE_degrees": 16.99763607245377,
+      "RMSE_degrees": 19.163298432839113,
+      "nRMSE_percent": 17.366712698255146,
+      "laboratory_range_degrees": 110.3449960035584,
+      "correlation": 0.958961425412018,
+      "ICC": 0.9092535277135654,
+      "mean_bias_degrees": 12.614542532397088,
+      "upper_loa_95_degrees": 40.91524408039558,
+      "lower_loa_95_degrees": -15.686159015601401,
+      "frame_count": 544,
+      "peak_flexion_error": {
+        "repetition_count": 3,
+        "repetitions": [
+          {
+            "rep": 1,
+            "mediapipe_peak_degrees": 134.43876422535502,
+            "lab_peak_degrees": 121.40796293759261,
+            "signed_error_degrees": 13.0308012877624,
+            "absolute_error_degrees": 13.0308012877624
+          },
+          {
+            "rep": 2,
+            "mediapipe_peak_degrees": 134.73363017893578,
+            "lab_peak_degrees": 121.6517475938144,
+            "signed_error_degrees": 13.081882585121377,
+            "absolute_error_degrees": 13.081882585121377
+          },
+          {
+            "rep": 3,
+            "mediapipe_peak_degrees": 134.37624029824755,
+            "lab_peak_degrees": 120.6029725395212,
+            "signed_error_degrees": 13.773267758726348,
+            "absolute_error_degrees": 13.773267758726348
+          }
+        ],
+        "MAE_degrees": 13.295317210536709,
+        "RMSE_degrees": 13.299628302144676,
+        "rejected_repetitions": []
+      }
+    },
+    "left_hip": {
+      "MAE_degrees": 8.644451147710333,
+      "RMSE_degrees": 10.012489563327316,
+      "nRMSE_percent": 9.927154740650424,
+      "laboratory_range_degrees": 100.85961007868102,
+      "correlation": 0.9656097738205144,
+      "ICC": 0.95924043078052,
+      "mean_bias_degrees": -1.4454692917402203,
+      "upper_loa_95_degrees": 17.991302377332413,
+      "lower_loa_95_degrees": -20.882240960812855,
+      "frame_count": 544,
+      "peak_flexion_error": {
+        "repetition_count": 3,
+        "repetitions": [
+          {
+            "rep": 1,
+            "mediapipe_peak_degrees": 115.74017016772154,
+            "lab_peak_degrees": 118.77165323963077,
+            "signed_error_degrees": -3.0314830719092214,
+            "absolute_error_degrees": 3.0314830719092214
+          },
+          {
+            "rep": 2,
+            "mediapipe_peak_degrees": 114.54912535790582,
+            "lab_peak_degrees": 117.12161564558694,
+            "signed_error_degrees": -2.57249028768112,
+            "absolute_error_degrees": 2.57249028768112
+          },
+          {
+            "rep": 3,
+            "mediapipe_peak_degrees": 105.4613971666415,
+            "lab_peak_degrees": 115.10924610915725,
+            "signed_error_degrees": -9.64784894251575,
+            "absolute_error_degrees": 9.64784894251575
+          }
+        ],
+        "MAE_degrees": 5.083940767368698,
+        "RMSE_degrees": 6.024632357056823,
+        "rejected_repetitions": []
+      }
+    },
+    "trunk_inclination": {
+      "MAE_degrees": 1.7994888556292903,
+      "RMSE_degrees": 2.193914518571301,
+      "nRMSE_percent": 6.067195316820112,
+      "laboratory_range_degrees": 36.16027511903403,
+      "correlation": 0.9942093602076416,
+      "ICC": 0.9874791671120461,
+      "mean_bias_degrees": -1.3878483254535205,
+      "upper_loa_95_degrees": 1.9455665823981256,
+      "lower_loa_95_degrees": -4.721263233305167,
+      "frame_count": 544
+    },
+    "squat_depth": {
+      "MAE": 0.06601154449916392,
+      "RMSE": 0.06609448745635846,
+      "nRMSE_percent": 383.78352939607896,
+      "laboratory_range": 0.017221814484942755,
+      "correlation": 0.9203913146168167,
+      "ICC": 0.029109562342967445,
+      "mean_bias": -0.06601154449916392,
+      "upper_loa_95": -0.058065467255090986,
+      "lower_loa_95": -0.07395762174323686,
+      "repetition_count": 3,
+      "repetitions": [
+        {
+          "rep": 1,
+          "baseline_time_seconds": 4.916666666666667,
+          "baseline_lab_time_seconds": 4.796666666666669,
+          "mediapipe_depth": 0.5007002276772304,
+          "lab_depth": 0.5657300678528123,
+          "signed_error": -0.06502984017558189,
+          "absolute_error": 0.06502984017558189
+        },
+        {
+          "rep": 2,
+          "baseline_time_seconds": 7.583333333333333,
+          "baseline_lab_time_seconds": 7.463333333333335,
+          "mediapipe_depth": 0.4941611461612577,
+          "lab_depth": 0.5646275168251842,
+          "signed_error": -0.07046637066392647,
+          "absolute_error": 0.07046637066392647
+        },
+        {
+          "rep": 3,
+          "baseline_time_seconds": 11.0,
+          "baseline_lab_time_seconds": 10.880000000000004,
+          "mediapipe_depth": 0.48596983070988614,
+          "lab_depth": 0.5485082533678696,
+          "signed_error": -0.06253842265798343,
+          "absolute_error": 0.06253842265798343
+        }
+      ],
+      "rejected_repetitions": []
+    }
+  },
+  "supplementary_mediapipe_vs_lab": {
+    "lumbar_flexion_proxy": {
+      "comparison": "MediaPipe global trunk inclination versus laboratory lumbar flexion",
+      "primary_validity_measure": false,
+      "metrics": {
+        "MAE_degrees": 5.531328982175531,
+        "RMSE_degrees": 6.77061795733203,
+        "nRMSE_percent": 19.79377122494508,
+        "laboratory_range_degrees": 34.20580080666672,
+        "correlation": 0.9855202256628413,
+        "ICC": 0.8701741354920425,
+        "mean_bias_degrees": 5.528019161312072,
+        "upper_loa_95_degrees": 13.197210345903677,
+        "lower_loa_95_degrees": -2.141172023279535,
+        "frame_count": 544
+      }
+    }
+  },
+  "synchronization": {
+    "best_offset_seconds": -0.11999999999999833,
+    "synchronization_fit_correlation": 0.983511767066734,
+    "fit_fraction": 0.3,
+    "fit_time_range_seconds": [
+      0.0,
+      3.883333333333333
+    ],
+    "score_time_range_seconds": [
+      3.9,
+      12.95
+    ],
+    "fit_frame_count": 234,
+    "score_frame_count": 544,
+    "lab_extrapolation_used": false
+  },
+  "measurement_provenance": {
+    "coordinate_scaling": "MediaPipe x/z scaled by image width and y by image height before geometry.",
+    "smoothing": "MediaPipe landmarks only: Savitzky-Golay window=11, polyorder=2, valid segments only.",
+    "laboratory_processing": "No laboratory smoothing or extrapolation.",
+    "squat_depth": "Pre-descent upright baseline with a fixed bilateral ankle anchor and source-specific vertical hip/HJC displacement.",
+    "trunk_inclination": "Primary laboratory trunk reference uses matched TRC shoulder-to-bilateral-HJC geometry; lumbar flexion is supplementary only.",
+    "statistical_agreement": "Held-out finite MediaPipe/laboratory pairs only: nRMSE relative to the reported laboratory range, Bland-Altman differences as MediaPipe minus laboratory, and ICC(A,1).",
+    "peak_flexion": "Lab-derived held-out repetition windows only; knee peaks are flexion-positive (180 minus minimum included angle) and hip peaks are maximum flexion."
+  },
+  "viewpoint_limitations": {
+    "camera": "Cam0",
+    "classification": "sagittal-informative view for global trunk inclination",
+    "measurement_notes": {
+      "trunk_inclination": "This image-plane global trunk measurement is sensitive to camera roll and out-of-plane motion; Cam2 is particularly limited for sagittal forward lean.",
+      "knee_hip_and_depth": "Single-view pose geometry remains affected by perspective and out-of-plane motion; values are reported without automatic exclusion so reliability can be judged from the paired data."
+    },
+    "aggregation": "No camera or measurement is automatically excluded from aggregate reporting."
+  }
+}

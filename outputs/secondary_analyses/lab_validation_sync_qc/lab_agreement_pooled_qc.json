@@ -1,0 +1,2829 @@
+{
+  "schema_version": 1,
+  "analysis": "lab_agreement_pooled_qc",
+  "rows": [
+    {
+      "cohort": "complete_5view_n8",
+      "measurement": "right_knee",
+      "unit": "degrees",
+      "subject_count": 8,
+      "trial_count": 40,
+      "components": [
+        {
+          "group": "subject3",
+          "trial_count": 5,
+          "subjects": [
+            "subject3"
+          ],
+          "MAE": 38.14550369513991,
+          "RMSE": 41.2164023949653,
+          "nRMSE_percent": 49.18166708447132,
+          "correlation": 0.9710505993009975,
+          "ICC": 0.6342803141787303,
+          "mean_bias": -34.9886985910602,
+          "lower_loa_95": -69.3203355522747,
+          "upper_loa_95": -0.6570616298457146
+        },
+        {
+          "group": "subject4",
+          "trial_count": 5,
+          "subjects": [
+            "subject4"
+          ],
+          "MAE": 32.932469246995964,
+          "RMSE": 35.97404169300798,
+          "nRMSE_percent": 43.87678365275734,
+          "correlation": 0.9606250378327191,
+          "ICC": 0.6729049662468756,
+          "mean_bias": -30.969162156326824,
+          "lower_loa_95": -59.45308091368192,
+          "upper_loa_95": -2.4852433989717313
+        },
+        {
+          "group": "subject5",
+          "trial_count": 5,
+          "subjects": [
+            "subject5"
+          ],
+          "MAE": 28.283337379199633,
+          "RMSE": 31.051613685463792,
+          "nRMSE_percent": 32.19869512486184,
+          "correlation": 0.9870182282454973,
+          "ICC": 0.7620968260410315,
+          "mean_bias": -27.69487845373469,
+          "lower_loa_95": -49.31984268325864,
+          "upper_loa_95": -6.069914224210742
+        },
+        {
+          "group": "subject7",
+          "trial_count": 5,
+          "subjects": [
+            "subject7"
+          ],
+          "MAE": 31.06338972344698,
+          "RMSE": 33.695385762030725,
+          "nRMSE_percent": 38.279221572285664,
+          "correlation": 0.9762254406496401,
+          "ICC": 0.727752555958058,
+          "mean_bias": -27.568736921328004,
+          "lower_loa_95": -53.78621898081874,
+          "upper_loa_95": -1.3512548618372668
+        },
+        {
+          "group": "subject8",
+          "trial_count": 5,
+          "subjects": [
+            "subject8"
+          ],
+          "MAE": 39.570901470313,
+          "RMSE": 40.67444813521034,
+          "nRMSE_percent": 43.76623892821275,
+          "correlation": 0.9871981191897099,
+          "ICC": 0.6475443800381896,
+          "mean_bias": -39.570054103383,
+          "lower_loa_95": -54.55927652857414,
+          "upper_loa_95": -24.58083167819187
+        },
+        {
+          "group": "subject9",
+          "trial_count": 5,
+          "subjects": [
+            "subject9"
+          ],
+          "MAE": 26.968161904294398,
+          "RMSE": 28.541399193772214,
+          "nRMSE_percent": 26.929829250112107,
+          "correlation": 0.9824964983700581,
+          "ICC": 0.7949563705858941,
+          "mean_bias": -25.962857440647717,
+          "lower_loa_95": -43.00415293183501,
+          "upper_loa_95": -8.921561949460422
+        },
+        {
+          "group": "subject10",
+          "trial_count": 5,
+          "subjects": [
+            "subject10"
+          ],
+          "MAE": 42.673192414569726,
+          "RMSE": 44.376966677511426,
+          "nRMSE_percent": 46.976887181450735,
+          "correlation": 0.9777944708167435,
+          "ICC": 0.5881534135927289,
+          "mean_bias": -42.673192414569726,
+          "lower_loa_95": -62.80764838299533,
+          "upper_loa_95": -22.538736446144128
+        },
+        {
+          "group": "subject11",
+          "trial_count": 5,
+          "subjects": [
+            "subject11"
+          ],
+          "MAE": 33.133235226466276,
+          "RMSE": 36.635632533212856,
+          "nRMSE_percent": 37.143171079969676,
+          "correlation": 0.9539399208386359,
+          "ICC": 0.683256395839344,
+          "mean_bias": -31.87470307721825,
+          "lower_loa_95": -62.34031206060482,
+          "upper_loa_95": -1.4090940938316785
+        }
+      ],
+      "MAE": 34.096273882553234,
+      "RMSE": 36.52073625939683,
+      "nRMSE_percent": 39.79406173426518,
+      "correlation": 0.9745435394055002,
+      "ICC": 0.6888681528101065,
+      "mean_bias": -32.662785394783555,
+      "lower_loa_95": -56.82385850425541,
+      "upper_loa_95": -8.501712285311694,
+      "unfiltered_values": {
+        "MAE": 33.86507026255006,
+        "RMSE": 36.51461739026158,
+        "nRMSE_percent": 41.02079753572086,
+        "correlation": 0.9622322927314492,
+        "ICC": 0.6704954028136069,
+        "mean_bias": -32.34500723772475,
+        "lower_loa_95": -57.52772815564338,
+        "upper_loa_95": -7.16228631980612
+      },
+      "delta_vs_unfiltered": {
+        "MAE": 0.2312036200031713,
+        "RMSE": 0.006118869135249838,
+        "nRMSE_percent": -1.226735801455682,
+        "correlation": 0.012311246674051035,
+        "ICC": 0.018372749996499627,
+        "mean_bias": -0.31777815705880386,
+        "lower_loa_95": 0.7038696513879685,
+        "upper_loa_95": -1.3394259655055736
+      }
+    },
+    {
+      "cohort": "complete_5view_n8",
+      "measurement": "right_knee_peak_flexion",
+      "unit": "degrees",
+      "subject_count": 8,
+      "trial_count": 40,
+      "components": [
+        {
+          "group": "subject3",
+          "trial_count": 5,
+          "subjects": [
+            "subject3"
+          ],
+          "MAE": 49.214944476980904,
+          "RMSE": 49.2830434039304
+        },
+        {
+          "group": "subject4",
+          "trial_count": 5,
+          "subjects": [
+            "subject4"
+          ],
+          "MAE": 40.02561134687589,
+          "RMSE": 40.174737202821426
+        },
+        {
+          "group": "subject5",
+          "trial_count": 5,
+          "subjects": [
+            "subject5"
+          ],
+          "MAE": 35.41428801470328,
+          "RMSE": 35.503820661409506
+        },
+        {
+          "group": "subject7",
+          "trial_count": 5,
+          "subjects": [
+            "subject7"
+          ],
+          "MAE": 36.82886563627274,
+          "RMSE": 37.04688170760574
+        },
+        {
+          "group": "subject8",
+          "trial_count": 5,
+          "subjects": [
+            "subject8"
+          ],
+          "MAE": 39.72253429955896,
+          "RMSE": 39.74159065827335
+        },
+        {
+          "group": "subject9",
+          "trial_count": 5,
+          "subjects": [
+            "subject9"
+          ],
+          "MAE": 23.808188605741083,
+          "RMSE": 23.8878026884413
+        },
+        {
+          "group": "subject10",
+          "trial_count": 5,
+          "subjects": [
+            "subject10"
+          ],
+          "MAE": 42.59444747096785,
+          "RMSE": 42.672888157373805
+        },
+        {
+          "group": "subject11",
+          "trial_count": 5,
+          "subjects": [
+            "subject11"
+          ],
+          "MAE": 32.91322756909289,
+          "RMSE": 33.100910041918965
+        }
+      ],
+      "MAE": 37.5652634275242,
+      "RMSE": 37.67645931522181,
+      "unfiltered_values": {
+        "MAE": 37.809745004226265,
+        "RMSE": 37.95388505038746
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.24448157670206427,
+        "RMSE": -0.27742573516565017
+      }
+    },
+    {
+      "cohort": "complete_5view_n8",
+      "measurement": "left_knee",
+      "unit": "degrees",
+      "subject_count": 8,
+      "trial_count": 40,
+      "components": [
+        {
+          "group": "subject3",
+          "trial_count": 5,
+          "subjects": [
+            "subject3"
+          ],
+          "MAE": 33.94260734873475,
+          "RMSE": 36.643889039930045,
+          "nRMSE_percent": 41.65479241569018,
+          "correlation": 0.9772601119185698,
+          "ICC": 0.688330002780365,
+          "mean_bias": -30.09652603814529,
+          "lower_loa_95": -61.08403874700112,
+          "upper_loa_95": 0.8909866707105423
+        },
+        {
+          "group": "subject4",
+          "trial_count": 5,
+          "subjects": [
+            "subject4"
+          ],
+          "MAE": 30.818477037731874,
+          "RMSE": 33.403726194746824,
+          "nRMSE_percent": 40.5306222060601,
+          "correlation": 0.9780821710373878,
+          "ICC": 0.7016890574535053,
+          "mean_bias": -27.176348426998732,
+          "lower_loa_95": -49.68471882578288,
+          "upper_loa_95": -4.667978028214585
+        },
+        {
+          "group": "subject5",
+          "trial_count": 5,
+          "subjects": [
+            "subject5"
+          ],
+          "MAE": 27.344010795440017,
+          "RMSE": 29.974002739233264,
+          "nRMSE_percent": 32.14784676822801,
+          "correlation": 0.983323742937559,
+          "ICC": 0.7685875616599132,
+          "mean_bias": -24.655083708185078,
+          "lower_loa_95": -45.969955998186755,
+          "upper_loa_95": -3.3402114181833995
+        },
+        {
+          "group": "subject7",
+          "trial_count": 5,
+          "subjects": [
+            "subject7"
+          ],
+          "MAE": 26.57354006489287,
+          "RMSE": 29.008691040152872,
+          "nRMSE_percent": 32.859907332016355,
+          "correlation": 0.9794879036845352,
+          "ICC": 0.7731307551491434,
+          "mean_bias": -22.989245644258183,
+          "lower_loa_95": -44.68798871794361,
+          "upper_loa_95": -1.2905025705727566
+        },
+        {
+          "group": "subject8",
+          "trial_count": 5,
+          "subjects": [
+            "subject8"
+          ],
+          "MAE": 36.37280575685784,
+          "RMSE": 37.95063281245949,
+          "nRMSE_percent": 39.35642855763521,
+          "correlation": 0.9894013145406586,
+          "ICC": 0.6923689747988229,
+          "mean_bias": -33.487416159641405,
+          "lower_loa_95": -51.58297650539697,
+          "upper_loa_95": -15.391855813885845
+        },
+        {
+          "group": "subject9",
+          "trial_count": 5,
+          "subjects": [
+            "subject9"
+          ],
+          "MAE": 21.16811893112484,
+          "RMSE": 23.42826486777669,
+          "nRMSE_percent": 21.90809561494029,
+          "correlation": 0.987266710853682,
+          "ICC": 0.8654317590552969,
+          "mean_bias": -16.46180940299589,
+          "lower_loa_95": -35.56327445383535,
+          "upper_loa_95": 2.6396556478435675
+        },
+        {
+          "group": "subject10",
+          "trial_count": 5,
+          "subjects": [
+            "subject10"
+          ],
+          "MAE": 36.436524766818756,
+          "RMSE": 38.973213017413414,
+          "nRMSE_percent": 40.797817087754126,
+          "correlation": 0.9791487785815145,
+          "ICC": 0.6620812568845553,
+          "mean_bias": -35.08067056484119,
+          "lower_loa_95": -58.11354424015534,
+          "upper_loa_95": -12.04779688952705
+        },
+        {
+          "group": "subject11",
+          "trial_count": 5,
+          "subjects": [
+            "subject11"
+          ],
+          "MAE": 30.230606428465983,
+          "RMSE": 33.76765287995666,
+          "nRMSE_percent": 33.655027064585184,
+          "correlation": 0.948164959497344,
+          "ICC": 0.7162422323245794,
+          "mean_bias": -26.756943701934688,
+          "lower_loa_95": -56.586293095654966,
+          "upper_loa_95": 3.072405691785597
+        }
+      ],
+      "MAE": 30.360836391258367,
+      "RMSE": 32.893759073958655,
+      "nRMSE_percent": 35.36381713086368,
+      "correlation": 0.9777669616314064,
+      "ICC": 0.7334827000132726,
+      "mean_bias": -27.088005455875056,
+      "lower_loa_95": -50.40909882299462,
+      "upper_loa_95": -3.766912088755491,
+      "unfiltered_values": {
+        "MAE": 30.41274104917865,
+        "RMSE": 33.19733261115654,
+        "nRMSE_percent": 36.925360703036596,
+        "correlation": 0.9654164834661798,
+        "ICC": 0.7139112930422125,
+        "mean_bias": -26.892042070748158,
+        "lower_loa_95": -51.67387347131918,
+        "upper_loa_95": -2.110210670177132
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.051904657920282204,
+        "RMSE": -0.3035735371978845,
+        "nRMSE_percent": -1.5615435721729156,
+        "correlation": 0.012350478165226608,
+        "ICC": 0.01957140697106019,
+        "mean_bias": -0.19596338512689826,
+        "lower_loa_95": 1.2647746483245612,
+        "upper_loa_95": -1.656701418578359
+      }
+    },
+    {
+      "cohort": "complete_5view_n8",
+      "measurement": "left_knee_peak_flexion",
+      "unit": "degrees",
+      "subject_count": 8,
+      "trial_count": 40,
+      "components": [
+        {
+          "group": "subject3",
+          "trial_count": 5,
+          "subjects": [
+            "subject3"
+          ],
+          "MAE": 43.306737664032916,
+          "RMSE": 43.48367537280216
+        },
+        {
+          "group": "subject4",
+          "trial_count": 5,
+          "subjects": [
+            "subject4"
+          ],
+          "MAE": 39.43175483652297,
+          "RMSE": 39.71578054281473
+        },
+        {
+          "group": "subject5",
+          "trial_count": 5,
+          "subjects": [
+            "subject5"
+          ],
+          "MAE": 33.537087366183925,
+          "RMSE": 33.816907218542056
+        },
+        {
+          "group": "subject7",
+          "trial_count": 5,
+          "subjects": [
+            "subject7"
+          ],
+          "MAE": 30.22827410493688,
+          "RMSE": 30.35046191442758
+        },
+        {
+          "group": "subject8",
+          "trial_count": 5,
+          "subjects": [
+            "subject8"
+          ],
+          "MAE": 42.41710656984163,
+          "RMSE": 42.44596217621299
+        },
+        {
+          "group": "subject9",
+          "trial_count": 5,
+          "subjects": [
+            "subject9"
+          ],
+          "MAE": 24.536558712236022,
+          "RMSE": 24.747665788842287
+        },
+        {
+          "group": "subject10",
+          "trial_count": 5,
+          "subjects": [
+            "subject10"
+          ],
+          "MAE": 42.13373197430225,
+          "RMSE": 42.15508601538812
+        },
+        {
+          "group": "subject11",
+          "trial_count": 5,
+          "subjects": [
+            "subject11"
+          ],
+          "MAE": 31.455083668926466,
+          "RMSE": 31.708513184743794
+        }
+      ],
+      "MAE": 35.880791862122884,
+      "RMSE": 36.05300652672172,
+      "unfiltered_values": {
+        "MAE": 36.351914292069125,
+        "RMSE": 36.525270136556045
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.47112242994624154,
+        "RMSE": -0.4722636098343287
+      }
+    },
+    {
+      "cohort": "complete_5view_n8",
+      "measurement": "right_hip",
+      "unit": "degrees",
+      "subject_count": 8,
+      "trial_count": 40,
+      "components": [
+        {
+          "group": "subject3",
+          "trial_count": 5,
+          "subjects": [
+            "subject3"
+          ],
+          "MAE": 24.6910622262315,
+          "RMSE": 28.511080436091277,
+          "nRMSE_percent": 34.254504899039674,
+          "correlation": 0.9590940367974745,
+          "ICC": 0.776419342538453,
+          "mean_bias": 23.130657568943285,
+          "lower_loa_95": -9.272350408958793,
+          "upper_loa_95": 55.53366554684536
+        },
+        {
+          "group": "subject4",
+          "trial_count": 5,
+          "subjects": [
+            "subject4"
+          ],
+          "MAE": 28.778500468655984,
+          "RMSE": 31.376302064019036,
+          "nRMSE_percent": 32.708646638629375,
+          "correlation": 0.9644295471584272,
+          "ICC": 0.7659910742578084,
+          "mean_bias": 25.674137848900624,
+          "lower_loa_95": -4.7939302131005,
+          "upper_loa_95": 56.14220591090175
+        },
+        {
+          "group": "subject5",
+          "trial_count": 5,
+          "subjects": [
+            "subject5"
+          ],
+          "MAE": 26.599140107291362,
+          "RMSE": 28.50969553026447,
+          "nRMSE_percent": 31.100843586964128,
+          "correlation": 0.9737109975193127,
+          "ICC": 0.7642939033212601,
+          "mean_bias": 26.136084008442054,
+          "lower_loa_95": 5.21908646573556,
+          "upper_loa_95": 47.053081551148544
+        },
+        {
+          "group": "subject7",
+          "trial_count": 5,
+          "subjects": [
+            "subject7"
+          ],
+          "MAE": 25.645874757400527,
+          "RMSE": 28.527635277568145,
+          "nRMSE_percent": 31.53972767226515,
+          "correlation": 0.9802635048090137,
+          "ICC": 0.793724944728122,
+          "mean_bias": 24.83014160148246,
+          "lower_loa_95": 0.1482039720892491,
+          "upper_loa_95": 49.51207923087567
+        },
+        {
+          "group": "subject8",
+          "trial_count": 5,
+          "subjects": [
+            "subject8"
+          ],
+          "MAE": 23.612885161122268,
+          "RMSE": 27.984703985311018,
+          "nRMSE_percent": 25.909216672348936,
+          "correlation": 0.9789057094064224,
+          "ICC": 0.8390245888746757,
+          "mean_bias": 22.819501807399,
+          "lower_loa_95": -7.884124994122513,
+          "upper_loa_95": 53.523128608920516
+        },
+        {
+          "group": "subject9",
+          "trial_count": 5,
+          "subjects": [
+            "subject9"
+          ],
+          "MAE": 14.594549326087911,
+          "RMSE": 16.829011780073454,
+          "nRMSE_percent": 15.727801634034062,
+          "correlation": 0.9806086941749401,
+          "ICC": 0.9181177423712459,
+          "mean_bias": 11.276315007411526,
+          "lower_loa_95": -9.317518027642171,
+          "upper_loa_95": 31.870148042465225
+        },
+        {
+          "group": "subject10",
+          "trial_count": 5,
+          "subjects": [
+            "subject10"
+          ],
+          "MAE": 26.07432153262284,
+          "RMSE": 30.286140494863652,
+          "nRMSE_percent": 29.99471510713991,
+          "correlation": 0.9773771894276863,
+          "ICC": 0.8051328948578325,
+          "mean_bias": 24.621075075615874,
+          "lower_loa_95": -7.99439854267344,
+          "upper_loa_95": 57.236548693905185
+        },
+        {
+          "group": "subject11",
+          "trial_count": 5,
+          "subjects": [
+            "subject11"
+          ],
+          "MAE": 26.8531867272182,
+          "RMSE": 30.507320629581244,
+          "nRMSE_percent": 27.40912788473947,
+          "correlation": 0.95153539920067,
+          "ICC": 0.7965272673476561,
+          "mean_bias": 25.345508646025934,
+          "lower_loa_95": -7.21541151229454,
+          "upper_loa_95": 57.90642880434641
+        }
+      ],
+      "MAE": 24.606190038328826,
+      "RMSE": 27.816486274721537,
+      "nRMSE_percent": 28.580573011895087,
+      "correlation": 0.9707406348117433,
+      "ICC": 0.8074039697871317,
+      "mean_bias": 22.979177695527596,
+      "lower_loa_95": -5.138805407620893,
+      "upper_loa_95": 51.097160798676086,
+      "unfiltered_values": {
+        "MAE": 25.211711227127957,
+        "RMSE": 28.65791376303831,
+        "nRMSE_percent": 29.000508182024216,
+        "correlation": 0.9599426188124798,
+        "ICC": 0.7977221220041366,
+        "mean_bias": 23.168167240153334,
+        "lower_loa_95": -7.134495498719996,
+        "upper_loa_95": 53.47082997902666
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.6055211887991305,
+        "RMSE": -0.8414274883167714,
+        "nRMSE_percent": -0.4199351701291292,
+        "correlation": 0.010798015999263555,
+        "ICC": 0.009681847782995079,
+        "mean_bias": -0.1889895446257377,
+        "lower_loa_95": 1.9956900910991031,
+        "upper_loa_95": -2.373669180350575
+      }
+    },
+    {
+      "cohort": "complete_5view_n8",
+      "measurement": "right_hip_peak_flexion",
+      "unit": "degrees",
+      "subject_count": 8,
+      "trial_count": 40,
+      "components": [
+        {
+          "group": "subject3",
+          "trial_count": 5,
+          "subjects": [
+            "subject3"
+          ],
+          "MAE": 34.6871650354801,
+          "RMSE": 34.73226630796812
+        },
+        {
+          "group": "subject4",
+          "trial_count": 5,
+          "subjects": [
+            "subject4"
+          ],
+          "MAE": 34.32924297596806,
+          "RMSE": 34.34070746135275
+        },
+        {
+          "group": "subject5",
+          "trial_count": 5,
+          "subjects": [
+            "subject5"
+          ],
+          "MAE": 31.113157856258645,
+          "RMSE": 31.313190059358362
+        },
+        {
+          "group": "subject7",
+          "trial_count": 5,
+          "subjects": [
+            "subject7"
+          ],
+          "MAE": 31.2913962526517,
+          "RMSE": 31.600062934653756
+        },
+        {
+          "group": "subject8",
+          "trial_count": 5,
+          "subjects": [
+            "subject8"
+          ],
+          "MAE": 28.91736995361797,
+          "RMSE": 28.93410286806967
+        },
+        {
+          "group": "subject9",
+          "trial_count": 5,
+          "subjects": [
+            "subject9"
+          ],
+          "MAE": 15.825777348381479,
+          "RMSE": 16.058906508702496
+        },
+        {
+          "group": "subject10",
+          "trial_count": 5,
+          "subjects": [
+            "subject10"
+          ],
+          "MAE": 34.88816918531515,
+          "RMSE": 34.96175175688263
+        },
+        {
+          "group": "subject11",
+          "trial_count": 5,
+          "subjects": [
+            "subject11"
+          ],
+          "MAE": 24.159901771770766,
+          "RMSE": 24.282453382404107
+        }
+      ],
+      "MAE": 29.401522547430485,
+      "RMSE": 29.527930159923987,
+      "unfiltered_values": {
+        "MAE": 29.029837468859064,
+        "RMSE": 29.15671518926771
+      },
+      "delta_vs_unfiltered": {
+        "MAE": 0.37168507857142075,
+        "RMSE": 0.3712149706562755
+      }
+    },
+    {
+      "cohort": "complete_5view_n8",
+      "measurement": "left_hip",
+      "unit": "degrees",
+      "subject_count": 8,
+      "trial_count": 40,
+      "components": [
+        {
+          "group": "subject3",
+          "trial_count": 5,
+          "subjects": [
+            "subject3"
+          ],
+          "MAE": 24.382672945486974,
+          "RMSE": 27.911619690480496,
+          "nRMSE_percent": 32.999451316348726,
+          "correlation": 0.9737644918611664,
+          "ICC": 0.792676410553465,
+          "mean_bias": 21.066320606847036,
+          "lower_loa_95": -12.349686013099674,
+          "upper_loa_95": 54.48232722679374
+        },
+        {
+          "group": "subject4",
+          "trial_count": 5,
+          "subjects": [
+            "subject4"
+          ],
+          "MAE": 28.966356244702705,
+          "RMSE": 31.298563075428138,
+          "nRMSE_percent": 32.88233945812166,
+          "correlation": 0.9706784140359854,
+          "ICC": 0.7524505140397406,
+          "mean_bias": 24.834472992333737,
+          "lower_loa_95": -2.934947932415666,
+          "upper_loa_95": 52.603893917083134
+        },
+        {
+          "group": "subject5",
+          "trial_count": 5,
+          "subjects": [
+            "subject5"
+          ],
+          "MAE": 24.255358880912606,
+          "RMSE": 26.817307869317382,
+          "nRMSE_percent": 29.91460777634334,
+          "correlation": 0.9662569750862126,
+          "ICC": 0.7849730880706585,
+          "mean_bias": 20.973212276713983,
+          "lower_loa_95": -4.54692985622052,
+          "upper_loa_95": 46.49335440964848
+        },
+        {
+          "group": "subject7",
+          "trial_count": 5,
+          "subjects": [
+            "subject7"
+          ],
+          "MAE": 28.486127369958155,
+          "RMSE": 31.297095802438786,
+          "nRMSE_percent": 34.42447371917997,
+          "correlation": 0.9754049423798014,
+          "ICC": 0.7432526843858273,
+          "mean_bias": 26.26534571511836,
+          "lower_loa_95": -0.36235952028506446,
+          "upper_loa_95": 52.89305095052178
+        },
+        {
+          "group": "subject8",
+          "trial_count": 5,
+          "subjects": [
+            "subject8"
+          ],
+          "MAE": 27.758296439547344,
+          "RMSE": 31.74023699883757,
+          "nRMSE_percent": 29.932618021427658,
+          "correlation": 0.9700513942449618,
+          "ICC": 0.7722065301124272,
+          "mean_bias": 23.73692032440507,
+          "lower_loa_95": -11.519184907092717,
+          "upper_loa_95": 58.993025555902854
+        },
+        {
+          "group": "subject9",
+          "trial_count": 5,
+          "subjects": [
+            "subject9"
+          ],
+          "MAE": 15.612761184958265,
+          "RMSE": 17.86607971378054,
+          "nRMSE_percent": 18.128582203667115,
+          "correlation": 0.9817170040068113,
+          "ICC": 0.9021539367798201,
+          "mean_bias": 10.891036680547208,
+          "lower_loa_95": -12.26140453812442,
+          "upper_loa_95": 34.04347789921884
+        },
+        {
+          "group": "subject10",
+          "trial_count": 5,
+          "subjects": [
+            "subject10"
+          ],
+          "MAE": 25.846873674814464,
+          "RMSE": 29.750924100429597,
+          "nRMSE_percent": 29.411985865808163,
+          "correlation": 0.9743382820233224,
+          "ICC": 0.8095067843957884,
+          "mean_bias": 23.242252757881563,
+          "lower_loa_95": -10.274266790798881,
+          "upper_loa_95": 56.758772306562
+        },
+        {
+          "group": "subject11",
+          "trial_count": 5,
+          "subjects": [
+            "subject11"
+          ],
+          "MAE": 28.127296823277806,
+          "RMSE": 31.96143357359715,
+          "nRMSE_percent": 28.56976496449346,
+          "correlation": 0.9506916952544733,
+          "ICC": 0.7745176795241312,
+          "mean_bias": 24.63723860779381,
+          "lower_loa_95": -9.812072111812588,
+          "upper_loa_95": 59.08654932740021
+        }
+      ],
+      "MAE": 25.42946794545729,
+      "RMSE": 28.580407603038708,
+      "nRMSE_percent": 29.53297791567376,
+      "correlation": 0.9703628998615919,
+      "ICC": 0.7914672034827323,
+      "mean_bias": 21.955849995205096,
+      "lower_loa_95": -8.00760645873119,
+      "upper_loa_95": 51.91930644914138,
+      "unfiltered_values": {
+        "MAE": 26.143592794652633,
+        "RMSE": 29.599553006609717,
+        "nRMSE_percent": 30.346873728024562,
+        "correlation": 0.9597442244299023,
+        "ICC": 0.7791928145177172,
+        "mean_bias": 22.1809671682791,
+        "lower_loa_95": -10.082331045641885,
+        "upper_loa_95": 54.444265382200086
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.7141248491953434,
+        "RMSE": -1.0191454035710095,
+        "nRMSE_percent": -0.8138958123508004,
+        "correlation": 0.010618675431689595,
+        "ICC": 0.012274388965015093,
+        "mean_bias": -0.22511717307400403,
+        "lower_loa_95": 2.074724586910694,
+        "upper_loa_95": -2.5249589330587057
+      }
+    },
+    {
+      "cohort": "complete_5view_n8",
+      "measurement": "left_hip_peak_flexion",
+      "unit": "degrees",
+      "subject_count": 8,
+      "trial_count": 40,
+      "components": [
+        {
+          "group": "subject3",
+          "trial_count": 5,
+          "subjects": [
+            "subject3"
+          ],
+          "MAE": 34.162612190186415,
+          "RMSE": 34.228761496396146
+        },
+        {
+          "group": "subject4",
+          "trial_count": 5,
+          "subjects": [
+            "subject4"
+          ],
+          "MAE": 33.77558915413225,
+          "RMSE": 34.15882662459584
+        },
+        {
+          "group": "subject5",
+          "trial_count": 5,
+          "subjects": [
+            "subject5"
+          ],
+          "MAE": 28.098448662780857,
+          "RMSE": 28.281949534633434
+        },
+        {
+          "group": "subject7",
+          "trial_count": 5,
+          "subjects": [
+            "subject7"
+          ],
+          "MAE": 30.170088379962493,
+          "RMSE": 30.33951537415939
+        },
+        {
+          "group": "subject8",
+          "trial_count": 5,
+          "subjects": [
+            "subject8"
+          ],
+          "MAE": 34.2892929960302,
+          "RMSE": 34.3394885770517
+        },
+        {
+          "group": "subject9",
+          "trial_count": 5,
+          "subjects": [
+            "subject9"
+          ],
+          "MAE": 19.496342087463564,
+          "RMSE": 19.758976636540154
+        },
+        {
+          "group": "subject10",
+          "trial_count": 5,
+          "subjects": [
+            "subject10"
+          ],
+          "MAE": 34.59143372173262,
+          "RMSE": 34.778175309278424
+        },
+        {
+          "group": "subject11",
+          "trial_count": 5,
+          "subjects": [
+            "subject11"
+          ],
+          "MAE": 26.797199366782962,
+          "RMSE": 26.97741364067975
+        }
+      ],
+      "MAE": 30.17262581988392,
+      "RMSE": 30.357888399166853,
+      "unfiltered_values": {
+        "MAE": 30.4685395685252,
+        "RMSE": 30.635677997182945
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.2959137486412793,
+        "RMSE": -0.27778959801609204
+      }
+    },
+    {
+      "cohort": "complete_5view_n8",
+      "measurement": "trunk_inclination",
+      "unit": "degrees",
+      "subject_count": 8,
+      "trial_count": 40,
+      "components": [
+        {
+          "group": "subject3",
+          "trial_count": 5,
+          "subjects": [
+            "subject3"
+          ],
+          "MAE": 6.999241270938245,
+          "RMSE": 8.509655554437563,
+          "nRMSE_percent": 21.586310671092715,
+          "correlation": 0.9261631861054964,
+          "ICC": 0.7536612615758193,
+          "mean_bias": -6.4772373668218775,
+          "lower_loa_95": -16.47351344803412,
+          "upper_loa_95": 3.5190387143903648
+        },
+        {
+          "group": "subject4",
+          "trial_count": 5,
+          "subjects": [
+            "subject4"
+          ],
+          "MAE": 6.845398947897903,
+          "RMSE": 8.507450161484613,
+          "nRMSE_percent": 19.03853398501382,
+          "correlation": 0.8998029510341654,
+          "ICC": 0.7605642376575037,
+          "mean_bias": -6.199734318051549,
+          "lower_loa_95": -16.655721247214622,
+          "upper_loa_95": 4.2562526111115275
+        },
+        {
+          "group": "subject5",
+          "trial_count": 5,
+          "subjects": [
+            "subject5"
+          ],
+          "MAE": 8.29502547652179,
+          "RMSE": 10.246790862889478,
+          "nRMSE_percent": 28.750549509847396,
+          "correlation": 0.8592385611378743,
+          "ICC": 0.6155457481718174,
+          "mean_bias": -7.9688594779573005,
+          "lower_loa_95": -20.588179755977656,
+          "upper_loa_95": 4.650460800063051
+        },
+        {
+          "group": "subject7",
+          "trial_count": 5,
+          "subjects": [
+            "subject7"
+          ],
+          "MAE": 7.94172626493751,
+          "RMSE": 9.798694885910708,
+          "nRMSE_percent": 21.970887269079842,
+          "correlation": 0.9799502999874863,
+          "ICC": 0.7558298455553792,
+          "mean_bias": -7.632447698807911,
+          "lower_loa_95": -19.608094914162546,
+          "upper_loa_95": 4.343199516546723
+        },
+        {
+          "group": "subject8",
+          "trial_count": 5,
+          "subjects": [
+            "subject8"
+          ],
+          "MAE": 7.737105261923652,
+          "RMSE": 9.639367946022322,
+          "nRMSE_percent": 18.79625410459625,
+          "correlation": 0.9086181627538478,
+          "ICC": 0.7788255558368816,
+          "mean_bias": -5.185203402800324,
+          "lower_loa_95": -17.870118865491033,
+          "upper_loa_95": 7.499712059890385
+        },
+        {
+          "group": "subject9",
+          "trial_count": 5,
+          "subjects": [
+            "subject9"
+          ],
+          "MAE": 6.902499277571056,
+          "RMSE": 8.580121887338816,
+          "nRMSE_percent": 23.673844494072515,
+          "correlation": 0.8614292438363966,
+          "ICC": 0.7043946352036842,
+          "mean_bias": -6.7074257755982085,
+          "lower_loa_95": -17.130334081126747,
+          "upper_loa_95": 3.7154825299303296
+        },
+        {
+          "group": "subject10",
+          "trial_count": 5,
+          "subjects": [
+            "subject10"
+          ],
+          "MAE": 7.700838705424509,
+          "RMSE": 9.502036455890941,
+          "nRMSE_percent": 20.567204626246127,
+          "correlation": 0.8807811013317973,
+          "ICC": 0.7506427656110047,
+          "mean_bias": -6.995378072222387,
+          "lower_loa_95": -18.88065569914347,
+          "upper_loa_95": 4.889899554698697
+        },
+        {
+          "group": "subject11",
+          "trial_count": 5,
+          "subjects": [
+            "subject11"
+          ],
+          "MAE": 11.084551630314841,
+          "RMSE": 12.357595258998312,
+          "nRMSE_percent": 24.47304542673944,
+          "correlation": 0.7602273835797744,
+          "ICC": 0.7115240837575685,
+          "mean_bias": -10.82749567489084,
+          "lower_loa_95": -21.739095769573407,
+          "upper_loa_95": 0.08410441979172631
+        }
+      ],
+      "MAE": 7.938298354441188,
+      "RMSE": 9.642714126621595,
+      "nRMSE_percent": 22.357078760836014,
+      "correlation": 0.8845263612208548,
+      "ICC": 0.7288735166712074,
+      "mean_bias": -7.2492227233938,
+      "lower_loa_95": -18.61821422259045,
+      "upper_loa_95": 4.119768775802851,
+      "unfiltered_values": {
+        "MAE": 8.611366445722012,
+        "RMSE": 10.530748485694406,
+        "nRMSE_percent": 22.92144945586082,
+        "correlation": 0.8770881372073847,
+        "ICC": 0.7235272728459291,
+        "mean_bias": -7.536919815700786,
+        "lower_loa_95": -20.423348218478868,
+        "upper_loa_95": 5.349508587077298
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.6730680912808245,
+        "RMSE": -0.8880343590728117,
+        "nRMSE_percent": -0.564370695024806,
+        "correlation": 0.007438224013470163,
+        "ICC": 0.005346243825278263,
+        "mean_bias": 0.2876970923069866,
+        "lower_loa_95": 1.8051339958884185,
+        "upper_loa_95": -1.229739811274447
+      }
+    },
+    {
+      "cohort": "complete_5view_n8",
+      "measurement": "squat_depth",
+      "unit": "normalized_length_ratio",
+      "subject_count": 8,
+      "trial_count": 40,
+      "components": [
+        {
+          "group": "subject3",
+          "trial_count": 5,
+          "subjects": [
+            "subject3"
+          ],
+          "MAE": 0.03955951738943035,
+          "RMSE": 0.040658267898596355,
+          "nRMSE_percent": 130.00096319040907,
+          "correlation": 0.8544945806624658,
+          "ICC": 0.19258984318665104,
+          "mean_bias": -0.03955951738943035,
+          "lower_loa_95": -0.054293676556548834,
+          "upper_loa_95": -0.024825358222311873
+        },
+        {
+          "group": "subject4",
+          "trial_count": 5,
+          "subjects": [
+            "subject4"
+          ],
+          "MAE": 0.06153854906250078,
+          "RMSE": 0.06215376956315257,
+          "nRMSE_percent": 501.3167341191959,
+          "correlation": 0.9451260943343366,
+          "ICC": 0.06524731597802272,
+          "mean_bias": -0.06153854906250078,
+          "lower_loa_95": -0.08173440556096237,
+          "upper_loa_95": -0.04134269256403918
+        },
+        {
+          "group": "subject5",
+          "trial_count": 5,
+          "subjects": [
+            "subject5"
+          ],
+          "MAE": 0.04517321924809185,
+          "RMSE": 0.04587014651879788,
+          "nRMSE_percent": 144.6894161501522,
+          "correlation": 0.8225500351104632,
+          "ICC": 0.18591133653249534,
+          "mean_bias": -0.04517321924809185,
+          "lower_loa_95": -0.06235570362873043,
+          "upper_loa_95": -0.027990734867453276
+        },
+        {
+          "group": "subject7",
+          "trial_count": 5,
+          "subjects": [
+            "subject7"
+          ],
+          "MAE": 0.06013869709875904,
+          "RMSE": 0.060800558030020345,
+          "nRMSE_percent": 170.452084263969,
+          "correlation": 0.8665962877435422,
+          "ICC": 0.11847336303153932,
+          "mean_bias": -0.06013869709875904,
+          "lower_loa_95": -0.08004500512037102,
+          "upper_loa_95": -0.04023238907714706
+        },
+        {
+          "group": "subject8",
+          "trial_count": 5,
+          "subjects": [
+            "subject8"
+          ],
+          "MAE": 0.03717485027917862,
+          "RMSE": 0.037930828951728446,
+          "nRMSE_percent": 160.42596612977033,
+          "correlation": 0.8423119618813806,
+          "ICC": 0.240645706476685,
+          "mean_bias": -0.027519285666789718,
+          "lower_loa_95": -0.042051436240147656,
+          "upper_loa_95": -0.012987135093431777
+        },
+        {
+          "group": "subject9",
+          "trial_count": 5,
+          "subjects": [
+            "subject9"
+          ],
+          "MAE": 0.06151859758634898,
+          "RMSE": 0.06161554812542769,
+          "nRMSE_percent": 356.9174388885016,
+          "correlation": 0.8977517070371379,
+          "ICC": 0.07902808051575914,
+          "mean_bias": -0.06151859758634898,
+          "lower_loa_95": -0.06856415208833141,
+          "upper_loa_95": -0.054473043084366554
+        },
+        {
+          "group": "subject10",
+          "trial_count": 5,
+          "subjects": [
+            "subject10"
+          ],
+          "MAE": 0.042119209170323205,
+          "RMSE": 0.04298969202478189,
+          "nRMSE_percent": 136.73931929981762,
+          "correlation": 0.9167129390771358,
+          "ICC": 0.2977874259837519,
+          "mean_bias": -0.042119209170323205,
+          "lower_loa_95": -0.0586537135339779,
+          "upper_loa_95": -0.025584704806668496
+        },
+        {
+          "group": "subject11",
+          "trial_count": 5,
+          "subjects": [
+            "subject11"
+          ],
+          "MAE": 0.040552507700047036,
+          "RMSE": 0.041952428556269544,
+          "nRMSE_percent": 135.89750129627288,
+          "correlation": 0.24656613597223703,
+          "ICC": 0.14627243310098254,
+          "mean_bias": -0.040552507700047036,
+          "lower_loa_95": -0.06594350926326982,
+          "upper_loa_95": -0.015161506136824257
+        }
+      ],
+      "MAE": 0.04847189344183498,
+      "RMSE": 0.04924640495859684,
+      "nRMSE_percent": 217.05492791726107,
+      "correlation": 0.7990137177273374,
+      "ICC": 0.16574443810073589,
+      "mean_bias": -0.04726494786528637,
+      "lower_loa_95": -0.06420520024904243,
+      "upper_loa_95": -0.030324695481530307,
+      "unfiltered_values": {
+        "MAE": 0.046646177810187955,
+        "RMSE": 0.04759436950487789,
+        "nRMSE_percent": 210.15370210140276,
+        "correlation": 0.7801176784078513,
+        "ICC": 0.18406921687811884,
+        "mean_bias": -0.0454831677624005,
+        "lower_loa_95": -0.06352879718286215,
+        "upper_loa_95": -0.027437538341938846
+      },
+      "delta_vs_unfiltered": {
+        "MAE": 0.001825715631647025,
+        "RMSE": 0.0016520354537189544,
+        "nRMSE_percent": 6.901225815858311,
+        "correlation": 0.018896039319486135,
+        "ICC": -0.01832477877738295,
+        "mean_bias": -0.0017817801028858701,
+        "lower_loa_95": -0.0006764030661802756,
+        "upper_loa_95": -0.0028871571395914612
+      }
+    },
+    {
+      "cohort": "complete_5view_n8",
+      "measurement": "lumbar_flexion_proxy",
+      "unit": "degrees",
+      "subject_count": 8,
+      "trial_count": 40,
+      "components": [
+        {
+          "group": "subject3",
+          "trial_count": 5,
+          "subjects": [
+            "subject3"
+          ],
+          "MAE": 10.479785413574612,
+          "RMSE": 12.573629234556162,
+          "correlation": 0.8502197637622547
+        },
+        {
+          "group": "subject4",
+          "trial_count": 5,
+          "subjects": [
+            "subject4"
+          ],
+          "MAE": 11.903588159400407,
+          "RMSE": 13.725233350642583,
+          "correlation": 0.8579822167766415
+        },
+        {
+          "group": "subject5",
+          "trial_count": 5,
+          "subjects": [
+            "subject5"
+          ],
+          "MAE": 6.614714915333073,
+          "RMSE": 7.989603574768145,
+          "correlation": 0.857497103612703
+        },
+        {
+          "group": "subject7",
+          "trial_count": 5,
+          "subjects": [
+            "subject7"
+          ],
+          "MAE": 7.830890570458625,
+          "RMSE": 9.256360728641013,
+          "correlation": 0.9752753754433533
+        },
+        {
+          "group": "subject8",
+          "trial_count": 5,
+          "subjects": [
+            "subject8"
+          ],
+          "MAE": 13.251375426836784,
+          "RMSE": 16.425036866303522,
+          "correlation": 0.8924309842126729
+        },
+        {
+          "group": "subject9",
+          "trial_count": 5,
+          "subjects": [
+            "subject9"
+          ],
+          "MAE": 5.087761396758482,
+          "RMSE": 6.395383265842187,
+          "correlation": 0.8546261627646832
+        },
+        {
+          "group": "subject10",
+          "trial_count": 5,
+          "subjects": [
+            "subject10"
+          ],
+          "MAE": 9.664401490461518,
+          "RMSE": 11.298006978134916,
+          "correlation": 0.861697674754822
+        },
+        {
+          "group": "subject11",
+          "trial_count": 5,
+          "subjects": [
+            "subject11"
+          ],
+          "MAE": 9.269259740812371,
+          "RMSE": 10.723638320223229,
+          "correlation": 0.7554871766695126
+        }
+      ],
+      "MAE": 9.262722139204485,
+      "RMSE": 11.048361539888969,
+      "correlation": 0.8631520572495804,
+      "unfiltered_values": {
+        "MAE": 9.654403013200714,
+        "RMSE": 11.541011077476275,
+        "correlation": 0.8591437134387521
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.3916808739962292,
+        "RMSE": -0.49264953758730634,
+        "correlation": 0.004008343810828374
+      }
+    },
+    {
+      "cohort": "camera_balanced_42",
+      "measurement": "right_knee",
+      "unit": "degrees",
+      "subject_count": 9,
+      "trial_count": 42,
+      "components": [
+        {
+          "group": "Cam0",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 13.00611722114022,
+          "RMSE": 15.406804059142893,
+          "nRMSE_percent": 17.091046579122587,
+          "correlation": 0.9624275798189353,
+          "ICC": 0.9028328041813053,
+          "mean_bias": -10.29945244810401,
+          "lower_loa_95": -30.056112692344144,
+          "upper_loa_95": 9.457207796136121
+        },
+        {
+          "group": "Cam1",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 44.42426728840848,
+          "RMSE": 45.51338518540119,
+          "nRMSE_percent": 49.58331553294967,
+          "correlation": 0.9841237661779301,
+          "ICC": 0.5788389612372894,
+          "mean_bias": -44.42426728840848,
+          "lower_loa_95": -62.82031166858832,
+          "upper_loa_95": -26.028222908228646
+        },
+        {
+          "group": "Cam2",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 58.847659760511405,
+          "RMSE": 59.59507634197371,
+          "nRMSE_percent": 66.15929284999952,
+          "correlation": 0.9650050604201579,
+          "ICC": 0.39281163350301396,
+          "mean_bias": -58.847659760511405,
+          "lower_loa_95": -76.57271264960016,
+          "upper_loa_95": -41.122606871422654
+        },
+        {
+          "group": "Cam3",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 34.84079357423561,
+          "RMSE": 39.2422310604235,
+          "nRMSE_percent": 42.72484590222343,
+          "correlation": 0.9756995042974335,
+          "ICC": 0.6881845745258064,
+          "mean_bias": -34.07903827558195,
+          "lower_loa_95": -69.0070295720723,
+          "upper_loa_95": 0.8489530209083962
+        },
+        {
+          "group": "Cam4",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 18.670579507320532,
+          "RMSE": 22.187077511673934,
+          "nRMSE_percent": 24.364180593053995,
+          "correlation": 0.9811828833250698,
+          "ICC": 0.8614593185608381,
+          "mean_bias": -15.24252940116806,
+          "lower_loa_95": -44.4535411688091,
+          "upper_loa_95": 13.96848236647298
+        }
+      ],
+      "MAE": 33.957883470323246,
+      "RMSE": 36.38891483172305,
+      "nRMSE_percent": 39.98453629146984,
+      "correlation": 0.9736877588079054,
+      "ICC": 0.6848254584016507,
+      "mean_bias": -32.57858943475478,
+      "lower_loa_95": -56.58194155028281,
+      "upper_loa_95": -8.575237319226762,
+      "unfiltered_values": {
+        "MAE": 33.86507026255006,
+        "RMSE": 36.51461739026158,
+        "nRMSE_percent": 41.02079753572086,
+        "correlation": 0.9622322927314492,
+        "ICC": 0.6704954028136069,
+        "mean_bias": -32.34500723772475,
+        "lower_loa_95": -57.52772815564338,
+        "upper_loa_95": -7.16228631980612
+      },
+      "delta_vs_unfiltered": {
+        "MAE": 0.09281320777318314,
+        "RMSE": -0.12570255853852785,
+        "nRMSE_percent": -1.0362612442510226,
+        "correlation": 0.0114554660764562,
+        "ICC": 0.014330055588043789,
+        "mean_bias": -0.23358219703003158,
+        "lower_loa_95": 0.9457866053605741,
+        "upper_loa_95": -1.4129509994206417
+      }
+    },
+    {
+      "cohort": "camera_balanced_42",
+      "measurement": "right_knee_peak_flexion",
+      "unit": "degrees",
+      "subject_count": 9,
+      "trial_count": 42,
+      "components": [
+        {
+          "group": "Cam0",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 15.388284300738341,
+          "RMSE": 15.799074585914228
+        },
+        {
+          "group": "Cam1",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 46.61275073569439,
+          "RMSE": 46.659150551556095
+        },
+        {
+          "group": "Cam2",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 54.07586829073736,
+          "RMSE": 54.132325603359526
+        },
+        {
+          "group": "Cam3",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 44.32064642254958,
+          "RMSE": 44.36145316495887
+        },
+        {
+          "group": "Cam4",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 27.351751088713698,
+          "RMSE": 27.477369399275464
+        }
+      ],
+      "MAE": 37.549860167686674,
+      "RMSE": 37.68587466101284,
+      "unfiltered_values": {
+        "MAE": 37.809745004226265,
+        "RMSE": 37.95388505038746
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.25988483653959094,
+        "RMSE": -0.2680103893746235
+      }
+    },
+    {
+      "cohort": "camera_balanced_42",
+      "measurement": "left_knee",
+      "unit": "degrees",
+      "subject_count": 9,
+      "trial_count": 42,
+      "components": [
+        {
+          "group": "Cam0",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 12.04460077667885,
+          "RMSE": 14.113945558105037,
+          "nRMSE_percent": 15.382217754375567,
+          "correlation": 0.9642313608007387,
+          "ICC": 0.9128934769985761,
+          "mean_bias": 1.0538648695810768,
+          "lower_loa_95": -16.921155578603372,
+          "upper_loa_95": 19.028885317765525
+        },
+        {
+          "group": "Cam1",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 30.876199791229276,
+          "RMSE": 36.3652108929957,
+          "nRMSE_percent": 38.922996210019406,
+          "correlation": 0.9798356567253602,
+          "ICC": 0.7300009320213313,
+          "mean_bias": -30.61896300223579,
+          "lower_loa_95": -67.16536163257179,
+          "upper_loa_95": 5.9274356281002065
+        },
+        {
+          "group": "Cam2",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 55.21704292949533,
+          "RMSE": 56.11829133491711,
+          "nRMSE_percent": 61.784776235805076,
+          "correlation": 0.9683990510382815,
+          "ICC": 0.445949664063223,
+          "mean_bias": -55.21704292949533,
+          "lower_loa_95": -73.90015267901614,
+          "upper_loa_95": -36.533933179974504
+        },
+        {
+          "group": "Cam3",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 37.58157063927163,
+          "RMSE": 39.25376088546929,
+          "nRMSE_percent": 42.44620885528882,
+          "correlation": 0.9895537518541471,
+          "ICC": 0.6666045147444709,
+          "mean_bias": -37.57644655721324,
+          "lower_loa_95": -58.152667872152286,
+          "upper_loa_95": -17.000225242274194
+        },
+        {
+          "group": "Cam4",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 16.17589382729442,
+          "RMSE": 18.843197362274374,
+          "nRMSE_percent": 20.365802646509213,
+          "correlation": 0.973382507799901,
+          "ICC": 0.8814534665360597,
+          "mean_bias": -12.44579700475752,
+          "lower_loa_95": -35.912542671036135,
+          "upper_loa_95": 11.0209486615211
+        }
+      ],
+      "MAE": 30.379061592793903,
+      "RMSE": 32.9388812067523,
+      "nRMSE_percent": 35.780400340399616,
+      "correlation": 0.9750804656436858,
+      "ICC": 0.7273804108727322,
+      "mean_bias": -26.960876924824156,
+      "lower_loa_95": -50.410376086675946,
+      "upper_loa_95": -3.5113777629723737,
+      "unfiltered_values": {
+        "MAE": 30.41274104917865,
+        "RMSE": 33.19733261115654,
+        "nRMSE_percent": 36.925360703036596,
+        "correlation": 0.9654164834661798,
+        "ICC": 0.7139112930422125,
+        "mean_bias": -26.892042070748158,
+        "lower_loa_95": -51.67387347131918,
+        "upper_loa_95": -2.110210670177132
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.03367945638474623,
+        "RMSE": -0.25845140440424075,
+        "nRMSE_percent": -1.1449603626369793,
+        "correlation": 0.00966398217750597,
+        "ICC": 0.013469117830519739,
+        "mean_bias": -0.06883485407599821,
+        "lower_loa_95": 1.2634973846432374,
+        "upper_loa_95": -1.4011670927952418
+      }
+    },
+    {
+      "cohort": "camera_balanced_42",
+      "measurement": "left_knee_peak_flexion",
+      "unit": "degrees",
+      "subject_count": 9,
+      "trial_count": 42,
+      "components": [
+        {
+          "group": "Cam0",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 14.439077469610291,
+          "RMSE": 14.924098384690186
+        },
+        {
+          "group": "Cam1",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 43.0494585671256,
+          "RMSE": 43.107984255652596
+        },
+        {
+          "group": "Cam2",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 52.8405972954242,
+          "RMSE": 52.896728486903385
+        },
+        {
+          "group": "Cam3",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 46.52109177972795,
+          "RMSE": 46.538972823252564
+        },
+        {
+          "group": "Cam4",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 23.237339133944914,
+          "RMSE": 23.51209728829345
+        }
+      ],
+      "MAE": 36.01751284916659,
+      "RMSE": 36.19597624775844,
+      "unfiltered_values": {
+        "MAE": 36.351914292069125,
+        "RMSE": 36.525270136556045
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.33440144290253215,
+        "RMSE": -0.3292938887976078
+      }
+    },
+    {
+      "cohort": "camera_balanced_42",
+      "measurement": "right_hip",
+      "unit": "degrees",
+      "subject_count": 9,
+      "trial_count": 42,
+      "components": [
+        {
+          "group": "Cam0",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 21.805770267303156,
+          "RMSE": 24.30929420414313,
+          "nRMSE_percent": 24.41918556811832,
+          "correlation": 0.9582078168121425,
+          "ICC": 0.8301281114490617,
+          "mean_bias": 20.34317137758668,
+          "lower_loa_95": -4.369984326337198,
+          "upper_loa_95": 45.05632708151055
+        },
+        {
+          "group": "Cam1",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 33.53513518758816,
+          "RMSE": 36.15197168334042,
+          "nRMSE_percent": 37.48337192900927,
+          "correlation": 0.980509425218114,
+          "ICC": 0.7150363326114948,
+          "mean_bias": 33.34801300304076,
+          "lower_loa_95": 8.45269212659712,
+          "upper_loa_95": 58.2433338794844
+        },
+        {
+          "group": "Cam2",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 30.829236281737465,
+          "RMSE": 36.31406850032885,
+          "nRMSE_percent": 36.78082067534239,
+          "correlation": 0.9712155638187111,
+          "ICC": 0.7453517730494092,
+          "mean_bias": 29.822612205605644,
+          "lower_loa_95": -9.088860145015841,
+          "upper_loa_95": 68.73408455622713
+        },
+        {
+          "group": "Cam3",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 21.703716910423456,
+          "RMSE": 24.908672481359986,
+          "nRMSE_percent": 25.38886907972212,
+          "correlation": 0.9797371893727689,
+          "ICC": 0.8476163339932989,
+          "mean_bias": 19.12783279812364,
+          "lower_loa_95": -9.951954708223512,
+          "upper_loa_95": 48.207620304470794
+        },
+        {
+          "group": "Cam4",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 15.801870656062023,
+          "RMSE": 17.956080621185887,
+          "nRMSE_percent": 18.36889960254882,
+          "correlation": 0.9610403478728481,
+          "ICC": 0.8918803031894149,
+          "mean_bias": 13.05415745055706,
+          "lower_loa_95": -9.844377014693487,
+          "upper_loa_95": 35.952691915807605
+        }
+      ],
+      "MAE": 24.735145860622854,
+      "RMSE": 27.928017498071654,
+      "nRMSE_percent": 28.488229370948183,
+      "correlation": 0.970142068618917,
+      "ICC": 0.8060025708585359,
+      "mean_bias": 23.139157366982758,
+      "lower_loa_95": -4.960496813534585,
+      "upper_loa_95": 51.2388115475001,
+      "unfiltered_values": {
+        "MAE": 25.211711227127957,
+        "RMSE": 28.65791376303831,
+        "nRMSE_percent": 29.000508182024216,
+        "correlation": 0.9599426188124798,
+        "ICC": 0.7977221220041366,
+        "mean_bias": 23.168167240153334,
+        "lower_loa_95": -7.134495498719996,
+        "upper_loa_95": 53.47082997902666
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.4765653665051026,
+        "RMSE": -0.7298962649666549,
+        "nRMSE_percent": -0.5122788110760332,
+        "correlation": 0.010199449806437277,
+        "ICC": 0.00828044885439927,
+        "mean_bias": -0.029009873170576128,
+        "lower_loa_95": 2.1739986851854116,
+        "upper_loa_95": -2.232018431526562
+      }
+    },
+    {
+      "cohort": "camera_balanced_42",
+      "measurement": "right_hip_peak_flexion",
+      "unit": "degrees",
+      "subject_count": 9,
+      "trial_count": 42,
+      "components": [
+        {
+          "group": "Cam0",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 18.941653795502578,
+          "RMSE": 19.04619697687411
+        },
+        {
+          "group": "Cam1",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 38.31000854345554,
+          "RMSE": 38.33509158518963
+        },
+        {
+          "group": "Cam2",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 40.08645415121686,
+          "RMSE": 40.16290710396767
+        },
+        {
+          "group": "Cam3",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 30.596507908991292,
+          "RMSE": 30.785605305417242
+        },
+        {
+          "group": "Cam4",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 17.21428111058099,
+          "RMSE": 17.432391548641863
+        }
+      ],
+      "MAE": 29.029781101949453,
+      "RMSE": 29.1524385040181,
+      "unfiltered_values": {
+        "MAE": 29.029837468859064,
+        "RMSE": 29.15671518926771
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -5.6366909610972016e-05,
+        "RMSE": -0.004276685249610779
+      }
+    },
+    {
+      "cohort": "camera_balanced_42",
+      "measurement": "left_hip",
+      "unit": "degrees",
+      "subject_count": 9,
+      "trial_count": 42,
+      "components": [
+        {
+          "group": "Cam0",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 15.472087149102334,
+          "RMSE": 17.666459510994912,
+          "nRMSE_percent": 17.7840508818459,
+          "correlation": 0.936891049995276,
+          "ICC": 0.8625582942154971,
+          "mean_bias": 5.001586985259113,
+          "lower_loa_95": -22.526293428415805,
+          "upper_loa_95": 32.52946739893403
+        },
+        {
+          "group": "Cam1",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 23.406325638449168,
+          "RMSE": 27.462893909598,
+          "nRMSE_percent": 28.382090283967568,
+          "correlation": 0.9769098338889763,
+          "ICC": 0.8275531757433626,
+          "mean_bias": 21.576105504722463,
+          "lower_loa_95": -11.156668179377698,
+          "upper_loa_95": 54.30887918882263
+        },
+        {
+          "group": "Cam2",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 29.0353810168018,
+          "RMSE": 34.964364406716236,
+          "nRMSE_percent": 35.90523513151035,
+          "correlation": 0.9743808860292922,
+          "ICC": 0.7647975847352818,
+          "mean_bias": 26.811679827497375,
+          "lower_loa_95": -15.412054165752798,
+          "upper_loa_95": 69.03541382074756
+        },
+        {
+          "group": "Cam3",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 32.684354275714306,
+          "RMSE": 34.07431901756185,
+          "nRMSE_percent": 35.22346550862179,
+          "correlation": 0.987183814053528,
+          "ICC": 0.7323187880624179,
+          "mean_bias": 32.59459733851098,
+          "lower_loa_95": 13.880269982806857,
+          "upper_loa_95": 51.3089246942151
+        },
+        {
+          "group": "Cam4",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 27.126465140784354,
+          "RMSE": 29.629505424868512,
+          "nRMSE_percent": 30.784948369809246,
+          "correlation": 0.9670804778614284,
+          "ICC": 0.7565695428731027,
+          "mean_bias": 23.288384054031514,
+          "lower_loa_95": -7.127529221795924,
+          "upper_loa_95": 53.70429732985896
+        }
+      ],
+      "MAE": 25.54492264417039,
+      "RMSE": 28.7595084539479,
+      "nRMSE_percent": 29.61595803515097,
+      "correlation": 0.9684892123657001,
+      "ICC": 0.7887594771259325,
+      "mean_bias": 21.85447074200429,
+      "lower_loa_95": -8.468455002507074,
+      "upper_loa_95": 52.17739648651566,
+      "unfiltered_values": {
+        "MAE": 26.143592794652633,
+        "RMSE": 29.599553006609717,
+        "nRMSE_percent": 30.346873728024562,
+        "correlation": 0.9597442244299023,
+        "ICC": 0.7791928145177172,
+        "mean_bias": 22.1809671682791,
+        "lower_loa_95": -10.082331045641885,
+        "upper_loa_95": 54.444265382200086
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.598670150482242,
+        "RMSE": -0.8400445526618192,
+        "nRMSE_percent": -0.7309156928735909,
+        "correlation": 0.00874498793579781,
+        "ICC": 0.00956666260821537,
+        "mean_bias": -0.32649642627481157,
+        "lower_loa_95": 1.6138760431348107,
+        "upper_loa_95": -2.266868895684425
+      }
+    },
+    {
+      "cohort": "camera_balanced_42",
+      "measurement": "left_hip_peak_flexion",
+      "unit": "degrees",
+      "subject_count": 9,
+      "trial_count": 42,
+      "components": [
+        {
+          "group": "Cam0",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 12.319672389975823,
+          "RMSE": 12.938034820005447
+        },
+        {
+          "group": "Cam1",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 34.30786596786354,
+          "RMSE": 34.33844642155925
+        },
+        {
+          "group": "Cam2",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 40.376988434027865,
+          "RMSE": 40.437424704607224
+        },
+        {
+          "group": "Cam3",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 37.65068550389019,
+          "RMSE": 37.67205299652628
+        },
+        {
+          "group": "Cam4",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 26.72866795673196,
+          "RMSE": 26.843470133799787
+        }
+      ],
+      "MAE": 30.276776050497876,
+      "RMSE": 30.445885815299597,
+      "unfiltered_values": {
+        "MAE": 30.4685395685252,
+        "RMSE": 30.635677997182945
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.19176351802732228,
+        "RMSE": -0.18979218188334812
+      }
+    },
+    {
+      "cohort": "camera_balanced_42",
+      "measurement": "trunk_inclination",
+      "unit": "degrees",
+      "subject_count": 9,
+      "trial_count": 42,
+      "components": [
+        {
+          "group": "Cam0",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 2.3572024184045657,
+          "RMSE": 2.910728024815554,
+          "nRMSE_percent": 6.3898906925566585,
+          "correlation": 0.9947465963731861,
+          "ICC": 0.9835794830903838,
+          "mean_bias": -0.31383196139446057,
+          "lower_loa_95": -5.1260388030991875,
+          "upper_loa_95": 4.4983748803102666
+        },
+        {
+          "group": "Cam1",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 6.259339686868752,
+          "RMSE": 7.320045626715438,
+          "nRMSE_percent": 17.39278187633632,
+          "correlation": 0.9878109878291772,
+          "ICC": 0.860074338175257,
+          "mean_bias": -6.063069980973499,
+          "lower_loa_95": -13.720822739179663,
+          "upper_loa_95": 1.5946827772326628
+        },
+        {
+          "group": "Cam2",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 22.163233779212632,
+          "RMSE": 27.547001540814833,
+          "nRMSE_percent": 59.76347900325053,
+          "correlation": 0.47693937895329275,
+          "ICC": 0.02096132229240899,
+          "mean_bias": -22.13341722495118,
+          "lower_loa_95": -54.17727356743066,
+          "upper_loa_95": 9.910439117528291
+        },
+        {
+          "group": "Cam3",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 7.430163401862277,
+          "RMSE": 8.66921483762519,
+          "nRMSE_percent": 20.293603347631958,
+          "correlation": 0.9788161194346395,
+          "ICC": 0.8129854324742213,
+          "mean_bias": -7.213254256368413,
+          "lower_loa_95": -16.387419794883893,
+          "upper_loa_95": 1.9609112821470671
+        },
+        {
+          "group": "Cam4",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 3.1248066394756044,
+          "RMSE": 3.6613621862985366,
+          "nRMSE_percent": 8.553981630946538,
+          "correlation": 0.9916552663125161,
+          "ICC": 0.9664202877958853,
+          "mean_bias": -1.6143162665212554,
+          "lower_loa_95": -6.713775439229509,
+          "upper_loa_95": 3.485142906186998
+        }
+      ],
+      "MAE": 8.266949185164766,
+      "RMSE": 10.02167044325391,
+      "nRMSE_percent": 22.4787473101444,
+      "correlation": 0.8859936697805623,
+      "ICC": 0.7288041727656313,
+      "mean_bias": -7.467577938041762,
+      "lower_loa_95": -19.225066068764583,
+      "upper_loa_95": 4.289910192681058,
+      "unfiltered_values": {
+        "MAE": 8.611366445722012,
+        "RMSE": 10.530748485694406,
+        "nRMSE_percent": 22.92144945586082,
+        "correlation": 0.8770881372073847,
+        "ICC": 0.7235272728459291,
+        "mean_bias": -7.536919815700786,
+        "lower_loa_95": -20.423348218478868,
+        "upper_loa_95": 5.349508587077298
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.34441726055724686,
+        "RMSE": -0.5090780424404961,
+        "nRMSE_percent": -0.44270214571642086,
+        "correlation": 0.00890553257317761,
+        "ICC": 0.005276899919702149,
+        "mean_bias": 0.06934187765902422,
+        "lower_loa_95": 1.1982821497142844,
+        "upper_loa_95": -1.0595983943962404
+      }
+    },
+    {
+      "cohort": "camera_balanced_42",
+      "measurement": "squat_depth",
+      "unit": "normalized_length_ratio",
+      "subject_count": 9,
+      "trial_count": 42,
+      "components": [
+        {
+          "group": "Cam0",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 0.04733059932832033,
+          "RMSE": 0.04836513865521843,
+          "nRMSE_percent": 199.26028406307339,
+          "correlation": 0.7252499038703465,
+          "ICC": 0.18534491030734948,
+          "mean_bias": -0.04733059932832033,
+          "lower_loa_95": -0.06736328365261515,
+          "upper_loa_95": -0.027297915004025515
+        },
+        {
+          "group": "Cam1",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 0.052400644732236226,
+          "RMSE": 0.05358155292179385,
+          "nRMSE_percent": 241.40614235193775,
+          "correlation": 0.6529664945510114,
+          "ICC": 0.16346832657328164,
+          "mean_bias": -0.052400644732236226,
+          "lower_loa_95": -0.07315611611579972,
+          "upper_loa_95": -0.03164517334867273
+        },
+        {
+          "group": "Cam2",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 0.06159989402103504,
+          "RMSE": 0.06203156282340175,
+          "nRMSE_percent": 268.0928020979861,
+          "correlation": 0.8842568708676717,
+          "ICC": 0.1727663457432761,
+          "mean_bias": -0.06159989402103504,
+          "lower_loa_95": -0.07585910525107369,
+          "upper_loa_95": -0.04734068279099641
+        },
+        {
+          "group": "Cam3",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 0.041813377646410556,
+          "RMSE": 0.04255937638943494,
+          "nRMSE_percent": 183.7915103690425,
+          "correlation": 0.8151543216616013,
+          "ICC": 0.14929959661638376,
+          "mean_bias": -0.035778649763667486,
+          "lower_loa_95": -0.05327839364404244,
+          "upper_loa_95": -0.018278905883292534
+        },
+        {
+          "group": "Cam4",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 0.03605890955084321,
+          "RMSE": 0.03640379472064444,
+          "nRMSE_percent": 150.99855109963895,
+          "correlation": 0.9646200409431946,
+          "ICC": 0.2715229354164698,
+          "mean_bias": -0.03605890955084321,
+          "lower_loa_95": -0.04627985871557493,
+          "upper_loa_95": -0.025837960386111487
+        }
+      ],
+      "MAE": 0.04784068505576907,
+      "RMSE": 0.048588285102098686,
+      "nRMSE_percent": 208.70985799633573,
+      "correlation": 0.8084495263787652,
+      "ICC": 0.18848042293135217,
+      "mean_bias": -0.04663373947922046,
+      "lower_loa_95": -0.06318735147582119,
+      "upper_loa_95": -0.030080127482619734,
+      "unfiltered_values": {
+        "MAE": 0.046646177810187955,
+        "RMSE": 0.04759436950487789,
+        "nRMSE_percent": 210.15370210140276,
+        "correlation": 0.7801176784078513,
+        "ICC": 0.18406921687811884,
+        "mean_bias": -0.0454831677624005,
+        "lower_loa_95": -0.06352879718286215,
+        "upper_loa_95": -0.027437538341938846
+      },
+      "delta_vs_unfiltered": {
+        "MAE": 0.0011945072455811154,
+        "RMSE": 0.0009939155972207986,
+        "nRMSE_percent": -1.4438441050670292,
+        "correlation": 0.028331847970913926,
+        "ICC": 0.004411206053233335,
+        "mean_bias": -0.0011505717168199606,
+        "lower_loa_95": 0.0003414457070409632,
+        "upper_loa_95": -0.002642589140680888
+      }
+    },
+    {
+      "cohort": "camera_balanced_42",
+      "measurement": "lumbar_flexion_proxy",
+      "unit": "degrees",
+      "subject_count": 9,
+      "trial_count": 42,
+      "components": [
+        {
+          "group": "Cam0",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 11.317143491216477,
+          "RMSE": 13.459307128489234,
+          "correlation": 0.9717305240144805
+        },
+        {
+          "group": "Cam1",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 6.997351756707134,
+          "RMSE": 8.04351926849528,
+          "correlation": 0.9644484809125242
+        },
+        {
+          "group": "Cam2",
+          "trial_count": 9,
+          "subjects": [
+            "subject2",
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 12.681927838496547,
+          "RMSE": 15.75527426015096,
+          "correlation": 0.4560619677123212
+        },
+        {
+          "group": "Cam3",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 6.575478089620296,
+          "RMSE": 7.658763849735674,
+          "correlation": 0.9548043097149064
+        },
+        {
+          "group": "Cam4",
+          "trial_count": 8,
+          "subjects": [
+            "subject3",
+            "subject4",
+            "subject5",
+            "subject7",
+            "subject8",
+            "subject9",
+            "subject10",
+            "subject11"
+          ],
+          "MAE": 10.554238034581738,
+          "RMSE": 12.416878757133633,
+          "correlation": 0.9739147202831313
+        }
+      ],
+      "MAE": 9.625227842124438,
+      "RMSE": 11.466748652800955,
+      "correlation": 0.8641920005274727,
+      "unfiltered_values": {
+        "MAE": 9.654403013200714,
+        "RMSE": 11.541011077476275,
+        "correlation": 0.8591437134387521
+      },
+      "delta_vs_unfiltered": {
+        "MAE": -0.02917517107627532,
+        "RMSE": -0.07426242467531985,
+        "correlation": 0.005048287088720627
+      }
+    }
+  ],
+  "weighting": {
+    "complete_5view_n8": "mean of eight subject means, each containing exactly five views",
+    "camera_balanced_42": "mean of five camera means, each containing eight or nine subjects"
+  },
+  "notes": [
+    "Trial statistics are averaged; correlations, ICC(A,1), RMSE, nRMSE and LoA are not recomputed by concatenating frames.",
+    "Lumbar flexion proxy is supplementary and is excluded from the six primary measurement rows."
+  ]
+}

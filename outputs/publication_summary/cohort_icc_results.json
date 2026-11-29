@@ -1,0 +1,426 @@
+{
+  "straight_on": {
+    "right_knee": {
+      "unit": "degrees",
+      "ICC_A1": 0.9021656690331563,
+      "participant_count": 20,
+      "included_participants": [
+        "participant1",
+        "participant2",
+        "participant3",
+        "participant4",
+        "participant5",
+        "participant6",
+        "participant7",
+        "participant8",
+        "participant10",
+        "participant11",
+        "participant12",
+        "participant13",
+        "participant14",
+        "participant15",
+        "participant16",
+        "participant17",
+        "participant18",
+        "participant19",
+        "participant20",
+        "participant21"
+      ],
+      "included_with_review": [],
+      "excluded_participants": {
+        "participant9": "incomplete baseline trial or unavailable peak"
+      },
+      "trial_peak_definition": "mean of two accepted repetition peaks per baseline recording",
+      "review_flag": true,
+      "review_reason": "some participants lack complete baseline peaks"
+    },
+    "left_knee": {
+      "unit": "degrees",
+      "ICC_A1": 0.8866927308766959,
+      "participant_count": 20,
+      "included_participants": [
+        "participant1",
+        "participant2",
+        "participant3",
+        "participant4",
+        "participant5",
+        "participant6",
+        "participant7",
+        "participant8",
+        "participant10",
+        "participant11",
+        "participant12",
+        "participant13",
+        "participant14",
+        "participant15",
+        "participant16",
+        "participant17",
+        "participant18",
+        "participant19",
+        "participant20",
+        "participant21"
+      ],
+      "included_with_review": [],
+      "excluded_participants": {
+        "participant9": "incomplete baseline trial or unavailable peak"
+      },
+      "trial_peak_definition": "mean of two accepted repetition peaks per baseline recording",
+      "review_flag": true,
+      "review_reason": "some participants lack complete baseline peaks"
+    },
+    "right_hip": {
+      "unit": "degrees",
+      "ICC_A1": 0.8387047129863083,
+      "participant_count": 20,
+      "included_participants": [
+        "participant1",
+        "participant2",
+        "participant3",
+        "participant4",
+        "participant5",
+        "participant6",
+        "participant7",
+        "participant8",
+        "participant10",
+        "participant11",
+        "participant12",
+        "participant13",
+        "participant14",
+        "participant15",
+        "participant16",
+        "participant17",
+        "participant18",
+        "participant19",
+        "participant20",
+        "participant21"
+      ],
+      "included_with_review": [],
+      "excluded_participants": {
+        "participant9": "incomplete baseline trial or unavailable peak"
+      },
+      "trial_peak_definition": "mean of two accepted repetition peaks per baseline recording",
+      "review_flag": true,
+      "review_reason": "some participants lack complete baseline peaks"
+    },
+    "left_hip": {
+      "unit": "degrees",
+      "ICC_A1": 0.8519383908876039,
+      "participant_count": 20,
+      "included_participants": [
+        "participant1",
+        "participant2",
+        "participant3",
+        "participant4",
+        "participant5",
+        "participant6",
+        "participant7",
+        "participant8",
+        "participant10",
+        "participant11",
+        "participant12",
+        "participant13",
+        "participant14",
+        "participant15",
+        "participant16",
+        "participant17",
+        "participant18",
+        "participant19",
+        "participant20",
+        "participant21"
+      ],
+      "included_with_review": [],
+      "excluded_participants": {
+        "participant9": "incomplete baseline trial or unavailable peak"
+      },
+      "trial_peak_definition": "mean of two accepted repetition peaks per baseline recording",
+      "review_flag": true,
+      "review_reason": "some participants lack complete baseline peaks"
+    },
+    "trunk_inclination": {
+      "unit": "degrees",
+      "ICC_A1": 0.8131071195398052,
+      "participant_count": 20,
+      "included_participants": [
+        "participant1",
+        "participant2",
+        "participant3",
+        "participant4",
+        "participant5",
+        "participant6",
+        "participant7",
+        "participant8",
+        "participant10",
+        "participant11",
+        "participant12",
+        "participant13",
+        "participant14",
+        "participant15",
+        "participant16",
+        "participant17",
+        "participant18",
+        "participant19",
+        "participant20",
+        "participant21"
+      ],
+      "included_with_review": [],
+      "excluded_participants": {
+        "participant9": "incomplete baseline trial or unavailable peak"
+      },
+      "trial_peak_definition": "mean of two accepted repetition peaks per baseline recording",
+      "review_flag": true,
+      "review_reason": "some participants lack complete baseline peaks"
+    },
+    "squat_depth": {
+      "unit": "normalized_length_ratio",
+      "ICC_A1": 0.9846947817212516,
+      "participant_count": 20,
+      "included_participants": [
+        "participant1",
+        "participant2",
+        "participant3",
+        "participant4",
+        "participant5",
+        "participant6",
+        "participant7",
+        "participant8",
+        "participant10",
+        "participant11",
+        "participant12",
+        "participant13",
+        "participant14",
+        "participant15",
+        "participant16",
+        "participant17",
+        "participant18",
+        "participant19",
+        "participant20",
+        "participant21"
+      ],
+      "included_with_review": [],
+      "excluded_participants": {
+        "participant9": "incomplete baseline trial or unavailable peak"
+      },
+      "trial_peak_definition": "mean of two accepted repetition peaks per baseline recording",
+      "review_flag": true,
+      "review_reason": "some participants lack complete baseline peaks"
+    }
+  },
+  "45_degree": {
+    "right_knee": {
+      "unit": "degrees",
+      "ICC_A1": 0.9668879716812754,
+      "participant_count": 19,
+      "included_participants": [
+        "participant1",
+        "participant2",
+        "participant3",
+        "participant4",
+        "participant5",
+        "participant6",
+        "participant7",
+        "participant10",
+        "participant11",
+        "participant12",
+        "participant13",
+        "participant14",
+        "participant15",
+        "participant16",
+        "participant17",
+        "participant18",
+        "participant19",
+        "participant20",
+        "participant21"
+      ],
+      "included_with_review": [
+        "participant2"
+      ],
+      "excluded_participants": {
+        "participant8": "incomplete baseline trial or unavailable peak",
+        "participant9": "incomplete baseline trial or unavailable peak"
+      },
+      "trial_peak_definition": "mean of two accepted repetition peaks per baseline recording",
+      "review_flag": true,
+      "review_reason": "included baseline trials require researcher review; some participants lack complete baseline peaks"
+    },
+    "left_knee": {
+      "unit": "degrees",
+      "ICC_A1": 0.97740889638476,
+      "participant_count": 19,
+      "included_participants": [
+        "participant1",
+        "participant2",
+        "participant3",
+        "participant4",
+        "participant5",
+        "participant6",
+        "participant7",
+        "participant10",
+        "participant11",
+        "participant12",
+        "participant13",
+        "participant14",
+        "participant15",
+        "participant16",
+        "participant17",
+        "participant18",
+        "participant19",
+        "participant20",
+        "participant21"
+      ],
+      "included_with_review": [
+        "participant2"
+      ],
+      "excluded_participants": {
+        "participant8": "incomplete baseline trial or unavailable peak",
+        "participant9": "incomplete baseline trial or unavailable peak"
+      },
+      "trial_peak_definition": "mean of two accepted repetition peaks per baseline recording",
+      "review_flag": true,
+      "review_reason": "included baseline trials require researcher review; some participants lack complete baseline peaks"
+    },
+    "right_hip": {
+      "unit": "degrees",
+      "ICC_A1": 0.9863479437614937,
+      "participant_count": 19,
+      "included_participants": [
+        "participant1",
+        "participant2",
+        "participant3",
+        "participant4",
+        "participant5",
+        "participant6",
+        "participant7",
+        "participant10",
+        "participant11",
+        "participant12",
+        "participant13",
+        "participant14",
+        "participant15",
+        "participant16",
+        "participant17",
+        "participant18",
+        "participant19",
+        "participant20",
+        "participant21"
+      ],
+      "included_with_review": [
+        "participant2"
+      ],
+      "excluded_participants": {
+        "participant8": "incomplete baseline trial or unavailable peak",
+        "participant9": "incomplete baseline trial or unavailable peak"
+      },
+      "trial_peak_definition": "mean of two accepted repetition peaks per baseline recording",
+      "review_flag": true,
+      "review_reason": "included baseline trials require researcher review; some participants lack complete baseline peaks"
+    },
+    "left_hip": {
+      "unit": "degrees",
+      "ICC_A1": 0.9857219429368778,
+      "participant_count": 19,
+      "included_participants": [
+        "participant1",
+        "participant2",
+        "participant3",
+        "participant4",
+        "participant5",
+        "participant6",
+        "participant7",
+        "participant10",
+        "participant11",
+        "participant12",
+        "participant13",
+        "participant14",
+        "participant15",
+        "participant16",
+        "participant17",
+        "participant18",
+        "participant19",
+        "participant20",
+        "participant21"
+      ],
+      "included_with_review": [
+        "participant2"
+      ],
+      "excluded_participants": {
+        "participant8": "incomplete baseline trial or unavailable peak",
+        "participant9": "incomplete baseline trial or unavailable peak"
+      },
+      "trial_peak_definition": "mean of two accepted repetition peaks per baseline recording",
+      "review_flag": true,
+      "review_reason": "included baseline trials require researcher review; some participants lack complete baseline peaks"
+    },
+    "trunk_inclination": {
+      "unit": "degrees",
+      "ICC_A1": 0.9707613185110271,
+      "participant_count": 19,
+      "included_participants": [
+        "participant1",
+        "participant2",
+        "participant3",
+        "participant4",
+        "participant5",
+        "participant6",
+        "participant7",
+        "participant10",
+        "participant11",
+        "participant12",
+        "participant13",
+        "participant14",
+        "participant15",
+        "participant16",
+        "participant17",
+        "participant18",
+        "participant19",
+        "participant20",
+        "participant21"
+      ],
+      "included_with_review": [
+        "participant2"
+      ],
+      "excluded_participants": {
+        "participant8": "incomplete baseline trial or unavailable peak",
+        "participant9": "incomplete baseline trial or unavailable peak"
+      },
+      "trial_peak_definition": "mean of two accepted repetition peaks per baseline recording",
+      "review_flag": true,
+      "review_reason": "included baseline trials require researcher review; some participants lack complete baseline peaks"
+    },
+    "squat_depth": {
+      "unit": "normalized_length_ratio",
+      "ICC_A1": 0.9841626665559778,
+      "participant_count": 19,
+      "included_participants": [
+        "participant1",
+        "participant2",
+        "participant3",
+        "participant4",
+        "participant5",
+        "participant6",
+        "participant7",
+        "participant10",
+        "participant11",
+        "participant12",
+        "participant13",
+        "participant14",
+        "participant15",
+        "participant16",
+        "participant17",
+        "participant18",
+        "participant19",
+        "participant20",
+        "participant21"
+      ],
+      "included_with_review": [
+        "participant2"
+      ],
+      "excluded_participants": {
+        "participant8": "incomplete baseline trial or unavailable peak",
+        "participant9": "incomplete baseline trial or unavailable peak"
+      },
+      "trial_peak_definition": "mean of two accepted repetition peaks per baseline recording",
+      "review_flag": true,
+      "review_reason": "included baseline trials require researcher review; some participants lack complete baseline peaks"
+    }
+  }
+}

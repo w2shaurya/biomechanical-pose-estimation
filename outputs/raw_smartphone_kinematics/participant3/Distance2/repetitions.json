@@ -1,0 +1,69 @@
+{
+  "segmentation_version": 3,
+  "expected_repetitions": 2,
+  "accepted_repetitions": 1,
+  "review_required": true,
+  "review_reasons": [
+    "1 of 2 expected repetitions accepted"
+  ],
+  "candidate_count": 2,
+  "segmentation_settings": {
+    "peak_prominence_degrees": 20.0,
+    "peak_separation_seconds": 0.75,
+    "upright_plateau_seconds": 0.2,
+    "short_pre_plateau_seconds": 0.1,
+    "short_pre_plateau_max_knee_range_degrees": 5.0,
+    "short_pre_plateau_max_hip_range_body_heights": 0.005,
+    "short_pre_plateau_max_ankle_range_body_heights": 0.01,
+    "pre_plateau_extension_tolerance_degrees": 5.0,
+    "return_extension_tolerance_degrees": 7.0,
+    "minimum_knee_excursion_degrees": 30.0,
+    "minimum_normalized_hip_descent": 0.1,
+    "minimum_duration_seconds": 0.5,
+    "maximum_duration_seconds": 15.0,
+    "minimum_valid_fraction": 0.8,
+    "maximum_missing_gap_seconds": 0.25,
+    "maximum_ankle_drift_body_heights": 0.15,
+    "maximum_plateau_hip_range_body_heights": 0.05,
+    "maximum_plateau_ankle_range_body_heights": 0.05,
+    "maximum_return_hip_difference_body_heights": 0.08,
+    "maximum_hip_peak_offset_seconds": 1.0
+  },
+  "candidates": [
+    {
+      "peak_frame": 25,
+      "peak_time": 0.8333333333333334,
+      "prominence_degrees": 120.33128447750681,
+      "accepted": false,
+      "reasons": [
+        "no_pre_descent_upright_plateau"
+      ]
+    },
+    {
+      "peak_frame": 90,
+      "peak_time": 3.0,
+      "prominence_degrees": 130.44068143191808,
+      "accepted": true,
+      "reasons": [],
+      "baseline_anchor_method": "standard_pre_descent_plateau",
+      "start_frame": 66,
+      "end_frame": 109,
+      "start_time": 2.2,
+      "end_time": 3.633333333333333,
+      "baseline_start_frame": 61,
+      "baseline_end_frame": 66,
+      "baseline_knee_angle_degrees": 164.98654243202986,
+      "baseline_hip_y_px": 1924.6309252385547,
+      "baseline_ankle_y_px": 2557.2086745042134,
+      "baseline_ankle_x_px": 1090.3720761887707,
+      "baseline_vertical_separation_px": 632.5777492656587,
+      "knee_excursion_degrees": 131.02633087331301,
+      "maximum_normalized_hip_descent": 0.5618707022983231,
+      "duration_seconds": 1.4333333333333327,
+      "valid_fraction": 1.0,
+      "maximum_missing_gap_seconds": 0.0,
+      "maximum_ankle_drift_body_heights": 0.020658382085382072,
+      "rep_id": 1
+    }
+  ]
+}

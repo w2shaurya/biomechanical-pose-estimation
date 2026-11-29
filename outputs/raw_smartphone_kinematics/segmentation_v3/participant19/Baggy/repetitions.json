@@ -1,0 +1,61 @@
+{
+  "segmentation_version": 3,
+  "expected_repetitions": 2,
+  "accepted_repetitions": 0,
+  "review_required": true,
+  "review_reasons": [
+    "0 of 2 expected repetitions accepted"
+  ],
+  "candidate_count": 1,
+  "segmentation_settings": {
+    "peak_prominence_degrees": 20.0,
+    "peak_separation_seconds": 0.75,
+    "upright_plateau_seconds": 0.2,
+    "short_pre_plateau_seconds": 0.1,
+    "short_pre_plateau_max_knee_range_degrees": 5.0,
+    "short_pre_plateau_max_hip_range_body_heights": 0.005,
+    "short_pre_plateau_max_ankle_range_body_heights": 0.01,
+    "pre_plateau_extension_tolerance_degrees": 5.0,
+    "return_extension_tolerance_degrees": 7.0,
+    "minimum_knee_excursion_degrees": 30.0,
+    "minimum_normalized_hip_descent": 0.1,
+    "minimum_duration_seconds": 0.5,
+    "maximum_duration_seconds": 15.0,
+    "minimum_valid_fraction": 0.8,
+    "maximum_missing_gap_seconds": 0.25,
+    "maximum_ankle_drift_body_heights": 0.15,
+    "maximum_plateau_hip_range_body_heights": 0.05,
+    "maximum_plateau_ankle_range_body_heights": 0.05,
+    "maximum_return_hip_difference_body_heights": 0.08,
+    "maximum_hip_peak_offset_seconds": 1.0
+  },
+  "candidates": [
+    {
+      "peak_frame": 111,
+      "peak_time": 3.7,
+      "prominence_degrees": 22.512068121317185,
+      "accepted": false,
+      "reasons": [
+        "insufficient_knee_excursion"
+      ],
+      "baseline_anchor_method": "standard_pre_descent_plateau",
+      "start_frame": 25,
+      "end_frame": 123,
+      "start_time": 0.8333333333333334,
+      "end_time": 4.1,
+      "baseline_start_frame": 20,
+      "baseline_end_frame": 25,
+      "baseline_knee_angle_degrees": 142.02207680317895,
+      "baseline_hip_y_px": 2303.53726313665,
+      "baseline_ankle_y_px": 3228.266150868031,
+      "baseline_ankle_x_px": 1096.3066165388911,
+      "baseline_vertical_separation_px": 924.7288877313813,
+      "knee_excursion_degrees": 23.550922999967185,
+      "maximum_normalized_hip_descent": 0.28287359559061553,
+      "duration_seconds": 3.266666666666666,
+      "valid_fraction": 1.0,
+      "maximum_missing_gap_seconds": 0.0,
+      "maximum_ankle_drift_body_heights": 0.0869351532137116
+    }
+  ]
+}

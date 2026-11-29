@@ -1,0 +1,246 @@
+{
+  "movement": "squats1",
+  "fit_fraction": 0.3,
+  "reuse_existing": false,
+  "metrics_schema_version": 4,
+  "requested_trials": 45,
+  "trials": [
+    {
+      "subject": "subject10",
+      "camera": "Cam0",
+      "status": "complete"
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam1",
+      "status": "complete"
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam2",
+      "status": "complete"
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam3",
+      "status": "complete"
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam4",
+      "status": "complete"
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam0",
+      "status": "complete"
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam1",
+      "status": "complete"
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam2",
+      "status": "complete"
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam3",
+      "status": "complete"
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam4",
+      "status": "complete"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam0",
+      "status": "complete"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "status": "complete"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam2",
+      "status": "complete",
+      "resumed": true
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "status": "complete",
+      "resumed": true
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "status": "complete",
+      "resumed": true
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam0",
+      "status": "complete"
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam1",
+      "status": "complete"
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam2",
+      "status": "complete"
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam3",
+      "status": "complete"
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam4",
+      "status": "complete"
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam0",
+      "status": "complete"
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam1",
+      "status": "complete"
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam2",
+      "status": "complete"
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam3",
+      "status": "complete"
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam4",
+      "status": "complete"
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam0",
+      "status": "complete",
+      "resumed": true
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam1",
+      "status": "complete",
+      "resumed": true
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam2",
+      "status": "complete",
+      "resumed": true
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam3",
+      "status": "complete",
+      "resumed": true
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam4",
+      "status": "complete",
+      "resumed": true
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam0",
+      "status": "complete"
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam1",
+      "status": "complete"
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam2",
+      "status": "complete"
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam3",
+      "status": "complete"
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam4",
+      "status": "complete"
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam0",
+      "status": "complete"
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam1",
+      "status": "complete"
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam2",
+      "status": "complete"
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam3",
+      "status": "complete"
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam4",
+      "status": "complete"
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam0",
+      "status": "complete"
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam1",
+      "status": "complete"
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam2",
+      "status": "complete"
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam3",
+      "status": "complete"
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam4",
+      "status": "complete"
+    }
+  ],
+  "successful_trials": 45,
+  "failed_trials": 0,
+  "aggregate_metrics_csv": "outputs/lab_validation/v4/batches/squats1_aggregate_metrics.csv",
+  "aggregate_summary_json": "outputs/lab_validation/v4/batches/squats1_aggregate_summary.json"
+}
