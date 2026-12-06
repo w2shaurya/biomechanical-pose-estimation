@@ -1,0 +1,494 @@
+{
+  "schema_version": 2,
+  "protocol_id": "coordinate_representation_v2",
+  "stage": "pilot",
+  "timing_flags": {
+    "all_three_subject2_views_verified": true,
+    "all_45_pairs_cycle_identity_verified": false
+  },
+  "corrected_45_manifest": null,
+  "all_five_extraction_parity_passed": true,
+  "qualified_rotation_checks_passed": true,
+  "explicit_visual_review": {
+    "reviewer": "Codex visual inspection of the five newly generated four-phase sheets and five calibration sheets",
+    "reference_scope": "Qualified orthographic vector rotation only; historical registration and perspective limitations retained",
+    "views": {
+      "Cam0": {
+        "status": "pass",
+        "notes": "Reviewed standing 176, descent 208, bottom 237, recovery 266. Correct portrait orientation and forward-lean direction; upright and bottom evidence are visible. Signed angular differences remain raw. No origin-dependent landmark overlay is claimed.",
+        "evidence_sha256": {
+          "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam0_angular_diagnostic.png": "a2b76629b4260b4ffd3b7042a88101514ce7c9e2fb43c706bdfeae0ce8d860f0"
+        },
+        "phase_review": {
+          "standing": "pass: phase is visible and portrait orientation consistent",
+          "descent": "pass: phase is visible and portrait orientation consistent",
+          "bottom": "pass: phase is visible and portrait orientation consistent",
+          "recovery": "pass: phase is visible and portrait orientation consistent"
+        }
+      },
+      "Cam1": {
+        "status": "pass",
+        "notes": "Reviewed standing 183, descent 212, bottom 237, recovery 273. Oblique view shows the expected continuous squat phases. The laboratory-vector angle increases at descent/bottom and returns toward upright. No axes or unit inversion is visible.",
+        "evidence_sha256": {
+          "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam1_angular_diagnostic.png": "888dab810995a67b41537719ca75dfd3f5cd16dcfb6af0219b5f7a881278661b"
+        },
+        "phase_review": {
+          "standing": "pass: phase is visible and portrait orientation consistent",
+          "descent": "pass: phase is visible and portrait orientation consistent",
+          "bottom": "pass: phase is visible and portrait orientation consistent",
+          "recovery": "pass: phase is visible and portrait orientation consistent"
+        }
+      },
+      "Cam2": {
+        "status": "pass",
+        "notes": "Reviewed standing 186, descent 219, bottom 235, recovery 280. Frontal view and anatomical left-right orientation are consistent. Bottom image inclination 1.4 degrees versus laboratory orthographic 19.2 degrees is retained as real disagreement, not used to choose or fit a transform.",
+        "evidence_sha256": {
+          "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam2_angular_diagnostic.png": "686bd1a7ed03bfa55264c04978d586920865ca6ba0e2606df8119475cefeb268"
+        },
+        "phase_review": {
+          "standing": "pass: phase is visible and portrait orientation consistent",
+          "descent": "pass: phase is visible and portrait orientation consistent",
+          "bottom": "pass: phase is visible and portrait orientation consistent",
+          "recovery": "pass: phase is visible and portrait orientation consistent"
+        }
+      },
+      "Cam3": {
+        "status": "pass",
+        "notes": "Reviewed standing 188, descent 221, bottom 237, recovery 282. Opposite oblique view shows the correct four phases; torso lean is present at bottom and near upright at recovery. Angular differences are preserved without correction.",
+        "evidence_sha256": {
+          "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam3_angular_diagnostic.png": "3112a73a2573c6dac7eb19a9e06362cd992ccb563620485ac7f144c36b8853b0"
+        },
+        "phase_review": {
+          "standing": "pass: phase is visible and portrait orientation consistent",
+          "descent": "pass: phase is visible and portrait orientation consistent",
+          "bottom": "pass: phase is visible and portrait orientation consistent",
+          "recovery": "pass: phase is visible and portrait orientation consistent"
+        }
+      },
+      "Cam4": {
+        "status": "pass",
+        "notes": "Reviewed standing 175, descent 207, bottom 229, recovery 266. Opposite lateral view is upright in portrait pixels; descent and bottom show forward flexion with recovery to upright. Calibration tilt is descriptive; no standing-angle subtraction is applied.",
+        "evidence_sha256": {
+          "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam4_angular_diagnostic.png": "6c7c09300b41e8463622253b90219250d3bdcf44ff8440554ef34d0747c85b14"
+        },
+        "phase_review": {
+          "standing": "pass: phase is visible and portrait orientation consistent",
+          "descent": "pass: phase is visible and portrait orientation consistent",
+          "bottom": "pass: phase is visible and portrait orientation consistent",
+          "recovery": "pass: phase is visible and portrait orientation consistent"
+        }
+      }
+    },
+    "optional_local_calibration_evidence": {
+      "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/pilot_checkerboard_verification.json": {
+        "sha256": "c8b141f66d6e38ce8e3ca7c50c9167b2b045223adba43dcaf1895003bf02f5e6",
+        "scope": "local_only",
+        "required": false
+      },
+      "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/pilot_pixel_geometry_check_sequential.json": {
+        "sha256": "b1f6fd4a03282f2f3393ae9294bb0f3e623fe2a6a6987e0e5a9258aa1f11dce3",
+        "scope": "local_only",
+        "required": false
+      }
+    },
+    "world_trunk_agreement": "withheld: no independent world-axis registration"
+  },
+  "visual_review_passed": true,
+  "downstream_batch_authorized": true,
+  "reference": "Orthographic camera-plane trunk inclination; not pinhole endpoint projection",
+  "world_trunk_agreement": "withheld_unverified_axis_registration",
+  "views": [
+    {
+      "subject": "subject2",
+      "camera": "Cam0",
+      "view_angle_degrees": -70,
+      "extraction_parity": {
+        "saved_frames": 471,
+        "fresh_frames": 471,
+        "frame_count_agreement": true,
+        "frame_ids_equal": true,
+        "timestamp_maximum_difference": 4.440892098500626e-16,
+        "dimensions_equal": true,
+        "pose_detected_equal": true,
+        "NaN_mask_agreement": true,
+        "NaN_mask_agreement_fraction": 1.0,
+        "compared_NaN_mask_cells": 62172,
+        "coordinates_xyz": {
+          "count": 46629,
+          "maximum_absolute_difference": 1.1102230246251565e-16,
+          "median_absolute_difference": 0.0
+        },
+        "visibility": {
+          "count": 15543,
+          "maximum_absolute_difference": 1.1102230246251565e-16,
+          "median_absolute_difference": 0.0
+        },
+        "passed": true,
+        "reasons": [],
+        "absolute_tolerance": 1e-06,
+        "compared_landmarks": 33
+      },
+      "decoder": {
+        "decoded_frame_count": 471,
+        "reported_frame_count": 480,
+        "fps": 60.0,
+        "orientation_metadata_degrees": 0,
+        "manual_rotation": false,
+        "decoded_dimensions": [
+          [
+            720,
+            1280
+          ]
+        ],
+        "video_sha256": "7e94570c770ea311af23d5d3abfd46f19fafd4891e1c94af62079dedb36c28e9",
+        "one_uninterrupted_pass": true,
+        "selected_frame_ids": {
+          "standing": 176,
+          "descent": 208,
+          "bottom": 237,
+          "recovery": 266
+        }
+      },
+      "retained_frozen_pair": true,
+      "numerical_files": {
+        "outputs/validation_extensions/coordinates/v2/fresh_image_landmarks/subject2/Cam0.csv": "3e4e417d797d112e746f112f946a6ea0c4d903e6479e143c867bcabc936dbc07",
+        "outputs/validation_extensions/coordinates/v2/world_landmarks/subject2/Cam0/pose_world_landmarks.csv": "e484782a1351b9de2d5b86016f6d2055228eefa949feabb75d2403fd6ec7f968",
+        "outputs/validation_extensions/coordinates/v2/world_landmarks/subject2/Cam0/pose_world_landmarks_smoothed.csv": "15357c74a1096b7d98dc9f6ace8391206e15eca23c58614790e888344ab8809e",
+        "outputs/validation_extensions/coordinates/v2/pilot_angular_inputs/subject2/Cam0.csv": "b15726863c0a076972b8bdf69d38fe85eb0d4641645dbd7590b740aa3b461a6f"
+      },
+      "optional_local_provenance": {
+        "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam0_angular_diagnostic.png": {
+          "path": "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam0_angular_diagnostic.png",
+          "sha256": "a2b76629b4260b4ffd3b7042a88101514ce7c9e2fb43c706bdfeae0ce8d860f0",
+          "required": false,
+          "scope": "local_only",
+          "frame_ids": {
+            "standing": 176,
+            "descent": 208,
+            "bottom": 237,
+            "recovery": 266
+          },
+          "lab_cycle_id": 3,
+          "role": "angular_sanity_only_not_pixel_registration"
+        }
+      },
+      "diagnostic_offset_seconds": 0.030000000000002025,
+      "diagnostic_offset_role": "frozen42_saved_offset"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "view_angle_degrees": -45,
+      "extraction_parity": {
+        "saved_frames": 471,
+        "fresh_frames": 471,
+        "frame_count_agreement": true,
+        "frame_ids_equal": true,
+        "timestamp_maximum_difference": 4.440892098500626e-16,
+        "dimensions_equal": true,
+        "pose_detected_equal": true,
+        "NaN_mask_agreement": true,
+        "NaN_mask_agreement_fraction": 1.0,
+        "compared_NaN_mask_cells": 62172,
+        "coordinates_xyz": {
+          "count": 46629,
+          "maximum_absolute_difference": 2.220446049250313e-16,
+          "median_absolute_difference": 0.0
+        },
+        "visibility": {
+          "count": 15543,
+          "maximum_absolute_difference": 1.1102230246251565e-16,
+          "median_absolute_difference": 0.0
+        },
+        "passed": true,
+        "reasons": [],
+        "absolute_tolerance": 1e-06,
+        "compared_landmarks": 33
+      },
+      "decoder": {
+        "decoded_frame_count": 471,
+        "reported_frame_count": 480,
+        "fps": 60.0,
+        "orientation_metadata_degrees": 0,
+        "manual_rotation": false,
+        "decoded_dimensions": [
+          [
+            720,
+            1280
+          ]
+        ],
+        "video_sha256": "9691cb59a1b7734efc8cb3208140a9a6da86ba5b4308a129a7ca19e6f6ea7a28",
+        "one_uninterrupted_pass": true,
+        "selected_frame_ids": {
+          "standing": 183,
+          "descent": 212,
+          "bottom": 233,
+          "recovery": 273
+        }
+      },
+      "retained_frozen_pair": false,
+      "numerical_files": {
+        "outputs/validation_extensions/coordinates/v2/fresh_image_landmarks/subject2/Cam1.csv": "0cf2a106a6b8413e7fc6d8a277a0a593e176f0452962f157227341f6e337415b",
+        "outputs/validation_extensions/coordinates/v2/world_landmarks/subject2/Cam1/pose_world_landmarks.csv": "170f7384bbe55049260c2bb31e38b0ffae294b06c683a96f8fc7140ad22e9b6b",
+        "outputs/validation_extensions/coordinates/v2/world_landmarks/subject2/Cam1/pose_world_landmarks_smoothed.csv": "53cbc976a0647602d73acbdcc3d4951d92bb86194b90f4c3c886cdc38c74bc51",
+        "outputs/validation_extensions/coordinates/v2/pilot_angular_inputs/subject2/Cam1.csv": "4ec42bf6973f7e675a1f5e8f8dbdcf99c31afb10159247dc1d080cf268829046"
+      },
+      "optional_local_provenance": {
+        "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam1_angular_diagnostic.png": {
+          "path": "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam1_angular_diagnostic.png",
+          "sha256": "888dab810995a67b41537719ca75dfd3f5cd16dcfb6af0219b5f7a881278661b",
+          "required": false,
+          "scope": "local_only",
+          "frame_ids": {
+            "standing": 183,
+            "descent": 212,
+            "bottom": 233,
+            "recovery": 273
+          },
+          "lab_cycle_id": 3,
+          "role": "angular_sanity_only_not_pixel_registration"
+        }
+      },
+      "diagnostic_offset_seconds": 0.13000000000000167,
+      "diagnostic_offset_role": "v3_audited_offset_for_excluded_view_diagnostics_only"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam2",
+      "view_angle_degrees": 0,
+      "extraction_parity": {
+        "saved_frames": 471,
+        "fresh_frames": 471,
+        "frame_count_agreement": true,
+        "frame_ids_equal": true,
+        "timestamp_maximum_difference": 4.440892098500626e-16,
+        "dimensions_equal": true,
+        "pose_detected_equal": true,
+        "NaN_mask_agreement": true,
+        "NaN_mask_agreement_fraction": 1.0,
+        "compared_NaN_mask_cells": 62172,
+        "coordinates_xyz": {
+          "count": 46629,
+          "maximum_absolute_difference": 2.220446049250313e-16,
+          "median_absolute_difference": 0.0
+        },
+        "visibility": {
+          "count": 15543,
+          "maximum_absolute_difference": 1.1102230246251565e-16,
+          "median_absolute_difference": 0.0
+        },
+        "passed": true,
+        "reasons": [],
+        "absolute_tolerance": 1e-06,
+        "compared_landmarks": 33
+      },
+      "decoder": {
+        "decoded_frame_count": 471,
+        "reported_frame_count": 480,
+        "fps": 60.0,
+        "orientation_metadata_degrees": 0,
+        "manual_rotation": false,
+        "decoded_dimensions": [
+          [
+            720,
+            1280
+          ]
+        ],
+        "video_sha256": "5aaafb4a6ecf7bd718bbdb108f5a7a30d492c63a764f6c50dd93c1a27cfe425f",
+        "one_uninterrupted_pass": true,
+        "selected_frame_ids": {
+          "standing": 186,
+          "descent": 219,
+          "bottom": 235,
+          "recovery": 280
+        }
+      },
+      "retained_frozen_pair": true,
+      "numerical_files": {
+        "outputs/validation_extensions/coordinates/v2/fresh_image_landmarks/subject2/Cam2.csv": "c5e245e933e71b8b3b7758e1fab856f6f725a687e148161245314912e54be343",
+        "outputs/validation_extensions/coordinates/v2/world_landmarks/subject2/Cam2/pose_world_landmarks.csv": "6c2f1b96942510d31be9659d5f42db13f9dcc482cd3c5ec883426306eee4a1d0",
+        "outputs/validation_extensions/coordinates/v2/world_landmarks/subject2/Cam2/pose_world_landmarks_smoothed.csv": "5898d3f40ca3173bfca15bf525c2a2101c9029949bfc8968fd1192831c821a5b",
+        "outputs/validation_extensions/coordinates/v2/pilot_angular_inputs/subject2/Cam2.csv": "0368d0e9d675ded10893d822efe01590b1b38b55c90a757e334ea25b2eff6bf7"
+      },
+      "optional_local_provenance": {
+        "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam2_angular_diagnostic.png": {
+          "path": "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam2_angular_diagnostic.png",
+          "sha256": "686bd1a7ed03bfa55264c04978d586920865ca6ba0e2606df8119475cefeb268",
+          "required": false,
+          "scope": "local_only",
+          "frame_ids": {
+            "standing": 186,
+            "descent": 219,
+            "bottom": 235,
+            "recovery": 280
+          },
+          "lab_cycle_id": 3,
+          "role": "angular_sanity_only_not_pixel_registration"
+        }
+      },
+      "diagnostic_offset_seconds": 0.06000000000000183,
+      "diagnostic_offset_role": "frozen42_saved_offset"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "view_angle_degrees": 45,
+      "extraction_parity": {
+        "saved_frames": 471,
+        "fresh_frames": 471,
+        "frame_count_agreement": true,
+        "frame_ids_equal": true,
+        "timestamp_maximum_difference": 4.440892098500626e-16,
+        "dimensions_equal": true,
+        "pose_detected_equal": true,
+        "NaN_mask_agreement": true,
+        "NaN_mask_agreement_fraction": 1.0,
+        "compared_NaN_mask_cells": 62172,
+        "coordinates_xyz": {
+          "count": 46629,
+          "maximum_absolute_difference": 2.220446049250313e-16,
+          "median_absolute_difference": 0.0
+        },
+        "visibility": {
+          "count": 15543,
+          "maximum_absolute_difference": 1.1102230246251565e-16,
+          "median_absolute_difference": 0.0
+        },
+        "passed": true,
+        "reasons": [],
+        "absolute_tolerance": 1e-06,
+        "compared_landmarks": 33
+      },
+      "decoder": {
+        "decoded_frame_count": 471,
+        "reported_frame_count": 480,
+        "fps": 60.0,
+        "orientation_metadata_degrees": 0,
+        "manual_rotation": false,
+        "decoded_dimensions": [
+          [
+            720,
+            1280
+          ]
+        ],
+        "video_sha256": "aff049ebb3a93d896478ba3d75d91cb5c987df406d18a6f99ec7d68b8debb431",
+        "one_uninterrupted_pass": true,
+        "selected_frame_ids": {
+          "standing": 188,
+          "descent": 221,
+          "bottom": 237,
+          "recovery": 282
+        }
+      },
+      "retained_frozen_pair": false,
+      "numerical_files": {
+        "outputs/validation_extensions/coordinates/v2/fresh_image_landmarks/subject2/Cam3.csv": "700f405bfee7b692f39ebb6dcaa63a2c2d352abc2711f0f7c140cc6ba1868fac",
+        "outputs/validation_extensions/coordinates/v2/world_landmarks/subject2/Cam3/pose_world_landmarks.csv": "04b56ce4458846e6b6514ab55f9c360eb021dd6ee7e15235b4dd4095709472cc",
+        "outputs/validation_extensions/coordinates/v2/world_landmarks/subject2/Cam3/pose_world_landmarks_smoothed.csv": "641dc787704dda78e4d8859ad966c6a1d2747f9b79e445728e30f3204bb3edf6",
+        "outputs/validation_extensions/coordinates/v2/pilot_angular_inputs/subject2/Cam3.csv": "3c3a24fb68dccd99c546a4e2676b0a48e5aa62b50ede44fa5bc133468c0abdad"
+      },
+      "optional_local_provenance": {
+        "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam3_angular_diagnostic.png": {
+          "path": "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam3_angular_diagnostic.png",
+          "sha256": "3112a73a2573c6dac7eb19a9e06362cd992ccb563620485ac7f144c36b8853b0",
+          "required": false,
+          "scope": "local_only",
+          "frame_ids": {
+            "standing": 188,
+            "descent": 221,
+            "bottom": 237,
+            "recovery": 282
+          },
+          "lab_cycle_id": 3,
+          "role": "angular_sanity_only_not_pixel_registration"
+        }
+      },
+      "diagnostic_offset_seconds": 0.0500000000000016,
+      "diagnostic_offset_role": "v3_audited_offset_for_excluded_view_diagnostics_only"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "view_angle_degrees": 70,
+      "extraction_parity": {
+        "saved_frames": 471,
+        "fresh_frames": 471,
+        "frame_count_agreement": true,
+        "frame_ids_equal": true,
+        "timestamp_maximum_difference": 4.440892098500626e-16,
+        "dimensions_equal": true,
+        "pose_detected_equal": true,
+        "NaN_mask_agreement": true,
+        "NaN_mask_agreement_fraction": 1.0,
+        "compared_NaN_mask_cells": 62172,
+        "coordinates_xyz": {
+          "count": 46629,
+          "maximum_absolute_difference": 1.1102230246251565e-16,
+          "median_absolute_difference": 0.0
+        },
+        "visibility": {
+          "count": 15543,
+          "maximum_absolute_difference": 1.1102230246251565e-16,
+          "median_absolute_difference": 0.0
+        },
+        "passed": true,
+        "reasons": [],
+        "absolute_tolerance": 1e-06,
+        "compared_landmarks": 33
+      },
+      "decoder": {
+        "decoded_frame_count": 471,
+        "reported_frame_count": 480,
+        "fps": 60.0,
+        "orientation_metadata_degrees": 0,
+        "manual_rotation": false,
+        "decoded_dimensions": [
+          [
+            720,
+            1280
+          ]
+        ],
+        "video_sha256": "dc4319830e27f1562323ad9bec891cef8083ef32cc2a61b4603ce6b8c6a83c9d",
+        "one_uninterrupted_pass": true,
+        "selected_frame_ids": {
+          "standing": 175,
+          "descent": 207,
+          "bottom": 229,
+          "recovery": 266
+        }
+      },
+      "retained_frozen_pair": false,
+      "numerical_files": {
+        "outputs/validation_extensions/coordinates/v2/fresh_image_landmarks/subject2/Cam4.csv": "621baf15d0a7bfa814e9cc926112955d099492fcc5acc9397285404a2bd043e2",
+        "outputs/validation_extensions/coordinates/v2/world_landmarks/subject2/Cam4/pose_world_landmarks.csv": "bedebb16a7b9baaa2239e19fc557a432c5f74f9511851c0044b0df691d82c2d6",
+        "outputs/validation_extensions/coordinates/v2/world_landmarks/subject2/Cam4/pose_world_landmarks_smoothed.csv": "1c3b72daf76aa403c26da4c669a93f5c1d0f8e154925fadd78809c33f312f377",
+        "outputs/validation_extensions/coordinates/v2/pilot_angular_inputs/subject2/Cam4.csv": "cc82ad8e647d991b06365156445756b9e8f03a380eb2abccc9f2582739dc77b1"
+      },
+      "optional_local_provenance": {
+        "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam4_angular_diagnostic.png": {
+          "path": "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam4_angular_diagnostic.png",
+          "sha256": "6c7c09300b41e8463622253b90219250d3bdcf44ff8440554ef34d0747c85b14",
+          "required": false,
+          "scope": "local_only",
+          "frame_ids": {
+            "standing": 175,
+            "descent": 207,
+            "bottom": 229,
+            "recovery": 266
+          },
+          "lab_cycle_id": 3,
+          "role": "angular_sanity_only_not_pixel_registration"
+        }
+      },
+      "diagnostic_offset_seconds": 0.15000000000000213,
+      "diagnostic_offset_role": "v3_audited_offset_for_excluded_view_diagnostics_only"
+    }
+  ],
+  "optional_local_provenance": {
+    "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/pilot_visual_review.json": {
+      "scope": "local_only",
+      "required": false,
+      "sha256": "6011c37c0f7e14f76deca5478626e808e7cc403a388f384b9f4843c28bd78d60"
+    }
+  }
+}

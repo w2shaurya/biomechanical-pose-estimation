@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "stage": "report_tables",
+  "files": {
+    "outputs/validation_extensions/coordinates/v2/view_rankings.json": "0a493196dd293509557d9102a6792b5b78ce65a5d8dbe58cab9a2d37257c8de5",
+    "outputs/validation_extensions/coordinates/v2/view_rankings.csv": "7727ee1507382495275e14df84786cbd48c945dd0f9d03b8c3bae951d866916d",
+    "outputs/validation_extensions/coordinates/v2/standing_bottom_camera_balanced.json": "436c1eace4d7a16c7baa9aa1922887e9cb796166f1130090a32acff2e3a2e406",
+    "outputs/validation_extensions/coordinates/v2/standing_bottom_camera_balanced.csv": "d0d2ff407486808b58c5c8f765e960b082242aa5c3616455e10f11721f6730a9",
+    "outputs/validation_extensions/coordinates/v2/camera_gravity_diagnostics.json": "2a3d06cf238b205c24252f2399f86b2f5a8cd559fdfeead8587a9aeb562ac00f",
+    "outputs/validation_extensions/coordinates/v2/camera_gravity_diagnostics.csv": "3fc87a400ee2e260c47d2f50e6c60023a3ba166bc79a6d12442ca6f731b9bd8a",
+    "outputs/validation_extensions/coordinates/v2/pilot_checkerboard_numerical_verification.json": "4663ded6b8d18cbc16462c521b0d30726dfb00750e9ef58be7c86db84c004e02"
+  },
+  "implementation_sha256": {
+    "tools/secondary_analysis/analyze_lab_coordinates.py": "c82100fc1484448ddb660109112db3ba81ac14f06179078e92f44b6ec8a41175",
+    "tools/secondary_analysis/test_lab_coordinates.py": "e283a5cc31e22f9138b7690e55c2179a38e40598f88a830431502e8aa3b515a3"
+  }
+}

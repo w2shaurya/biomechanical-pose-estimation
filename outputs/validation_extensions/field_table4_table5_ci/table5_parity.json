@@ -1,0 +1,2526 @@
+{
+  "schema_version": 1,
+  "analysis": "table5_parity",
+  "rows": [
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": -0.09580777749976122,
+      "reconstructed_median": -0.09580777749976122,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": -0.566194374436817,
+      "reconstructed_median": -0.566194374436817,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.0420792079207921,
+      "reconstructed_median": 0.0420792079207921,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.5646226145035289,
+      "reconstructed_median": 0.5646226145035289,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.30133155459961714,
+      "reconstructed_median": 0.30133155459961714,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.06270627062706273,
+      "reconstructed_median": 0.06270627062706273,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 1.2269974843169145,
+      "reconstructed_median": 1.2269974843169145,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 1.092973364979428,
+      "reconstructed_median": 1.092973364979428,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.061881188118811895,
+      "reconstructed_median": 0.061881188118811895,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 1.8629829426991114,
+      "reconstructed_median": 1.8629829426991114,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 1.4166858717838988,
+      "reconstructed_median": 1.4166858717838988,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.044554455445544525,
+      "reconstructed_median": 0.044554455445544525,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.05194248241727765,
+      "reconstructed_median": 0.05194248241727765,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.019921285829166042,
+      "reconstructed_median": 0.019921285829166042,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.03135313531353136,
+      "reconstructed_median": 0.03135313531353136,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.00452369086090339,
+      "reconstructed_median": 0.00452369086090339,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.007748147699022843,
+      "reconstructed_median": 0.007748147699022843,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.07838283828382842,
+      "reconstructed_median": 0.07838283828382842,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": -0.062360042190869734,
+      "reconstructed_median": -0.062360042190869734,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.0176349040799136,
+      "reconstructed_median": 0.0176349040799136,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.03465346534653464,
+      "reconstructed_median": 0.03465346534653464,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.6005081203076106,
+      "reconstructed_median": 0.6005081203076106,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 1.0121922582316885,
+      "reconstructed_median": 1.0121922582316885,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.07673267326732673,
+      "reconstructed_median": 0.07673267326732673,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 1.379775300933108,
+      "reconstructed_median": 1.379775300933108,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 1.326707627428507,
+      "reconstructed_median": 1.326707627428507,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.07590759075907594,
+      "reconstructed_median": 0.07590759075907594,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 2.3558981452193004,
+      "reconstructed_median": 2.3558981452193004,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 1.8792710728556508,
+      "reconstructed_median": 1.8792710728556508,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.08003300330033006,
+      "reconstructed_median": 0.08003300330033006,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.05834549791230296,
+      "reconstructed_median": 0.05834549791230296,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.048420421845260596,
+      "reconstructed_median": 0.048420421845260596,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.04620462046204622,
+      "reconstructed_median": 0.04620462046204622,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.008061073034783404,
+      "reconstructed_median": 0.008061073034783404,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.007410888889247238,
+      "reconstructed_median": 0.007410888889247238,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting1",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.11138613861386139,
+      "reconstructed_median": 0.11138613861386139,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 1.7323172772185293,
+      "reconstructed_median": 1.7323172772185293,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 1.7479592775356319,
+      "reconstructed_median": 1.7479592775356319,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.09900990099009901,
+      "reconstructed_median": 0.09900990099009901,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 2.450250936140674,
+      "reconstructed_median": 2.450250936140674,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 2.3190174417213387,
+      "reconstructed_median": 2.3190174417213387,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.13366336633663367,
+      "reconstructed_median": 0.13366336633663367,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 3.0096858629370438,
+      "reconstructed_median": 3.0096858629370438,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 2.9412288600596934,
+      "reconstructed_median": 2.9412288600596934,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.15924092409240925,
+      "reconstructed_median": 0.15924092409240925,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 1.616794216257371,
+      "reconstructed_median": 1.616794216257371,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 2.272415540149119,
+      "reconstructed_median": 2.272415540149119,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.16006600660066006,
+      "reconstructed_median": 0.16006600660066006,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.06794709748041067,
+      "reconstructed_median": 0.06794709748041067,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.06447511872626928,
+      "reconstructed_median": 0.06447511872626928,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.07590759075907594,
+      "reconstructed_median": 0.07590759075907594,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.0039002661528600388,
+      "reconstructed_median": 0.0039002661528600388,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.007331941949892329,
+      "reconstructed_median": 0.007331941949892329,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.08993399339933994,
+      "reconstructed_median": 0.08993399339933994,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 3.3380569464033125,
+      "reconstructed_median": 3.3380569464033125,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 3.322652468896201,
+      "reconstructed_median": 3.322652468896201,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.09983498349834988,
+      "reconstructed_median": 0.09983498349834988,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 2.3801372499601867,
+      "reconstructed_median": 2.3801372499601867,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 2.8645438015128177,
+      "reconstructed_median": 2.8645438015128177,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.11468646864686469,
+      "reconstructed_median": 0.11468646864686469,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 2.377296957782282,
+      "reconstructed_median": 2.377296957782282,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 2.753095252019318,
+      "reconstructed_median": 2.753095252019318,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.14851485148514854,
+      "reconstructed_median": 0.14851485148514854,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 2.9083886247438286,
+      "reconstructed_median": 2.9083886247438286,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 4.29324467773632,
+      "reconstructed_median": 4.29324467773632,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.14273927392739277,
+      "reconstructed_median": 0.14273927392739277,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.07345135329298591,
+      "reconstructed_median": 0.07345135329298591,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.06833282804059093,
+      "reconstructed_median": 0.06833282804059093,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.07095709570957096,
+      "reconstructed_median": 0.07095709570957096,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.004417219516159472,
+      "reconstructed_median": 0.004417219516159472,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.0021380667242242696,
+      "reconstructed_median": 0.0021380667242242696,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Lighting2",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.07095709570957098,
+      "reconstructed_median": 0.07095709570957098,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 2.4373697394169684,
+      "reconstructed_median": 2.4373697394169684,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 2.935034910781686,
+      "reconstructed_median": 2.935034910781686,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.18646864686468648,
+      "reconstructed_median": 0.18646864686468648,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 4.0643044890804,
+      "reconstructed_median": 4.0643044890804,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 4.120865513620291,
+      "reconstructed_median": 4.120865513620291,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.20544554455445546,
+      "reconstructed_median": 0.20544554455445546,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 12.83907535640339,
+      "reconstructed_median": 12.83907535640339,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 13.032574747057268,
+      "reconstructed_median": 13.032574747057268,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.3943894389438944,
+      "reconstructed_median": 0.3943894389438944,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 12.126245582833924,
+      "reconstructed_median": 12.126245582833924,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 13.170916238856599,
+      "reconstructed_median": 13.170916238856599,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.34818481848184824,
+      "reconstructed_median": 0.34818481848184824,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.1763827285031728,
+      "reconstructed_median": 0.1763827285031728,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.18929506715186953,
+      "reconstructed_median": 0.18929506715186953,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.06023102310231024,
+      "reconstructed_median": 0.06023102310231024,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.011546899791741047,
+      "reconstructed_median": 0.011546899791741047,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.014026715765533111,
+      "reconstructed_median": 0.014026715765533111,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.15594059405940597,
+      "reconstructed_median": 0.15594059405940597,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 3.375114110666907,
+      "reconstructed_median": 3.375114110666907,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 3.4729909497501956,
+      "reconstructed_median": 3.4729909497501956,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.19719471947194722,
+      "reconstructed_median": 0.19719471947194722,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 5.132961929229659,
+      "reconstructed_median": 5.132961929229659,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 5.586153946413051,
+      "reconstructed_median": 5.586153946413051,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.2004950495049505,
+      "reconstructed_median": 0.2004950495049505,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 13.125622584908294,
+      "reconstructed_median": 13.125622584908294,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 13.980628864570724,
+      "reconstructed_median": 13.980628864570724,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.3754125412541255,
+      "reconstructed_median": 0.3754125412541255,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 12.27292735386405,
+      "reconstructed_median": 12.27292735386405,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 13.450805185466926,
+      "reconstructed_median": 13.450805185466926,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.34735973597359737,
+      "reconstructed_median": 0.34735973597359737,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.18483443173018907,
+      "reconstructed_median": 0.18483443173018907,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.203780777184745,
+      "reconstructed_median": 0.203780777184745,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.023102310231023115,
+      "reconstructed_median": 0.023102310231023115,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.008234885790650228,
+      "reconstructed_median": 0.008234885790650228,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.0129335025019495,
+      "reconstructed_median": 0.0129335025019495,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height1",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.10148514851485149,
+      "reconstructed_median": 0.10148514851485149,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 2.995935739053331,
+      "reconstructed_median": 2.995935739053331,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 2.4910744628655217,
+      "reconstructed_median": 2.4910744628655217,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.19389438943894388,
+      "reconstructed_median": 0.19389438943894388,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 3.5673616180241794,
+      "reconstructed_median": 3.5673616180241794,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 4.979598494718512,
+      "reconstructed_median": 4.979598494718512,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.15346534653465346,
+      "reconstructed_median": 0.15346534653465346,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 7.126208247235808,
+      "reconstructed_median": 7.126208247235808,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 7.878601811574053,
+      "reconstructed_median": 7.878601811574053,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.32178217821782173,
+      "reconstructed_median": 0.32178217821782173,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 7.646404820582908,
+      "reconstructed_median": 7.646404820582908,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 6.499260745279912,
+      "reconstructed_median": 6.499260745279912,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.278052805280528,
+      "reconstructed_median": 0.278052805280528,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.10201134900002014,
+      "reconstructed_median": 0.10201134900002014,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.07928600941864279,
+      "reconstructed_median": 0.07928600941864279,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.09158415841584161,
+      "reconstructed_median": 0.09158415841584161,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.025872597887220173,
+      "reconstructed_median": 0.025872597887220173,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.032059186595716584,
+      "reconstructed_median": 0.032059186595716584,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.1641914191419142,
+      "reconstructed_median": 0.1641914191419142,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 4.509080628256444,
+      "reconstructed_median": 4.509080628256444,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 5.467147751356223,
+      "reconstructed_median": 5.467147751356223,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.17656765676567654,
+      "reconstructed_median": 0.17656765676567654,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 6.311653145225729,
+      "reconstructed_median": 6.311653145225729,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 6.237548592375535,
+      "reconstructed_median": 6.237548592375535,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.20957095709570955,
+      "reconstructed_median": 0.20957095709570955,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 7.501271855655294,
+      "reconstructed_median": 7.501271855655294,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 8.50330672575741,
+      "reconstructed_median": 8.50330672575741,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.2722772277227723,
+      "reconstructed_median": 0.2722772277227723,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 7.772301394340633,
+      "reconstructed_median": 7.772301394340633,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 7.4171076520182,
+      "reconstructed_median": 7.4171076520182,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.2879537953795379,
+      "reconstructed_median": 0.2879537953795379,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.1385716206560813,
+      "reconstructed_median": 0.1385716206560813,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.12240972677113042,
+      "reconstructed_median": 0.12240972677113042,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.1245874587458746,
+      "reconstructed_median": 0.1245874587458746,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "MAE",
+      "n": 21,
+      "saved_median": 0.005437735564260451,
+      "reconstructed_median": 0.005437735564260451,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "RMSE",
+      "n": 21,
+      "saved_median": 0.01319474448746008,
+      "reconstructed_median": 0.01319474448746008,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Height2",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 20,
+      "saved_median": 0.025577557755775606,
+      "reconstructed_median": 0.025577557755775606,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "MAE",
+      "n": 20,
+      "saved_median": 4.475632083971881,
+      "reconstructed_median": 4.475632083971881,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "RMSE",
+      "n": 20,
+      "saved_median": 4.535377546689373,
+      "reconstructed_median": 4.535377546689373,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.22772277227722773,
+      "reconstructed_median": 0.22772277227722773,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "MAE",
+      "n": 20,
+      "saved_median": 5.400423022344368,
+      "reconstructed_median": 5.400423022344368,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "RMSE",
+      "n": 20,
+      "saved_median": 4.957501113643666,
+      "reconstructed_median": 4.957501113643666,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.264026402640264,
+      "reconstructed_median": 0.264026402640264,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "MAE",
+      "n": 20,
+      "saved_median": 5.139999160668718,
+      "reconstructed_median": 5.139999160668718,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "RMSE",
+      "n": 20,
+      "saved_median": 4.879758999334701,
+      "reconstructed_median": 4.879758999334701,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.16831683168316838,
+      "reconstructed_median": 0.16831683168316838,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "MAE",
+      "n": 20,
+      "saved_median": 5.655516848070535,
+      "reconstructed_median": 5.655516848070535,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "RMSE",
+      "n": 20,
+      "saved_median": 5.711724295900532,
+      "reconstructed_median": 5.711724295900532,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.21617161716171615,
+      "reconstructed_median": 0.21617161716171615,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "MAE",
+      "n": 20,
+      "saved_median": 0.14616285705371942,
+      "reconstructed_median": 0.14616285705371942,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "RMSE",
+      "n": 20,
+      "saved_median": 0.14099299738454002,
+      "reconstructed_median": 0.14099299738454002,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.13201320132013197,
+      "reconstructed_median": 0.13201320132013197,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "MAE",
+      "n": 20,
+      "saved_median": 0.015712635527201833,
+      "reconstructed_median": 0.015712635527201833,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "RMSE",
+      "n": 20,
+      "saved_median": 0.01520616138130191,
+      "reconstructed_median": 0.01520616138130191,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.2128712871287128,
+      "reconstructed_median": 0.2128712871287128,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "MAE",
+      "n": 20,
+      "saved_median": 5.373701646629598,
+      "reconstructed_median": 5.373701646629598,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "RMSE",
+      "n": 20,
+      "saved_median": 5.281540332946231,
+      "reconstructed_median": 5.281540332946231,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.21452145214521448,
+      "reconstructed_median": 0.21452145214521448,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "MAE",
+      "n": 20,
+      "saved_median": 5.152822886230944,
+      "reconstructed_median": 5.152822886230944,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "RMSE",
+      "n": 20,
+      "saved_median": 5.273912821623409,
+      "reconstructed_median": 5.273912821623409,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.26072607260726066,
+      "reconstructed_median": 0.26072607260726066,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "MAE",
+      "n": 20,
+      "saved_median": 4.214824821059331,
+      "reconstructed_median": 4.214824821059331,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "RMSE",
+      "n": 20,
+      "saved_median": 4.746225195627514,
+      "reconstructed_median": 4.746225195627514,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.19801980198019797,
+      "reconstructed_median": 0.19801980198019797,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "MAE",
+      "n": 20,
+      "saved_median": 5.0021508316537835,
+      "reconstructed_median": 5.0021508316537835,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "RMSE",
+      "n": 20,
+      "saved_median": 5.292487558935718,
+      "reconstructed_median": 5.292487558935718,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.2062706270627063,
+      "reconstructed_median": 0.2062706270627063,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "MAE",
+      "n": 20,
+      "saved_median": 0.13416656494992946,
+      "reconstructed_median": 0.13416656494992946,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "RMSE",
+      "n": 20,
+      "saved_median": 0.12724144854657998,
+      "reconstructed_median": 0.12724144854657998,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.13696369636963693,
+      "reconstructed_median": 0.13696369636963693,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "MAE",
+      "n": 20,
+      "saved_median": 0.011905615053693228,
+      "reconstructed_median": 0.011905615053693228,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "RMSE",
+      "n": 20,
+      "saved_median": 0.011941618900589942,
+      "reconstructed_median": 0.011941618900589942,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Baggy",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.17821782178217824,
+      "reconstructed_median": 0.17821782178217824,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 2.6194867398865807,
+      "reconstructed_median": 2.6194867398865807,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 2.2006047871108585,
+      "reconstructed_median": 2.2006047871108585,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.14026402640264024,
+      "reconstructed_median": 0.14026402640264024,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 1.5495942885022498,
+      "reconstructed_median": 1.5495942885022498,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 1.9408056338995727,
+      "reconstructed_median": 1.9408056338995727,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.17326732673267334,
+      "reconstructed_median": 0.17326732673267334,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 2.9106919132867297,
+      "reconstructed_median": 2.9106919132867297,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 3.47307500596593,
+      "reconstructed_median": 3.47307500596593,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.14191419141914194,
+      "reconstructed_median": 0.14191419141914194,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 2.5565669115409637,
+      "reconstructed_median": 2.5565669115409637,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 3.127973129173441,
+      "reconstructed_median": 3.127973129173441,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.10561056105610563,
+      "reconstructed_median": 0.10561056105610563,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 0.2973847182584759,
+      "reconstructed_median": 0.2973847182584759,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 0.4137864751843236,
+      "reconstructed_median": 0.4137864751843236,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.09405940594059407,
+      "reconstructed_median": 0.09405940594059407,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 0.009170724651674962,
+      "reconstructed_median": 0.009170724651674962,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 0.009166982962480067,
+      "reconstructed_median": 0.009166982962480067,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.1386138613861386,
+      "reconstructed_median": 0.1386138613861386,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 1.6181422361903053,
+      "reconstructed_median": 1.6181422361903053,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 1.3890100615235497,
+      "reconstructed_median": 1.3890100615235497,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.13861386138613865,
+      "reconstructed_median": 0.13861386138613865,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 0.9416449146577589,
+      "reconstructed_median": 0.9416449146577589,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 0.24230237777590347,
+      "reconstructed_median": 0.24230237777590347,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.09240924092409238,
+      "reconstructed_median": 0.09240924092409238,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 1.1813616918793193,
+      "reconstructed_median": 1.1813616918793193,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 0.8767267032499925,
+      "reconstructed_median": 0.8767267032499925,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.1551155115511551,
+      "reconstructed_median": 0.1551155115511551,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 2.0917315223940984,
+      "reconstructed_median": 2.0917315223940984,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 3.166779737791373,
+      "reconstructed_median": 3.166779737791373,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.1468646864686469,
+      "reconstructed_median": 0.1468646864686469,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": -0.27945897643180695,
+      "reconstructed_median": -0.27945897643180695,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": -0.3952630020382369,
+      "reconstructed_median": -0.3952630020382369,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": -0.01815181518151815,
+      "reconstructed_median": -0.01815181518151815,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 0.000687192946539926,
+      "reconstructed_median": 0.000687192946539926,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 0.0021829348352828833,
+      "reconstructed_median": 0.0021829348352828833,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance1",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.06930693069306927,
+      "reconstructed_median": 0.06930693069306927,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 6.5015211073309125,
+      "reconstructed_median": 6.5015211073309125,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 6.7556348325013635,
+      "reconstructed_median": 6.7556348325013635,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.32673267326732675,
+      "reconstructed_median": 0.32673267326732675,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 10.67050872854954,
+      "reconstructed_median": 10.67050872854954,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 12.247313145234843,
+      "reconstructed_median": 12.247313145234843,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.471947194719472,
+      "reconstructed_median": 0.471947194719472,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 4.377566664886305,
+      "reconstructed_median": 4.377566664886305,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 5.799234290169278,
+      "reconstructed_median": 5.799234290169278,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "right_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.26402640264026395,
+      "reconstructed_median": 0.26402640264026395,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 8.085646877769788,
+      "reconstructed_median": 8.085646877769788,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 7.784976134107062,
+      "reconstructed_median": 7.784976134107062,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "left_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.4240924092409242,
+      "reconstructed_median": 0.4240924092409242,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 0.1764321643035672,
+      "reconstructed_median": 0.1764321643035672,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 0.3734820735482784,
+      "reconstructed_median": 0.3734820735482784,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "trunk_inclination",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.06270627062706269,
+      "reconstructed_median": 0.06270627062706269,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 0.005614146630079467,
+      "reconstructed_median": 0.005614146630079467,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 0.00769753893542581,
+      "reconstructed_median": 0.00769753893542581,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "peak_anchored",
+      "measurement": "squat_depth",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.04785478547854788,
+      "reconstructed_median": 0.04785478547854788,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 6.480871597345161,
+      "reconstructed_median": 6.480871597345161,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 6.7612971581278245,
+      "reconstructed_median": 6.7612971581278245,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "right_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.26732673267326734,
+      "reconstructed_median": 0.26732673267326734,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 10.358340766935452,
+      "reconstructed_median": 10.358340766935452,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 10.87711834514682,
+      "reconstructed_median": 10.87711834514682,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "left_knee",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.4554455445544554,
+      "reconstructed_median": 0.4554455445544554,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 4.2258887485351755,
+      "reconstructed_median": 4.2258887485351755,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 4.001264954618119,
+      "reconstructed_median": 4.001264954618119,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "right_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.2623762376237624,
+      "reconstructed_median": 0.2623762376237624,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 7.513616312486515,
+      "reconstructed_median": 7.513616312486515,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 7.697978346898206,
+      "reconstructed_median": 7.697978346898206,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "left_hip",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.3795379537953795,
+      "reconstructed_median": 0.3795379537953795,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": 0.21952612935389895,
+      "reconstructed_median": 0.21952612935389895,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": 0.08840298589921858,
+      "reconstructed_median": 0.08840298589921858,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "trunk_inclination",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.056105610561056084,
+      "reconstructed_median": 0.056105610561056084,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "MAE",
+      "n": 19,
+      "saved_median": -0.00024613789680408976,
+      "reconstructed_median": -0.00024613789680408976,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "RMSE",
+      "n": 19,
+      "saved_median": -0.0007476001437267144,
+      "reconstructed_median": -0.0007476001437267144,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "condition": "Distance2",
+      "phase_method": "uniform_time",
+      "measurement": "squat_depth",
+      "metric": "outside_baseline_sd_fraction",
+      "n": 19,
+      "saved_median": 0.02640264026402639,
+      "reconstructed_median": 0.02640264026402639,
+      "maximum_absolute_difference": 0.0
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "rows": [
+    {
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "rank_1_is": "lowest mean participant MAE",
+      "nominal_camera_order": [
+        "Cam0",
+        "Cam4",
+        "Cam1",
+        "Cam3",
+        "Cam2"
+      ],
+      "nominal_view_order_degrees": [
+        -70,
+        70,
+        -45,
+        45,
+        0
+      ],
+      "front_rank": 5,
+      "baseline_method": "image_3d_scaled",
+      "identical_full_order_to_baseline": false,
+      "subject8_exception": "nominal groups retained; physical optical-axis order reversed"
+    },
+    {
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "rank_1_is": "lowest mean participant MAE",
+      "nominal_camera_order": [
+        "Cam0",
+        "Cam1",
+        "Cam4",
+        "Cam2",
+        "Cam3"
+      ],
+      "nominal_view_order_degrees": [
+        -70,
+        -45,
+        70,
+        0,
+        45
+      ],
+      "front_rank": 4,
+      "baseline_method": "image_3d_scaled",
+      "identical_full_order_to_baseline": true,
+      "subject8_exception": "nominal groups retained; physical optical-axis order reversed"
+    },
+    {
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "rank_1_is": "lowest mean participant MAE",
+      "nominal_camera_order": [
+        "Cam2",
+        "Cam4",
+        "Cam1",
+        "Cam3",
+        "Cam0"
+      ],
+      "nominal_view_order_degrees": [
+        0,
+        70,
+        -45,
+        45,
+        -70
+      ],
+      "front_rank": 1,
+      "baseline_method": "image_3d_scaled",
+      "identical_full_order_to_baseline": false,
+      "subject8_exception": "nominal groups retained; physical optical-axis order reversed"
+    },
+    {
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "rank_1_is": "lowest mean participant MAE",
+      "nominal_camera_order": [
+        "Cam0",
+        "Cam4",
+        "Cam1",
+        "Cam3",
+        "Cam2"
+      ],
+      "nominal_view_order_degrees": [
+        -70,
+        70,
+        -45,
+        45,
+        0
+      ],
+      "front_rank": 5,
+      "baseline_method": "image_3d_scaled",
+      "identical_full_order_to_baseline": true,
+      "subject8_exception": "nominal groups retained; physical optical-axis order reversed"
+    },
+    {
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "rank_1_is": "lowest mean participant MAE",
+      "nominal_camera_order": [
+        "Cam0",
+        "Cam4",
+        "Cam1",
+        "Cam3",
+        "Cam2"
+      ],
+      "nominal_view_order_degrees": [
+        -70,
+        70,
+        -45,
+        45,
+        0
+      ],
+      "front_rank": 5,
+      "baseline_method": "image_3d_scaled",
+      "identical_full_order_to_baseline": true,
+      "subject8_exception": "nominal groups retained; physical optical-axis order reversed"
+    },
+    {
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "rank_1_is": "lowest mean participant MAE",
+      "nominal_camera_order": [
+        "Cam1",
+        "Cam3",
+        "Cam0",
+        "Cam4",
+        "Cam2"
+      ],
+      "nominal_view_order_degrees": [
+        -45,
+        45,
+        -70,
+        70,
+        0
+      ],
+      "front_rank": 5,
+      "baseline_method": "image_3d_scaled",
+      "identical_full_order_to_baseline": false,
+      "subject8_exception": "nominal groups retained; physical optical-axis order reversed"
+    },
+    {
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "rank_1_is": "lowest mean participant MAE",
+      "nominal_camera_order": [
+        "Cam4",
+        "Cam0",
+        "Cam3",
+        "Cam1",
+        "Cam2"
+      ],
+      "nominal_view_order_degrees": [
+        70,
+        -70,
+        45,
+        -45,
+        0
+      ],
+      "front_rank": 5,
+      "baseline_method": "image_3d_scaled",
+      "identical_full_order_to_baseline": false,
+      "subject8_exception": "nominal groups retained; physical optical-axis order reversed"
+    },
+    {
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "rank_1_is": "lowest mean participant MAE",
+      "nominal_camera_order": [
+        "Cam4",
+        "Cam3",
+        "Cam0",
+        "Cam2",
+        "Cam1"
+      ],
+      "nominal_view_order_degrees": [
+        70,
+        45,
+        -70,
+        0,
+        -45
+      ],
+      "front_rank": 4,
+      "baseline_method": "image_3d_scaled",
+      "identical_full_order_to_baseline": true,
+      "subject8_exception": "nominal groups retained; physical optical-axis order reversed"
+    },
+    {
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "rank_1_is": "lowest mean participant MAE",
+      "nominal_camera_order": [
+        "Cam4",
+        "Cam0",
+        "Cam3",
+        "Cam1",
+        "Cam2"
+      ],
+      "nominal_view_order_degrees": [
+        70,
+        -70,
+        45,
+        -45,
+        0
+      ],
+      "front_rank": 5,
+      "baseline_method": "image_3d_scaled",
+      "identical_full_order_to_baseline": false,
+      "subject8_exception": "nominal groups retained; physical optical-axis order reversed"
+    },
+    {
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "rank_1_is": "lowest mean participant MAE",
+      "nominal_camera_order": [
+        "Cam4",
+        "Cam0",
+        "Cam3",
+        "Cam1",
+        "Cam2"
+      ],
+      "nominal_view_order_degrees": [
+        70,
+        -70,
+        45,
+        -45,
+        0
+      ],
+      "front_rank": 5,
+      "baseline_method": "image_3d_scaled",
+      "identical_full_order_to_baseline": false,
+      "subject8_exception": "nominal groups retained; physical optical-axis order reversed"
+    },
+    {
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "rank_1_is": "lowest mean participant MAE",
+      "nominal_camera_order": [
+        "Cam0",
+        "Cam4",
+        "Cam3",
+        "Cam1",
+        "Cam2"
+      ],
+      "nominal_view_order_degrees": [
+        -70,
+        70,
+        45,
+        -45,
+        0
+      ],
+      "front_rank": 5,
+      "baseline_method": "image_3d_scaled",
+      "identical_full_order_to_baseline": true,
+      "subject8_exception": "nominal groups retained; physical optical-axis order reversed"
+    },
+    {
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "rank_1_is": "lowest mean participant MAE",
+      "nominal_camera_order": [
+        "Cam0",
+        "Cam3",
+        "Cam4",
+        "Cam1",
+        "Cam2"
+      ],
+      "nominal_view_order_degrees": [
+        -70,
+        45,
+        70,
+        -45,
+        0
+      ],
+      "front_rank": 5,
+      "baseline_method": "image_3d_scaled",
+      "identical_full_order_to_baseline": false,
+      "subject8_exception": "nominal groups retained; physical optical-axis order reversed"
+    },
+    {
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "rank_1_is": "lowest mean participant MAE",
+      "nominal_camera_order": [
+        "Cam0",
+        "Cam4",
+        "Cam1",
+        "Cam3",
+        "Cam2"
+      ],
+      "nominal_view_order_degrees": [
+        -70,
+        70,
+        -45,
+        45,
+        0
+      ],
+      "front_rank": 5,
+      "baseline_method": "original_2d_vs_3d",
+      "identical_full_order_to_baseline": true,
+      "subject8_exception": "nominal groups retained; physical optical-axis order reversed"
+    },
+    {
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "rank_1_is": "lowest mean participant MAE",
+      "nominal_camera_order": [
+        "Cam2",
+        "Cam3",
+        "Cam4",
+        "Cam0",
+        "Cam1"
+      ],
+      "nominal_view_order_degrees": [
+        0,
+        45,
+        70,
+        -70,
+        -45
+      ],
+      "front_rank": 1,
+      "baseline_method": "original_2d_vs_3d",
+      "identical_full_order_to_baseline": false,
+      "subject8_exception": "nominal groups retained; physical optical-axis order reversed"
+    }
+  ],
+  "public_dependencies": {
+    "outputs/validation_extensions/coordinates/v2/protocol.json": "51e4957ec6bf8221196ec66d1feffb3c6cc3dfa33b559a54c525dd13c15aefb4"
+  },
+  "optional_local_provenance": {}
+}

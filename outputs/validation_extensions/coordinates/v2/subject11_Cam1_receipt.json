@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "stage": "subject11_Cam1",
+  "files": {
+    "outputs/validation_extensions/coordinates/v2/fresh_image_landmarks/subject11/Cam1.csv": "4df1173c16e56ff1d3b16740f7d65e3fb14e72ab9a705188b5eb9b8aa84b4996",
+    "outputs/validation_extensions/coordinates/v2/world_landmarks/subject11/Cam1/pose_world_landmarks.csv": "439b1e53966c6eade825d642c6e672609bca79476d9b2fff4f9c16d1129596ea",
+    "outputs/validation_extensions/coordinates/v2/world_landmarks/subject11/Cam1/pose_world_landmarks_smoothed.csv": "6297eb8cc45f2eee5dbe1bd95c2742a7e93af3ca5e3273b7d17bb98f23866117",
+    "outputs/validation_extensions/coordinates/v2/extraction_pairs/subject11_Cam1.json": "ea4e470d564bf7b213d6d3d3876f902ebd6569e62eb1d8f004429a1f23ebb539"
+  },
+  "implementation_sha256": {
+    "tools/secondary_analysis/analyze_lab_coordinates.py": "c82100fc1484448ddb660109112db3ba81ac14f06179078e92f44b6ec8a41175",
+    "tools/secondary_analysis/test_lab_coordinates.py": "e283a5cc31e22f9138b7690e55c2179a38e40598f88a830431502e8aa3b515a3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "component": {
+    "phase": "component",
+    "tests_run": 62,
+    "successes": 62,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "public_numerical": false,
+    "historical_diagnostics_and_raw_reads_blocked": false,
+    "seconds": 76.05506259994581
+  },
+  "preflight": {
+    "phase": "preflight",
+    "tests_run": 52,
+    "successes": 52,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "public_numerical": false,
+    "historical_diagnostics_and_raw_reads_blocked": false,
+    "seconds": 9.143860999960452
+  },
+  "final": {
+    "phase": "final",
+    "tests_run": 63,
+    "successes": 63,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "public_numerical": false,
+    "historical_diagnostics_and_raw_reads_blocked": false,
+    "seconds": 15.905801399960183
+  },
+  "public_numerical": {
+    "phase": "final",
+    "tests_run": 63,
+    "successes": 63,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "public_numerical": true,
+    "historical_diagnostics_and_raw_reads_blocked": true,
+    "seconds": 14.993850199971348
+  },
+  "pytest": "deferred to v1.1.0 release verification"
+}

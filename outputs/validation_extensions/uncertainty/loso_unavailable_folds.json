@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "rows": [
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "status": "unavailable_held_out_view"
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "status": "unavailable_held_out_view"
+    }
+  ]
+}

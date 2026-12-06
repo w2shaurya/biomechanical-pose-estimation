@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "stage": "prepare",
+  "files": {
+    "outputs/validation_extensions/timing/v3/protocol.json": "756f67cb3f044151b60a9d077020533552bbb23f3a91c7052abb7a8ecb986bba",
+    "outputs/validation_extensions/timing/v3/protocol_checksums.json": "3a95e878f4a11b2d6d8ada97b264a4ef12bcf03328a12eed5ead3206d20a966b",
+    "outputs/validation_extensions/timing/v3/input_manifest.json": "a814fa07c014dc0ce06598d9244eafb77d2cafd61342e4bbf8e647aab9294c6b",
+    "outputs/validation_extensions/timing/v3/original_45_manifest.json": "2bd5811b86aeb8bd5e921cb3c2ac2a59395bb8d549c7a5833daabadc7f79707e",
+    "outputs/validation_extensions/timing/v3/frozen_42_manifest.json": "8dca470f421c70a4fe7c7de20510b1755fe7bf38a7a96362fbb80c91a3a77810",
+    "outputs/validation_extensions/timing/v3/numerical_fixtures.json": "d64aa4cc0a9f7aa4a5ab402af94067d3dca72580afa60a4064ca8fdbb2ede255",
+    "outputs/validation_extensions/timing/v3/fitting_support_audit.json": "fd580c9055956dd3183decb1bb574397d78440876857f2cd37bd1a4e021a5a56"
+  },
+  "implementation_sha256": {
+    "tools/secondary_analysis/analyze_lab_timing.py": "021ec291b4f4900d20adf12fe7a16b7109b27c4fcb930a6c80a5b8cb28a47918",
+    "tools/secondary_analysis/test_lab_timing.py": "6a71bb86c899127958561dcd121811bbf74b0c89574a32bf705b54fd47bc8251"
+  },
+  "analysis_implementation_sha256": {
+    "tools/secondary_analysis/analyze_lab_timing.py": "4c1214305033ac1283b1b4ef05a5a0319165d5fe638c608131830e7ba98ab8e6",
+    "tools/secondary_analysis/test_lab_timing.py": "55b22de372ef3b5114b7d025f6180122985d62903d05f06ec7083243a1228c20"
+  },
+  "metadata_revision": {
+    "kind": "optional_local_provenance_classification_only",
+    "previous_receipt_sha256": "2b0ef071ce046291b16c1acb237e0df4229906d0508189ca564f47ae11a76285",
+    "analysis_protocol_sha256": "05b15eb31136eac491346091d0fb6e94a857b6bb429eb8752b6579d5b26d4bfb",
+    "implementation_scope": "Current public verification and metadata code; original analysis hashes retained separately"
+  }
+}

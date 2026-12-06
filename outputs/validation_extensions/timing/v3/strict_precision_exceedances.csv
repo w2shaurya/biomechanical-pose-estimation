@@ -1,0 +1,16 @@
+subject,camera,video_cycle_id,lab_cycle_id,bottom_residual_seconds,strict_0_10s_precision,cycle_identity_verified
+subject4,Cam0,4,4,0.120000000000001,False,True
+subject4,Cam0,5,5,0.14333333333333442,False,True
+subject4,Cam1,4,4,0.129999999999999,False,True
+subject5,Cam1,1,1,0.19000000000000172,False,True
+subject5,Cam4,5,5,0.1700000000000017,False,True
+subject7,Cam0,3,3,0.17666666666666764,False,False
+subject7,Cam0,4,4,0.15999999999999837,False,False
+subject7,Cam1,3,3,0.16666666666666785,False,False
+subject7,Cam1,4,4,0.14666666666666828,False,False
+subject7,Cam3,3,3,0.13000000000000167,False,False
+subject7,Cam4,1,1,0.10000000000000164,True,False
+subject7,Cam4,3,3,0.24666666666666792,False,False
+subject7,Cam4,4,4,0.11000000000000121,False,False
+subject7,Cam4,5,5,0.10666666666666913,False,False
+subject8,Cam4,1,1,0.10333333333333528,False,True

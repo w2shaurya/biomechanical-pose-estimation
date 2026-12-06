@@ -1,0 +1,77 @@
+{
+  "subject": "subject2",
+  "camera": "Cam0",
+  "view_angle_degrees": -70,
+  "extraction_parity": {
+    "saved_frames": 471,
+    "fresh_frames": 471,
+    "frame_count_agreement": true,
+    "frame_ids_equal": true,
+    "timestamp_maximum_difference": 4.440892098500626e-16,
+    "dimensions_equal": true,
+    "pose_detected_equal": true,
+    "NaN_mask_agreement": true,
+    "NaN_mask_agreement_fraction": 1.0,
+    "compared_NaN_mask_cells": 62172,
+    "coordinates_xyz": {
+      "count": 46629,
+      "maximum_absolute_difference": 1.1102230246251565e-16,
+      "median_absolute_difference": 0.0
+    },
+    "visibility": {
+      "count": 15543,
+      "maximum_absolute_difference": 1.1102230246251565e-16,
+      "median_absolute_difference": 0.0
+    },
+    "passed": true,
+    "reasons": [],
+    "absolute_tolerance": 1e-06,
+    "compared_landmarks": 33
+  },
+  "decoder": {
+    "decoded_frame_count": 471,
+    "reported_frame_count": 480,
+    "fps": 60.0,
+    "orientation_metadata_degrees": 0,
+    "manual_rotation": false,
+    "decoded_dimensions": [
+      [
+        720,
+        1280
+      ]
+    ],
+    "video_sha256": "7e94570c770ea311af23d5d3abfd46f19fafd4891e1c94af62079dedb36c28e9",
+    "one_uninterrupted_pass": true,
+    "selected_frame_ids": {
+      "standing": 176,
+      "descent": 208,
+      "bottom": 237,
+      "recovery": 266
+    }
+  },
+  "retained_frozen_pair": true,
+  "numerical_files": {
+    "outputs/validation_extensions/coordinates/v2/fresh_image_landmarks/subject2/Cam0.csv": "3e4e417d797d112e746f112f946a6ea0c4d903e6479e143c867bcabc936dbc07",
+    "outputs/validation_extensions/coordinates/v2/world_landmarks/subject2/Cam0/pose_world_landmarks.csv": "e484782a1351b9de2d5b86016f6d2055228eefa949feabb75d2403fd6ec7f968",
+    "outputs/validation_extensions/coordinates/v2/world_landmarks/subject2/Cam0/pose_world_landmarks_smoothed.csv": "15357c74a1096b7d98dc9f6ace8391206e15eca23c58614790e888344ab8809e",
+    "outputs/validation_extensions/coordinates/v2/pilot_angular_inputs/subject2/Cam0.csv": "b15726863c0a076972b8bdf69d38fe85eb0d4641645dbd7590b740aa3b461a6f"
+  },
+  "optional_local_provenance": {
+    "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam0_angular_diagnostic.png": {
+      "path": "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/subject2/Cam0_angular_diagnostic.png",
+      "sha256": "a2b76629b4260b4ffd3b7042a88101514ce7c9e2fb43c706bdfeae0ce8d860f0",
+      "required": false,
+      "scope": "local_only",
+      "frame_ids": {
+        "standing": 176,
+        "descent": 208,
+        "bottom": 237,
+        "recovery": 266
+      },
+      "lab_cycle_id": 3,
+      "role": "angular_sanity_only_not_pixel_registration"
+    }
+  },
+  "diagnostic_offset_seconds": 0.030000000000002025,
+  "diagnostic_offset_role": "frozen42_saved_offset"
+}

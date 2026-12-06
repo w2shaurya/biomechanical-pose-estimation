@@ -1,0 +1,2582 @@
+{
+  "schema_version": 1,
+  "candidates": [
+    {
+      "subject": "subject2",
+      "camera": "Cam0",
+      "view_angle_degrees": -70,
+      "video": "LabValidation_withVideos/subject2/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject2/Cam0/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject2/Cam0/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject2/VideoData/Session0/Cam0/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "024fcc90e51e76f09d1b9563e9417b6599d3362352e3101b7ebe3ca353c3a899",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "68a2516c0a79f107e642e4bfdb80d09c0dd157d7cb8968ea8b266def6f23d266",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/sessionMetadata.yaml": {
+          "sha256": "568c723824710c47da77916f3cd4bde853436dced323bfc9f72f9968c7b95bb6",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/MarkerData/Mocap/squats1.trc": {
+          "sha256": "40bf9f550ab4ddb569ac41b48f81e1e7d3136f2a5ab70b9e3e79d009b9227802",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi": {
+          "size": 18171380,
+          "mtime_ns": 1785953536430961300,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "view_angle_degrees": -45,
+      "video": "LabValidation_withVideos/subject2/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject2/Cam1/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject2/Cam1/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject2/VideoData/Session0/Cam1/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "b4290f16d0d15e6e6ab735ed57f83699a82954a3868100c95c105a1891ad3a04",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "68a2516c0a79f107e642e4bfdb80d09c0dd157d7cb8968ea8b266def6f23d266",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/sessionMetadata.yaml": {
+          "sha256": "568c723824710c47da77916f3cd4bde853436dced323bfc9f72f9968c7b95bb6",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/MarkerData/Mocap/squats1.trc": {
+          "sha256": "40bf9f550ab4ddb569ac41b48f81e1e7d3136f2a5ab70b9e3e79d009b9227802",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi": {
+          "size": 20207148,
+          "mtime_ns": 1785953556562439400,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": false
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam2",
+      "view_angle_degrees": 0,
+      "video": "LabValidation_withVideos/subject2/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject2/Cam2/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject2/Cam2/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject2/VideoData/Session0/Cam2/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "f79ec0310aa7da40354b114489065be1449fe699bc7a8fcc0861a49da0050f61",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "68a2516c0a79f107e642e4bfdb80d09c0dd157d7cb8968ea8b266def6f23d266",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/sessionMetadata.yaml": {
+          "sha256": "568c723824710c47da77916f3cd4bde853436dced323bfc9f72f9968c7b95bb6",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/MarkerData/Mocap/squats1.trc": {
+          "sha256": "40bf9f550ab4ddb569ac41b48f81e1e7d3136f2a5ab70b9e3e79d009b9227802",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi": {
+          "size": 17914290,
+          "mtime_ns": 1785953581079816500,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "view_angle_degrees": 45,
+      "video": "LabValidation_withVideos/subject2/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject2/Cam3/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject2/Cam3/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject2/VideoData/Session0/Cam3/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "6d9d35a99f03a87e24eb2f930504f5ce0dace61657a55e48b532e097323794d6",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "68a2516c0a79f107e642e4bfdb80d09c0dd157d7cb8968ea8b266def6f23d266",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/sessionMetadata.yaml": {
+          "sha256": "568c723824710c47da77916f3cd4bde853436dced323bfc9f72f9968c7b95bb6",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/MarkerData/Mocap/squats1.trc": {
+          "sha256": "40bf9f550ab4ddb569ac41b48f81e1e7d3136f2a5ab70b9e3e79d009b9227802",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi": {
+          "size": 16431122,
+          "mtime_ns": 1785953603020903100,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": false
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "view_angle_degrees": 70,
+      "video": "LabValidation_withVideos/subject2/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject2/Cam4/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject2/Cam4/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject2/VideoData/Session0/Cam4/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "82cead0e540f5ffa7384997e63a8b86e433a854cc5c46dfd365535becaf4941a",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "68a2516c0a79f107e642e4bfdb80d09c0dd157d7cb8968ea8b266def6f23d266",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/sessionMetadata.yaml": {
+          "sha256": "568c723824710c47da77916f3cd4bde853436dced323bfc9f72f9968c7b95bb6",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/MarkerData/Mocap/squats1.trc": {
+          "sha256": "40bf9f550ab4ddb569ac41b48f81e1e7d3136f2a5ab70b9e3e79d009b9227802",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject2/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi": {
+          "size": 16953862,
+          "mtime_ns": 1785953625369270900,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": false
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam0",
+      "view_angle_degrees": -70,
+      "video": "LabValidation_withVideos/subject3/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject3/Cam0/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject3/Cam0/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject3/VideoData/Session0/Cam0/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "70c372049aafc0ee3c8157446f89a5da43157c3be5fafd76c05e056f0586fab5",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "3324ce41f4c469e002c61a044ddda244e06d0516415ae9892172b4403c4d5e15",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/sessionMetadata.yaml": {
+          "sha256": "1793a2bf9952c2bfb96f7175a6eb3c1627de0aaaae1bc39d9c29e5b2fa9642b5",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/MarkerData/Mocap/squats1.trc": {
+          "sha256": "9c5b1d2221d794dd9c655fb0da8c97a8b0933063c82e2f6afc8850d177f63682",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi": {
+          "size": 30826958,
+          "mtime_ns": 1785953832636303300,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam1",
+      "view_angle_degrees": -45,
+      "video": "LabValidation_withVideos/subject3/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject3/Cam1/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject3/Cam1/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject3/VideoData/Session0/Cam1/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "3068175403cf6c4fa254e9207c6d500ed932a8be066534da3f15ca8b2cdeb3c3",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "3324ce41f4c469e002c61a044ddda244e06d0516415ae9892172b4403c4d5e15",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/sessionMetadata.yaml": {
+          "sha256": "1793a2bf9952c2bfb96f7175a6eb3c1627de0aaaae1bc39d9c29e5b2fa9642b5",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/MarkerData/Mocap/squats1.trc": {
+          "sha256": "9c5b1d2221d794dd9c655fb0da8c97a8b0933063c82e2f6afc8850d177f63682",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi": {
+          "size": 30474588,
+          "mtime_ns": 1785953854372581600,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam2",
+      "view_angle_degrees": 0,
+      "video": "LabValidation_withVideos/subject3/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject3/Cam2/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject3/Cam2/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject3/VideoData/Session0/Cam2/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "371ef051b9e17df21378e43da9bf5795d7fe5e3dc539bf512c5ee1018abbfdc3",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "3324ce41f4c469e002c61a044ddda244e06d0516415ae9892172b4403c4d5e15",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/sessionMetadata.yaml": {
+          "sha256": "1793a2bf9952c2bfb96f7175a6eb3c1627de0aaaae1bc39d9c29e5b2fa9642b5",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/MarkerData/Mocap/squats1.trc": {
+          "sha256": "9c5b1d2221d794dd9c655fb0da8c97a8b0933063c82e2f6afc8850d177f63682",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi": {
+          "size": 27240798,
+          "mtime_ns": 1785953876102759100,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam3",
+      "view_angle_degrees": 45,
+      "video": "LabValidation_withVideos/subject3/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject3/Cam3/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject3/Cam3/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject3/VideoData/Session0/Cam3/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "699f214e14e0a93d46573fc52b3ea4f456f27e2a47e28b0eca3846ba30a9de3a",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "3324ce41f4c469e002c61a044ddda244e06d0516415ae9892172b4403c4d5e15",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/sessionMetadata.yaml": {
+          "sha256": "1793a2bf9952c2bfb96f7175a6eb3c1627de0aaaae1bc39d9c29e5b2fa9642b5",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/MarkerData/Mocap/squats1.trc": {
+          "sha256": "9c5b1d2221d794dd9c655fb0da8c97a8b0933063c82e2f6afc8850d177f63682",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi": {
+          "size": 27500484,
+          "mtime_ns": 1785953898651936300,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam4",
+      "view_angle_degrees": 70,
+      "video": "LabValidation_withVideos/subject3/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject3/Cam4/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject3/Cam4/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject3/VideoData/Session0/Cam4/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "28606c686680555d524b1075c6aa65323d2fb09f4155f05eed36a4902049d5a4",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "3324ce41f4c469e002c61a044ddda244e06d0516415ae9892172b4403c4d5e15",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/sessionMetadata.yaml": {
+          "sha256": "1793a2bf9952c2bfb96f7175a6eb3c1627de0aaaae1bc39d9c29e5b2fa9642b5",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/MarkerData/Mocap/squats1.trc": {
+          "sha256": "9c5b1d2221d794dd9c655fb0da8c97a8b0933063c82e2f6afc8850d177f63682",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject3/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi": {
+          "size": 30413410,
+          "mtime_ns": 1785953924185748200,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam0",
+      "view_angle_degrees": -70,
+      "video": "LabValidation_withVideos/subject4/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject4/Cam0/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject4/Cam0/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject4/VideoData/Session0/Cam0/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "c3aa6ee76875a613753437a66f900235a04d856fa785c538f6e6be7b6a936bcc",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "21fbfb62fe413e96e4e276e13b3b15f99a92e25a7f989f2020269c8951e79462",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/sessionMetadata.yaml": {
+          "sha256": "60cd010bca28ad1700546e759a5e36186f8b1f97e4d46ef9aca128a5a34792b7",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/MarkerData/Mocap/squats1.trc": {
+          "sha256": "fdc7eac6ccb0b23e8413bf64541200552cb4c15fcf7356dd0d742ba8d02902e8",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi": {
+          "size": 18585388,
+          "mtime_ns": 1785954147806674000,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam1",
+      "view_angle_degrees": -45,
+      "video": "LabValidation_withVideos/subject4/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject4/Cam1/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject4/Cam1/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject4/VideoData/Session0/Cam1/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "f17de03c696412963ea9f8e9bdcf4f84c1e21251670b0d2b38d8e2c682f9357f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "21fbfb62fe413e96e4e276e13b3b15f99a92e25a7f989f2020269c8951e79462",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/sessionMetadata.yaml": {
+          "sha256": "60cd010bca28ad1700546e759a5e36186f8b1f97e4d46ef9aca128a5a34792b7",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/MarkerData/Mocap/squats1.trc": {
+          "sha256": "fdc7eac6ccb0b23e8413bf64541200552cb4c15fcf7356dd0d742ba8d02902e8",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi": {
+          "size": 21148468,
+          "mtime_ns": 1785954161121274000,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam2",
+      "view_angle_degrees": 0,
+      "video": "LabValidation_withVideos/subject4/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject4/Cam2/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject4/Cam2/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject4/VideoData/Session0/Cam2/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "5cf580c5ee5e486327b783dff989ddae616e0649fabc865a16751dc3e885cc47",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "21fbfb62fe413e96e4e276e13b3b15f99a92e25a7f989f2020269c8951e79462",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/sessionMetadata.yaml": {
+          "sha256": "60cd010bca28ad1700546e759a5e36186f8b1f97e4d46ef9aca128a5a34792b7",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/MarkerData/Mocap/squats1.trc": {
+          "sha256": "fdc7eac6ccb0b23e8413bf64541200552cb4c15fcf7356dd0d742ba8d02902e8",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi": {
+          "size": 16637790,
+          "mtime_ns": 1785954175331371000,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam3",
+      "view_angle_degrees": 45,
+      "video": "LabValidation_withVideos/subject4/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject4/Cam3/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject4/Cam3/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject4/VideoData/Session0/Cam3/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "4d67d00f670ca0c1043fcb432312eca348971575b48732a09d192573345a8a2e",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "21fbfb62fe413e96e4e276e13b3b15f99a92e25a7f989f2020269c8951e79462",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/sessionMetadata.yaml": {
+          "sha256": "60cd010bca28ad1700546e759a5e36186f8b1f97e4d46ef9aca128a5a34792b7",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/MarkerData/Mocap/squats1.trc": {
+          "sha256": "fdc7eac6ccb0b23e8413bf64541200552cb4c15fcf7356dd0d742ba8d02902e8",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi": {
+          "size": 18120204,
+          "mtime_ns": 1785954187237553100,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam4",
+      "view_angle_degrees": 70,
+      "video": "LabValidation_withVideos/subject4/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject4/Cam4/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject4/Cam4/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject4/VideoData/Session0/Cam4/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "178a7ee17807080998340f15e1bb32c22883997c7763128e707678418dd1a3a8",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "21fbfb62fe413e96e4e276e13b3b15f99a92e25a7f989f2020269c8951e79462",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/sessionMetadata.yaml": {
+          "sha256": "60cd010bca28ad1700546e759a5e36186f8b1f97e4d46ef9aca128a5a34792b7",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/MarkerData/Mocap/squats1.trc": {
+          "sha256": "fdc7eac6ccb0b23e8413bf64541200552cb4c15fcf7356dd0d742ba8d02902e8",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject4/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi": {
+          "size": 18486468,
+          "mtime_ns": 1785954202108760200,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam0",
+      "view_angle_degrees": -70,
+      "video": "LabValidation_withVideos/subject5/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject5/Cam0/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject5/Cam0/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject5/VideoData/Session0/Cam0/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "8e9b78def2a518c4c670249ee7b51ee23e74876c2026f5b68a354f331133a678",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "3d307c3ebf3dcd42eb7011193b27c3b0f23a1e8aa3db39734e88491113495164",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/sessionMetadata.yaml": {
+          "sha256": "bd212af036e0e04da4de8139ba8ca5a89c674dbf05519737a758d45f5d301f8b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/MarkerData/Mocap/squats1.trc": {
+          "sha256": "98a2a4470379452c3cfb3a7b938004a35346802b186698c87e75df01599b59c0",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi": {
+          "size": 23754080,
+          "mtime_ns": 1785954396108990000,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam1",
+      "view_angle_degrees": -45,
+      "video": "LabValidation_withVideos/subject5/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject5/Cam1/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject5/Cam1/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject5/VideoData/Session0/Cam1/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "9794587e0677c9e6286a325f7190d8e869d77b90a9d0e0a499ddc71482feaf2d",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "3d307c3ebf3dcd42eb7011193b27c3b0f23a1e8aa3db39734e88491113495164",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/sessionMetadata.yaml": {
+          "sha256": "bd212af036e0e04da4de8139ba8ca5a89c674dbf05519737a758d45f5d301f8b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/MarkerData/Mocap/squats1.trc": {
+          "sha256": "98a2a4470379452c3cfb3a7b938004a35346802b186698c87e75df01599b59c0",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi": {
+          "size": 25147490,
+          "mtime_ns": 1785954412068839900,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam2",
+      "view_angle_degrees": 0,
+      "video": "LabValidation_withVideos/subject5/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject5/Cam2/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject5/Cam2/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject5/VideoData/Session0/Cam2/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "2ad45d031915375eb0952adc4b4e04e71a5d1d6f3d3ba9cf3a904e21e3912e85",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "3d307c3ebf3dcd42eb7011193b27c3b0f23a1e8aa3db39734e88491113495164",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/sessionMetadata.yaml": {
+          "sha256": "bd212af036e0e04da4de8139ba8ca5a89c674dbf05519737a758d45f5d301f8b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/MarkerData/Mocap/squats1.trc": {
+          "sha256": "98a2a4470379452c3cfb3a7b938004a35346802b186698c87e75df01599b59c0",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi": {
+          "size": 20280828,
+          "mtime_ns": 1785954428027947400,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam3",
+      "view_angle_degrees": 45,
+      "video": "LabValidation_withVideos/subject5/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject5/Cam3/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject5/Cam3/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject5/VideoData/Session0/Cam3/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "da23954d55c30eb925871c704f0cbf5a3bdd8afd9c014ea63bc90f54437fac02",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "3d307c3ebf3dcd42eb7011193b27c3b0f23a1e8aa3db39734e88491113495164",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/sessionMetadata.yaml": {
+          "sha256": "bd212af036e0e04da4de8139ba8ca5a89c674dbf05519737a758d45f5d301f8b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/MarkerData/Mocap/squats1.trc": {
+          "sha256": "98a2a4470379452c3cfb3a7b938004a35346802b186698c87e75df01599b59c0",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi": {
+          "size": 21958176,
+          "mtime_ns": 1785954443517663000,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam4",
+      "view_angle_degrees": 70,
+      "video": "LabValidation_withVideos/subject5/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject5/Cam4/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject5/Cam4/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject5/VideoData/Session0/Cam4/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "ae286389173e1eea123e498ca1ac16144b4b7ccdab1fe562ff833976c767d3b1",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "3d307c3ebf3dcd42eb7011193b27c3b0f23a1e8aa3db39734e88491113495164",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/sessionMetadata.yaml": {
+          "sha256": "bd212af036e0e04da4de8139ba8ca5a89c674dbf05519737a758d45f5d301f8b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/MarkerData/Mocap/squats1.trc": {
+          "sha256": "98a2a4470379452c3cfb3a7b938004a35346802b186698c87e75df01599b59c0",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject5/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi": {
+          "size": 21725718,
+          "mtime_ns": 1785954456619568500,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam0",
+      "view_angle_degrees": -70,
+      "video": "LabValidation_withVideos/subject7/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject7/Cam0/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject7/Cam0/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject7/VideoData/Session0/Cam0/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "2af9a23556112d67ea299f6e51dc7d81a940a7304f6a55d515dfd277a27a7948",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "18dae2de15539889a3f7cef814fd010d1bbbd55f5e7a4ea6411cda5b8d8617ca",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/sessionMetadata.yaml": {
+          "sha256": "66b731a1eddf2ecdc1ddd53e20f44e25512eacf0fbfbb837bc0aecdbe1a2955b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/MarkerData/Mocap/squats1.trc": {
+          "sha256": "3a6bcae915e400701b2a5d671c972e087ffbd8e68ee0bfeb3234de7adf88905a",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi": {
+          "size": 19448424,
+          "mtime_ns": 1785954755831262700,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam1",
+      "view_angle_degrees": -45,
+      "video": "LabValidation_withVideos/subject7/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject7/Cam1/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject7/Cam1/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject7/VideoData/Session0/Cam1/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "44d716ef8cc25069b3e1edb97b5e658808dae0cac0df62e6c8885f356e1d27f6",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "18dae2de15539889a3f7cef814fd010d1bbbd55f5e7a4ea6411cda5b8d8617ca",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/sessionMetadata.yaml": {
+          "sha256": "66b731a1eddf2ecdc1ddd53e20f44e25512eacf0fbfbb837bc0aecdbe1a2955b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/MarkerData/Mocap/squats1.trc": {
+          "sha256": "3a6bcae915e400701b2a5d671c972e087ffbd8e68ee0bfeb3234de7adf88905a",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi": {
+          "size": 17289004,
+          "mtime_ns": 1785954771244890500,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam2",
+      "view_angle_degrees": 0,
+      "video": "LabValidation_withVideos/subject7/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject7/Cam2/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject7/Cam2/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject7/VideoData/Session0/Cam2/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "4a25a286fad6c44ec3b9a784d4dbad9767aac8f2d60530e73b8bdf3e88a54d8f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "18dae2de15539889a3f7cef814fd010d1bbbd55f5e7a4ea6411cda5b8d8617ca",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/sessionMetadata.yaml": {
+          "sha256": "66b731a1eddf2ecdc1ddd53e20f44e25512eacf0fbfbb837bc0aecdbe1a2955b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/MarkerData/Mocap/squats1.trc": {
+          "sha256": "3a6bcae915e400701b2a5d671c972e087ffbd8e68ee0bfeb3234de7adf88905a",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi": {
+          "size": 17726140,
+          "mtime_ns": 1785954783172239200,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam3",
+      "view_angle_degrees": 45,
+      "video": "LabValidation_withVideos/subject7/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject7/Cam3/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject7/Cam3/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject7/VideoData/Session0/Cam3/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "caeccdd72d28df540e2c0c8cc1006a5d19add1452273a0474bfdaba2cbe4ef25",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "18dae2de15539889a3f7cef814fd010d1bbbd55f5e7a4ea6411cda5b8d8617ca",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/sessionMetadata.yaml": {
+          "sha256": "66b731a1eddf2ecdc1ddd53e20f44e25512eacf0fbfbb837bc0aecdbe1a2955b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/MarkerData/Mocap/squats1.trc": {
+          "sha256": "3a6bcae915e400701b2a5d671c972e087ffbd8e68ee0bfeb3234de7adf88905a",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi": {
+          "size": 16273846,
+          "mtime_ns": 1785954796805641300,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam4",
+      "view_angle_degrees": 70,
+      "video": "LabValidation_withVideos/subject7/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject7/Cam4/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject7/Cam4/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject7/VideoData/Session0/Cam4/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "8da053e71905b43db0f7c77136924c6dd5a426ccdcce74efb1d79541091165d0",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "18dae2de15539889a3f7cef814fd010d1bbbd55f5e7a4ea6411cda5b8d8617ca",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/sessionMetadata.yaml": {
+          "sha256": "66b731a1eddf2ecdc1ddd53e20f44e25512eacf0fbfbb837bc0aecdbe1a2955b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/MarkerData/Mocap/squats1.trc": {
+          "sha256": "3a6bcae915e400701b2a5d671c972e087ffbd8e68ee0bfeb3234de7adf88905a",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject7/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi": {
+          "size": 17968370,
+          "mtime_ns": 1785954809731535400,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam0",
+      "view_angle_degrees": -70,
+      "video": "LabValidation_withVideos/subject8/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject8/Cam0/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject8/Cam0/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject8/VideoData/Session0/Cam0/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "dc0bbb673acd6ba94f489814064abc1c26864e0d7b37f3d5c734295e7d1a6863",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "de6a6caf2ea71aa4b2ba114a40e0579f218af1ed7bb3fb649831a20ec199f77f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/sessionMetadata.yaml": {
+          "sha256": "3d9480801002e38cd94f4156f33c8cbfc86a6aa0af53d28178a853e720bfe39c",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/MarkerData/Mocap/squats1.trc": {
+          "sha256": "7856db68622543cd145c0681de38b9d3f926a80fc67ad8585cce1b55a65496c3",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi": {
+          "size": 16843822,
+          "mtime_ns": 1785954985336201600,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam1",
+      "view_angle_degrees": -45,
+      "video": "LabValidation_withVideos/subject8/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject8/Cam1/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject8/Cam1/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject8/VideoData/Session0/Cam1/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "b7ddf1627fe09bbae8903c52a72512d9179741e446850b96f3fba3514ad4bdbe",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "de6a6caf2ea71aa4b2ba114a40e0579f218af1ed7bb3fb649831a20ec199f77f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/sessionMetadata.yaml": {
+          "sha256": "3d9480801002e38cd94f4156f33c8cbfc86a6aa0af53d28178a853e720bfe39c",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/MarkerData/Mocap/squats1.trc": {
+          "sha256": "7856db68622543cd145c0681de38b9d3f926a80fc67ad8585cce1b55a65496c3",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi": {
+          "size": 16489892,
+          "mtime_ns": 1785954997102652900,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam2",
+      "view_angle_degrees": 0,
+      "video": "LabValidation_withVideos/subject8/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject8/Cam2/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject8/Cam2/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject8/VideoData/Session0/Cam2/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "dcddd004e6860b6d61e97eca37f89bab455cb6d1d47f1026d3fb0e09919edbc1",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "de6a6caf2ea71aa4b2ba114a40e0579f218af1ed7bb3fb649831a20ec199f77f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/sessionMetadata.yaml": {
+          "sha256": "3d9480801002e38cd94f4156f33c8cbfc86a6aa0af53d28178a853e720bfe39c",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/MarkerData/Mocap/squats1.trc": {
+          "sha256": "7856db68622543cd145c0681de38b9d3f926a80fc67ad8585cce1b55a65496c3",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi": {
+          "size": 16130500,
+          "mtime_ns": 1785955012727199400,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam3",
+      "view_angle_degrees": 45,
+      "video": "LabValidation_withVideos/subject8/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject8/Cam3/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject8/Cam3/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject8/VideoData/Session0/Cam3/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "49446cf76414cb58a65469c086a716ff15bac25d6d05fceabe7950bcbf428c3f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "de6a6caf2ea71aa4b2ba114a40e0579f218af1ed7bb3fb649831a20ec199f77f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/sessionMetadata.yaml": {
+          "sha256": "3d9480801002e38cd94f4156f33c8cbfc86a6aa0af53d28178a853e720bfe39c",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/MarkerData/Mocap/squats1.trc": {
+          "sha256": "7856db68622543cd145c0681de38b9d3f926a80fc67ad8585cce1b55a65496c3",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi": {
+          "size": 20174524,
+          "mtime_ns": 1785955026360103400,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam4",
+      "view_angle_degrees": 70,
+      "video": "LabValidation_withVideos/subject8/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject8/Cam4/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject8/Cam4/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject8/VideoData/Session0/Cam4/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "7e8e2d9a4fce57c1a972cb8c58e777e52b673d5ee2f5ebe876be04c252d32df5",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "de6a6caf2ea71aa4b2ba114a40e0579f218af1ed7bb3fb649831a20ec199f77f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/sessionMetadata.yaml": {
+          "sha256": "3d9480801002e38cd94f4156f33c8cbfc86a6aa0af53d28178a853e720bfe39c",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/MarkerData/Mocap/squats1.trc": {
+          "sha256": "7856db68622543cd145c0681de38b9d3f926a80fc67ad8585cce1b55a65496c3",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject8/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi": {
+          "size": 17984820,
+          "mtime_ns": 1785955042729624700,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam0",
+      "view_angle_degrees": -70,
+      "video": "LabValidation_withVideos/subject9/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject9/Cam0/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject9/Cam0/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject9/VideoData/Session0/Cam0/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "cd926d9db42700e7fb35850445662d16331ee80c6b5a339cb8382ff17eb35f0a",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "13b130178231688f589dc79d047e9a8740a960359849d1cd54ef090942f90a0f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/sessionMetadata.yaml": {
+          "sha256": "617e371870944da81d2bed56265967d01b705293d8e90073a83fef446467555e",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/MarkerData/Mocap/squats1.trc": {
+          "sha256": "06c35fb81952eb0651056fbccfa12e757ed8558f30b156063f6180ea4f076c81",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi": {
+          "size": 17930336,
+          "mtime_ns": 1785955220103618000,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam1",
+      "view_angle_degrees": -45,
+      "video": "LabValidation_withVideos/subject9/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject9/Cam1/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject9/Cam1/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject9/VideoData/Session0/Cam1/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "fb567ba549a72b70b65e621e3bd2f2e5871356959f361b77342ea6df5003bdf3",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "13b130178231688f589dc79d047e9a8740a960359849d1cd54ef090942f90a0f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/sessionMetadata.yaml": {
+          "sha256": "617e371870944da81d2bed56265967d01b705293d8e90073a83fef446467555e",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/MarkerData/Mocap/squats1.trc": {
+          "sha256": "06c35fb81952eb0651056fbccfa12e757ed8558f30b156063f6180ea4f076c81",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi": {
+          "size": 16864618,
+          "mtime_ns": 1785955231878992900,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam2",
+      "view_angle_degrees": 0,
+      "video": "LabValidation_withVideos/subject9/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject9/Cam2/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject9/Cam2/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject9/VideoData/Session0/Cam2/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "ef2507d39236e1fe1a0d763cab8b5d7a1cad8f55b4244c289d9233c8d6b4960e",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "13b130178231688f589dc79d047e9a8740a960359849d1cd54ef090942f90a0f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/sessionMetadata.yaml": {
+          "sha256": "617e371870944da81d2bed56265967d01b705293d8e90073a83fef446467555e",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/MarkerData/Mocap/squats1.trc": {
+          "sha256": "06c35fb81952eb0651056fbccfa12e757ed8558f30b156063f6180ea4f076c81",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi": {
+          "size": 16074738,
+          "mtime_ns": 1785955244841216600,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam3",
+      "view_angle_degrees": 45,
+      "video": "LabValidation_withVideos/subject9/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject9/Cam3/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject9/Cam3/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject9/VideoData/Session0/Cam3/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "c047d3a54a50b14a511ac7a55a524c07f7fd7878891496c4b1cac8408d372fdb",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "13b130178231688f589dc79d047e9a8740a960359849d1cd54ef090942f90a0f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/sessionMetadata.yaml": {
+          "sha256": "617e371870944da81d2bed56265967d01b705293d8e90073a83fef446467555e",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/MarkerData/Mocap/squats1.trc": {
+          "sha256": "06c35fb81952eb0651056fbccfa12e757ed8558f30b156063f6180ea4f076c81",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi": {
+          "size": 18448304,
+          "mtime_ns": 1785955262079638500,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam4",
+      "view_angle_degrees": 70,
+      "video": "LabValidation_withVideos/subject9/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject9/Cam4/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject9/Cam4/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject9/VideoData/Session0/Cam4/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "8e6ac5c710b681760d64a5157bc5a0046aecd4bf4bf0d07e7354b05e40e4c521",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "13b130178231688f589dc79d047e9a8740a960359849d1cd54ef090942f90a0f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/sessionMetadata.yaml": {
+          "sha256": "617e371870944da81d2bed56265967d01b705293d8e90073a83fef446467555e",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/MarkerData/Mocap/squats1.trc": {
+          "sha256": "06c35fb81952eb0651056fbccfa12e757ed8558f30b156063f6180ea4f076c81",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject9/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi": {
+          "size": 19354670,
+          "mtime_ns": 1785955281448026100,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam0",
+      "view_angle_degrees": -70,
+      "video": "LabValidation_withVideos/subject10/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject10/Cam0/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject10/Cam0/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject10/VideoData/Session0/Cam0/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "2e55abf41581c9b5c1a343f48c53c17963f0b1dfcb10b40136fa8c003e038b30",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "c69b189483816c1e829f547d9e2f5ec3f5758bb513c87284a0d8dc8e265da459",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/sessionMetadata.yaml": {
+          "sha256": "f7b6510bbc0f62b74946e38cc155eeee4ca09301010fe6af3da9a236d6e84836",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/MarkerData/Mocap/squats1.trc": {
+          "sha256": "b6691928e1d1ae71fe8a517a35584bf63461301cd80ac38c56f2637b256f9a1f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi": {
+          "size": 17111024,
+          "mtime_ns": 1785953114134317200,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam1",
+      "view_angle_degrees": -45,
+      "video": "LabValidation_withVideos/subject10/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject10/Cam1/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject10/Cam1/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject10/VideoData/Session0/Cam1/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "980977acc95cdce9fab4f3dfaefb9864d7075a3938fe7683659e1606979ed6ed",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "c69b189483816c1e829f547d9e2f5ec3f5758bb513c87284a0d8dc8e265da459",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/sessionMetadata.yaml": {
+          "sha256": "f7b6510bbc0f62b74946e38cc155eeee4ca09301010fe6af3da9a236d6e84836",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/MarkerData/Mocap/squats1.trc": {
+          "sha256": "b6691928e1d1ae71fe8a517a35584bf63461301cd80ac38c56f2637b256f9a1f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi": {
+          "size": 17088558,
+          "mtime_ns": 1785953125364029000,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam2",
+      "view_angle_degrees": 0,
+      "video": "LabValidation_withVideos/subject10/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject10/Cam2/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject10/Cam2/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject10/VideoData/Session0/Cam2/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "8a4a552d693fe216d85f9a80341fcc9c54a11e38096c1ae3b4d0380871b6c6cc",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "c69b189483816c1e829f547d9e2f5ec3f5758bb513c87284a0d8dc8e265da459",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/sessionMetadata.yaml": {
+          "sha256": "f7b6510bbc0f62b74946e38cc155eeee4ca09301010fe6af3da9a236d6e84836",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/MarkerData/Mocap/squats1.trc": {
+          "sha256": "b6691928e1d1ae71fe8a517a35584bf63461301cd80ac38c56f2637b256f9a1f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi": {
+          "size": 15426420,
+          "mtime_ns": 1785953139564934700,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam3",
+      "view_angle_degrees": 45,
+      "video": "LabValidation_withVideos/subject10/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject10/Cam3/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject10/Cam3/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject10/VideoData/Session0/Cam3/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "23b1669a20f7bc5704c294b66a89cf5f1820ade628cad2c59a5d600eb280ded5",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "c69b189483816c1e829f547d9e2f5ec3f5758bb513c87284a0d8dc8e265da459",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/sessionMetadata.yaml": {
+          "sha256": "f7b6510bbc0f62b74946e38cc155eeee4ca09301010fe6af3da9a236d6e84836",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/MarkerData/Mocap/squats1.trc": {
+          "sha256": "b6691928e1d1ae71fe8a517a35584bf63461301cd80ac38c56f2637b256f9a1f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi": {
+          "size": 15705828,
+          "mtime_ns": 1785953149408744500,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam4",
+      "view_angle_degrees": 70,
+      "video": "LabValidation_withVideos/subject10/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject10/Cam4/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject10/Cam4/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject10/VideoData/Session0/Cam4/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "897bf18f018dd1b2d29a497a5df0bb6e792c8c0fd41b0aa7ed5b3c588db44854",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "c69b189483816c1e829f547d9e2f5ec3f5758bb513c87284a0d8dc8e265da459",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/sessionMetadata.yaml": {
+          "sha256": "f7b6510bbc0f62b74946e38cc155eeee4ca09301010fe6af3da9a236d6e84836",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/MarkerData/Mocap/squats1.trc": {
+          "sha256": "b6691928e1d1ae71fe8a517a35584bf63461301cd80ac38c56f2637b256f9a1f",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject10/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi": {
+          "size": 17845636,
+          "mtime_ns": 1785953158650678500,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam0",
+      "view_angle_degrees": -70,
+      "video": "LabValidation_withVideos/subject11/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject11/Cam0/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject11/Cam0/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject11/VideoData/Session0/Cam0/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "091648e9d66a9231e1053ef50f65efdbedb6cf4b37bf2637482bc60b9f6a461a",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "2f8a4735b58c8e46ea835ba266f42d284699b4aab451735bb58afe1e29b98654",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/sessionMetadata.yaml": {
+          "sha256": "175c485a424c0810886f230880f4fcbb1a2d2b27cd4f98800d7cd9119561634b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/MarkerData/Mocap/squats1.trc": {
+          "sha256": "db6df141e4612f5e4a8341ee6e068e7a7a0eafa9449ad795ccec4374d96ebf58",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi": {
+          "size": 17020064,
+          "mtime_ns": 1785953298582025000,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam1",
+      "view_angle_degrees": -45,
+      "video": "LabValidation_withVideos/subject11/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject11/Cam1/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject11/Cam1/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject11/VideoData/Session0/Cam1/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "6f51f689cbfaafe4efc4a5112eadaefe68026e26b3f650144636ef1f4edea2cc",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "2f8a4735b58c8e46ea835ba266f42d284699b4aab451735bb58afe1e29b98654",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/sessionMetadata.yaml": {
+          "sha256": "175c485a424c0810886f230880f4fcbb1a2d2b27cd4f98800d7cd9119561634b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/MarkerData/Mocap/squats1.trc": {
+          "sha256": "db6df141e4612f5e4a8341ee6e068e7a7a0eafa9449ad795ccec4374d96ebf58",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi": {
+          "size": 17012976,
+          "mtime_ns": 1785953316210984000,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam2",
+      "view_angle_degrees": 0,
+      "video": "LabValidation_withVideos/subject11/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject11/Cam2/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject11/Cam2/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject11/VideoData/Session0/Cam2/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "5641be906d6e27f9064cd65f90bbe76bf80697afaa8fe6b083d479a8ea403d2a",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "2f8a4735b58c8e46ea835ba266f42d284699b4aab451735bb58afe1e29b98654",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/sessionMetadata.yaml": {
+          "sha256": "175c485a424c0810886f230880f4fcbb1a2d2b27cd4f98800d7cd9119561634b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/MarkerData/Mocap/squats1.trc": {
+          "sha256": "db6df141e4612f5e4a8341ee6e068e7a7a0eafa9449ad795ccec4374d96ebf58",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi": {
+          "size": 15489382,
+          "mtime_ns": 1785953333969820300,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam3",
+      "view_angle_degrees": 45,
+      "video": "LabValidation_withVideos/subject11/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject11/Cam3/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject11/Cam3/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject11/VideoData/Session0/Cam3/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "7323e14b6e6a10d0822aabcf8f46cdb1216cf3eeeef5d0cb4bccb7e54fee6887",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "2f8a4735b58c8e46ea835ba266f42d284699b4aab451735bb58afe1e29b98654",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/sessionMetadata.yaml": {
+          "sha256": "175c485a424c0810886f230880f4fcbb1a2d2b27cd4f98800d7cd9119561634b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/MarkerData/Mocap/squats1.trc": {
+          "sha256": "db6df141e4612f5e4a8341ee6e068e7a7a0eafa9449ad795ccec4374d96ebf58",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi": {
+          "size": 16615272,
+          "mtime_ns": 1785953351834379700,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam4",
+      "view_angle_degrees": 70,
+      "video": "LabValidation_withVideos/subject11/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+      "image_landmarks": "outputs/lab_validation/v4/squats1/subject11/Cam4/mediapipe_landmarks.csv",
+      "image_landmarks_smoothed": "outputs/lab_validation/v4/squats1/subject11/Cam4/mediapipe_landmarks_smoothed.csv",
+      "local_extraction_inputs": {
+        "LabValidation_withVideos/subject11/VideoData/Session0/Cam4/cameraIntrinsicsExtrinsics.pickle": {
+          "sha256": "903c6ec8565a7704034c1c41c670caaea32eb826129ce6578131a64ea5c7a345",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/VideoData/Session0/mocapToVideoTransform.yaml": {
+          "sha256": "2f8a4735b58c8e46ea835ba266f42d284699b4aab451735bb58afe1e29b98654",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/sessionMetadata.yaml": {
+          "sha256": "175c485a424c0810886f230880f4fcbb1a2d2b27cd4f98800d7cd9119561634b",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/MarkerData/Mocap/squats1.trc": {
+          "sha256": "db6df141e4612f5e4a8341ee6e068e7a7a0eafa9449ad795ccec4374d96ebf58",
+          "required_for": [
+            "prepare",
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false
+        },
+        "LabValidation_withVideos/subject11/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi": {
+          "size": 21459198,
+          "mtime_ns": 1785953365868500600,
+          "required_for": [
+            "pilot",
+            "run"
+          ],
+          "required_for_numerical_replay": false,
+          "hash_policy": "content hash recorded during pilot for processed videos; otherwise metadata inventory"
+        }
+      },
+      "retained_frozen_pair": true
+    }
+  ],
+  "candidate_count": 45,
+  "laboratory_sample_counts": {
+    "subject2": 801,
+    "subject3": 1184,
+    "subject4": 1346,
+    "subject5": 1623,
+    "subject7": 1281,
+    "subject8": 1321,
+    "subject9": 1301,
+    "subject10": 1288,
+    "subject11": 1349
+  }
+}

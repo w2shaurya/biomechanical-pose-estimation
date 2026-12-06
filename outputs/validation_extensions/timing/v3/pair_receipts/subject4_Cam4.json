@@ -1,0 +1,3993 @@
+{
+  "subject": "subject4",
+  "camera": "Cam4",
+  "view_angle_degrees": 70,
+  "original_saved_offset_seconds": 0.1400000000000019,
+  "original_fitting_overlap_count": 240,
+  "original_fitting_total": 240,
+  "fitting_boundary_seconds": 3.983333333333333,
+  "independent_offset_seconds": 0.1400000000000019,
+  "independent_correlation": 0.9975374880902813,
+  "fixed_support_overlap_count": 210,
+  "fitting_total": 210,
+  "support_frame_ids": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239
+  ],
+  "support_sha256": "94b79b61b80ff4b03219dedb7706f9bcfa2709b0ee02969d12b57b53ea70cdfc",
+  "candidates": [
+    {
+      "offset_seconds": -2.0,
+      "finite_overlap_count": 120,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.99,
+      "finite_overlap_count": 120,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.98,
+      "finite_overlap_count": 121,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.97,
+      "finite_overlap_count": 121,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.96,
+      "finite_overlap_count": 122,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.95,
+      "finite_overlap_count": 123,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.94,
+      "finite_overlap_count": 123,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.93,
+      "finite_overlap_count": 124,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.92,
+      "finite_overlap_count": 124,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.91,
+      "finite_overlap_count": 125,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.9,
+      "finite_overlap_count": 126,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.89,
+      "finite_overlap_count": 126,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.88,
+      "finite_overlap_count": 127,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.8699999999999999,
+      "finite_overlap_count": 127,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.8599999999999999,
+      "finite_overlap_count": 128,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.8499999999999999,
+      "finite_overlap_count": 129,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.8399999999999999,
+      "finite_overlap_count": 129,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.8299999999999998,
+      "finite_overlap_count": 130,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.8199999999999998,
+      "finite_overlap_count": 130,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.8099999999999998,
+      "finite_overlap_count": 131,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.7999999999999998,
+      "finite_overlap_count": 132,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.7899999999999998,
+      "finite_overlap_count": 132,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.7799999999999998,
+      "finite_overlap_count": 133,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.7699999999999998,
+      "finite_overlap_count": 133,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.7599999999999998,
+      "finite_overlap_count": 134,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.7499999999999998,
+      "finite_overlap_count": 135,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.7399999999999998,
+      "finite_overlap_count": 135,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.7299999999999998,
+      "finite_overlap_count": 136,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.7199999999999998,
+      "finite_overlap_count": 136,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.7099999999999997,
+      "finite_overlap_count": 137,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.6999999999999997,
+      "finite_overlap_count": 138,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.6899999999999997,
+      "finite_overlap_count": 138,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.6799999999999997,
+      "finite_overlap_count": 139,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.6699999999999997,
+      "finite_overlap_count": 139,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.6599999999999997,
+      "finite_overlap_count": 140,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.6499999999999997,
+      "finite_overlap_count": 141,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.6399999999999997,
+      "finite_overlap_count": 141,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.6299999999999997,
+      "finite_overlap_count": 142,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.6199999999999997,
+      "finite_overlap_count": 142,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.6099999999999997,
+      "finite_overlap_count": 143,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.5999999999999996,
+      "finite_overlap_count": 144,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.5899999999999996,
+      "finite_overlap_count": 144,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.5799999999999996,
+      "finite_overlap_count": 145,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.5699999999999996,
+      "finite_overlap_count": 145,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.5599999999999996,
+      "finite_overlap_count": 146,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.5499999999999996,
+      "finite_overlap_count": 147,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.5399999999999996,
+      "finite_overlap_count": 147,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.5299999999999996,
+      "finite_overlap_count": 148,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.5199999999999996,
+      "finite_overlap_count": 148,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.5099999999999996,
+      "finite_overlap_count": 149,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.4999999999999996,
+      "finite_overlap_count": 150,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.4899999999999995,
+      "finite_overlap_count": 150,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.4799999999999995,
+      "finite_overlap_count": 151,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.4699999999999995,
+      "finite_overlap_count": 151,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.4599999999999995,
+      "finite_overlap_count": 152,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.4499999999999995,
+      "finite_overlap_count": 153,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.4399999999999995,
+      "finite_overlap_count": 153,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.4299999999999995,
+      "finite_overlap_count": 154,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.4199999999999995,
+      "finite_overlap_count": 154,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.4099999999999995,
+      "finite_overlap_count": 155,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.3999999999999995,
+      "finite_overlap_count": 156,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.3899999999999995,
+      "finite_overlap_count": 156,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.3799999999999994,
+      "finite_overlap_count": 157,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.3699999999999994,
+      "finite_overlap_count": 157,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.3599999999999994,
+      "finite_overlap_count": 158,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.3499999999999994,
+      "finite_overlap_count": 159,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.3399999999999994,
+      "finite_overlap_count": 159,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.3299999999999994,
+      "finite_overlap_count": 160,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.3199999999999994,
+      "finite_overlap_count": 160,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.3099999999999994,
+      "finite_overlap_count": 161,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.2999999999999994,
+      "finite_overlap_count": 162,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.2899999999999994,
+      "finite_overlap_count": 162,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.2799999999999994,
+      "finite_overlap_count": 163,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.2699999999999994,
+      "finite_overlap_count": 163,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.2599999999999993,
+      "finite_overlap_count": 164,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.2499999999999993,
+      "finite_overlap_count": 165,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.2399999999999993,
+      "finite_overlap_count": 165,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.2299999999999993,
+      "finite_overlap_count": 166,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.2199999999999993,
+      "finite_overlap_count": 166,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.2099999999999993,
+      "finite_overlap_count": 167,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.1999999999999993,
+      "finite_overlap_count": 168,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.1899999999999993,
+      "finite_overlap_count": 168,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.1799999999999993,
+      "finite_overlap_count": 169,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.1699999999999993,
+      "finite_overlap_count": 169,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.1599999999999993,
+      "finite_overlap_count": 170,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.1499999999999992,
+      "finite_overlap_count": 171,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.1399999999999992,
+      "finite_overlap_count": 171,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.1299999999999992,
+      "finite_overlap_count": 172,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.1199999999999992,
+      "finite_overlap_count": 172,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.1099999999999992,
+      "finite_overlap_count": 173,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.0999999999999992,
+      "finite_overlap_count": 174,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.0899999999999992,
+      "finite_overlap_count": 174,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.0799999999999992,
+      "finite_overlap_count": 175,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.0699999999999992,
+      "finite_overlap_count": 175,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.0599999999999992,
+      "finite_overlap_count": 176,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.0499999999999992,
+      "finite_overlap_count": 177,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.0399999999999991,
+      "finite_overlap_count": 177,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.0299999999999991,
+      "finite_overlap_count": 178,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.0199999999999991,
+      "finite_overlap_count": 178,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -1.0099999999999991,
+      "finite_overlap_count": 179,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.9999999999999991,
+      "finite_overlap_count": 180,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.9899999999999991,
+      "finite_overlap_count": 180,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.9799999999999991,
+      "finite_overlap_count": 181,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.9699999999999991,
+      "finite_overlap_count": 181,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.9599999999999991,
+      "finite_overlap_count": 182,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.9499999999999991,
+      "finite_overlap_count": 183,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.9399999999999991,
+      "finite_overlap_count": 183,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.929999999999999,
+      "finite_overlap_count": 184,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.919999999999999,
+      "finite_overlap_count": 184,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.909999999999999,
+      "finite_overlap_count": 185,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.899999999999999,
+      "finite_overlap_count": 186,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.889999999999999,
+      "finite_overlap_count": 186,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.879999999999999,
+      "finite_overlap_count": 187,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.869999999999999,
+      "finite_overlap_count": 187,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.859999999999999,
+      "finite_overlap_count": 188,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.849999999999999,
+      "finite_overlap_count": 189,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.839999999999999,
+      "finite_overlap_count": 189,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.829999999999999,
+      "finite_overlap_count": 190,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.819999999999999,
+      "finite_overlap_count": 190,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.8099999999999989,
+      "finite_overlap_count": 191,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.7999999999999989,
+      "finite_overlap_count": 192,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.7899999999999989,
+      "finite_overlap_count": 192,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.7799999999999989,
+      "finite_overlap_count": 193,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.7699999999999989,
+      "finite_overlap_count": 193,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.7599999999999989,
+      "finite_overlap_count": 194,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.7499999999999989,
+      "finite_overlap_count": 195,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.7399999999999989,
+      "finite_overlap_count": 195,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.7299999999999989,
+      "finite_overlap_count": 196,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.7199999999999989,
+      "finite_overlap_count": 196,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.7099999999999989,
+      "finite_overlap_count": 197,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.6999999999999988,
+      "finite_overlap_count": 198,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.6899999999999988,
+      "finite_overlap_count": 198,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.6799999999999988,
+      "finite_overlap_count": 199,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.6699999999999988,
+      "finite_overlap_count": 199,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.6599999999999988,
+      "finite_overlap_count": 200,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.6499999999999988,
+      "finite_overlap_count": 201,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.6399999999999988,
+      "finite_overlap_count": 201,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.6299999999999988,
+      "finite_overlap_count": 202,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.6199999999999988,
+      "finite_overlap_count": 202,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.6099999999999988,
+      "finite_overlap_count": 203,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.5999999999999988,
+      "finite_overlap_count": 204,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.5899999999999987,
+      "finite_overlap_count": 204,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.5799999999999987,
+      "finite_overlap_count": 205,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.5699999999999987,
+      "finite_overlap_count": 205,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.5599999999999987,
+      "finite_overlap_count": 206,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.5499999999999987,
+      "finite_overlap_count": 207,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.5399999999999987,
+      "finite_overlap_count": 207,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.5299999999999987,
+      "finite_overlap_count": 208,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.5199999999999987,
+      "finite_overlap_count": 208,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.5099999999999987,
+      "finite_overlap_count": 209,
+      "admissible": false,
+      "correlation": null,
+      "reason": "incomplete_fixed_support"
+    },
+    {
+      "offset_seconds": -0.49999999999999867,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.1476657989770995,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.48999999999999866,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.12460786301527055,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.47999999999999865,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.10125578962654865,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.46999999999999864,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.07762858854126999,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.45999999999999863,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.05374067839985433,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.4499999999999986,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.02960849773125484,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.4399999999999986,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.005255739909191336,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.4299999999999986,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.01929026865787687,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.4199999999999986,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.04400672686076813,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.4099999999999986,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.06887661769113047,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.3999999999999986,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.0938808670265909,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.38999999999999857,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.11899155406475902,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.37999999999999856,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.14417694527611188,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.36999999999999855,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.16941169291349825,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.35999999999999854,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.1946759410071515,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.34999999999999853,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.21994706976865908,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.3399999999999985,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.2451969620694112,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.3299999999999985,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.27039533365671975,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.3199999999999985,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.29551415594106645,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.3099999999999985,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.32053009590458553,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.2999999999999985,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.34542168498909126,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.2899999999999985,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.37016290628019255,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.2799999999999985,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.39472419036276063,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.26999999999999846,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.41907966230260635,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.25999999999999845,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.44320824521439395,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.24999999999999845,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.46708891811591163,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.23999999999999844,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.4906963208206159,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.22999999999999843,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.514002331945604,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.21999999999999842,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.5369827752895302,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.2099999999999984,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.5596187130324969,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.1999999999999984,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.5818907887362629,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.1899999999999984,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.6037752148442469,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.17999999999999838,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.62524669222119,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.16999999999999837,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.6462836801432041,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.15999999999999837,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.6668687653975904,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.14999999999999836,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.6869846732173455,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.13999999999999835,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.7066103717954366,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.12999999999999834,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.7257228986720103,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.11999999999999833,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.7443031728814191,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.10999999999999832,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.7623366928377147,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.09999999999999831,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.7798089517091841,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.0899999999999983,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.7967021736967714,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.0799999999999983,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.8129975814579282,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.06999999999999829,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.8286801231694416,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.05999999999999828,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.8437387331078743,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.04999999999999827,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.8581623496714476,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.03999999999999826,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.8719370353682164,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.02999999999999825,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.8850480929603112,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.01999999999999824,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.8974841613948499,
+      "reason": null
+    },
+    {
+      "offset_seconds": -0.009999999999998233,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9092369372975495,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.7763568394002505e-15,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9202974459280874,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.010000000000001563,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9306542092487105,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.020000000000001794,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9402957302156056,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.030000000000002025,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9492131692135882,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.04000000000000181,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9573992118707605,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.0500000000000016,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9648459451504656,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.06000000000000183,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9715443667526201,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.07000000000000206,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9774859219396093,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.08000000000000185,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.982664492893463,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.09000000000000163,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9870759476867236,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.10000000000000187,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9907167118597315,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.1100000000000021,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9935838765591033,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.12000000000000188,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9956760722832384,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.13000000000000167,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9969935542826668,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.1400000000000019,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9975374880902813,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.15000000000000213,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9973093586149563,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.16000000000000192,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9963110060112813,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.1700000000000017,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9945451990112638,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.18000000000000194,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9920156933083389,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.19000000000000217,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9887262620705951,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.20000000000000195,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9846802291277722,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.21000000000000174,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9798818257874586,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.22000000000000197,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9743366886765941,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.2300000000000022,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9680496290145078,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.240000000000002,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9610242531929057,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.2500000000000018,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.953265307825928,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.260000000000002,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9447791112830246,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.27000000000000224,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9355725109891981,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.280000000000002,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9256524025915456,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.2900000000000018,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9150255443536883,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.30000000000000204,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.9036991936403832,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.3100000000000023,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.8916822724577109,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.32000000000000206,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.8789850296823933,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.33000000000000185,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.8656172305191349,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.3400000000000021,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.8515875815526972,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.3500000000000023,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.8369052433377457,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.3600000000000021,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.821582123021824,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.3700000000000019,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.8056334703097267,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.3800000000000021,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.7890746488816929,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.39000000000000234,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.7719183801487483,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.40000000000000213,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.7541778895033027,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.4100000000000019,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.7358704950037767,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.42000000000000215,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.7170159004800296,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.4300000000000024,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.6976341542707457,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.44000000000000217,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.6777445260044968,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.45000000000000195,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.6573654508923836,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.4600000000000022,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.6365198382603404,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.4700000000000024,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.6152361307505897,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.4800000000000022,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.5935397372868899,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.490000000000002,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.5714510524273145,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.5000000000000022,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.5489943442204482,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.5100000000000025,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.5262004057214636,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.5200000000000022,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.503097722015361,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.530000000000002,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.47970903120141245,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.5400000000000023,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.4560576870627338,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.5500000000000025,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.4321702962537862,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.5600000000000023,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.4080765536146036,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.5700000000000021,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.38380846796315266,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.5800000000000023,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.3593943397736305,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.5900000000000025,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.334857748017624,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.6000000000000023,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.3102257503880924,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.6100000000000021,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.2855319941475979,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.6200000000000023,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.2608092515579106,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.6300000000000026,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.23608098989578002,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.6400000000000023,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.211362878353475,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.6500000000000021,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.1866749088167409,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.6600000000000024,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.1620465403891462,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.6700000000000026,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.13750446119401905,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.6800000000000024,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.11306599639872716,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.6900000000000022,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.08874904824228844,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.7000000000000024,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.06457552598440114,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.7100000000000026,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.04056451415800615,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.7200000000000024,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": 0.016730971437142347,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.7300000000000022,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.006912019798869717,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.7400000000000024,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.03035438959609145,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.7500000000000027,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.05358687610639476,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.7600000000000025,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.07659552461169555,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.7700000000000022,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.0993657301735475,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.7800000000000025,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.12189000440282598,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.7900000000000027,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.14416570992220978,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.8000000000000025,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.1661883434999455,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.8100000000000023,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.18794863686585359,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.8200000000000025,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.20943723053484192,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.8300000000000027,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.23065272270113996,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.8400000000000025,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.25159954278586943,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.8500000000000023,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.27227681549722016,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.8600000000000025,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.29267528886275124,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.8700000000000028,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.3127868954284044,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.8800000000000026,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.33260991090952097,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.8900000000000023,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.3521427708663883,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.9000000000000026,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.371379662874927,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.9100000000000028,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.3903124212679673,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.9200000000000026,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.40893452624229965,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.9300000000000024,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.42724127471096995,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.9400000000000026,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.44522573447070446,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.9500000000000028,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.46287956378420786,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.9600000000000026,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.48019553931844405,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.9700000000000024,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.49716610996642246,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.9800000000000026,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.5137832124830132,
+      "reason": null
+    },
+    {
+      "offset_seconds": 0.9900000000000029,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.5300405509354591,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.0000000000000027,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.5459333476189902,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.0100000000000025,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.5614540479662032,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.0200000000000027,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.576592588793918,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.030000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.5913416020729553,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.0400000000000027,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6056960591196324,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.0500000000000025,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6196495552825281,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.0600000000000027,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6331932647275671,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.070000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.646317898669831,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.0800000000000027,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6590157211341415,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.0900000000000025,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6712797797086931,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.1000000000000028,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6831032979585461,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.110000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6944791000779104,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.1200000000000028,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7053990832207099,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.1300000000000026,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7158558964590227,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.1400000000000028,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7258442876411964,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.150000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7353609872302158,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.1600000000000028,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7444028219176811,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.1700000000000026,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7529653790228832,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.1800000000000028,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7610455329164193,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.190000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7686437664314558,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.2000000000000028,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7757628009848181,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.2100000000000026,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7824048705576726,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.2200000000000029,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7885714424593832,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.230000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7942654221700206,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.2400000000000029,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7994926433906291,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.2500000000000027,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8042615178895837,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.260000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8085810384561348,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.2700000000000031,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8124593277483961,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.280000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8159050217287713,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.2900000000000027,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8189290209743492,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.300000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8215439915243455,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.3100000000000032,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8237631029050857,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.320000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.825599190051151,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.3300000000000027,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8270637809001189,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.340000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.828168298095885,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.3500000000000032,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8289271248285475,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.360000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8293560766174626,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.3700000000000028,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.829468207761339,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.380000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8292750070934749,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.3900000000000032,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8287894768059468,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.400000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.828025157222486,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.4100000000000028,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8269944360685462,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.420000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8257076435230344,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.4300000000000033,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8241722556710854,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.440000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8223949148343902,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.4500000000000028,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.820384895357169,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.460000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8181528048911734,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.4700000000000033,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8157052147489795,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.480000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8130447711543715,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.4900000000000029,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.810174525350036,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.500000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8070981730847421,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.5100000000000033,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.8038193770590543,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.5200000000000031,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.800339643132428,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.530000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7966548799622069,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.5400000000000031,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7927592844303321,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.5500000000000034,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7886511686470297,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.5600000000000032,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7843311328984093,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.570000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7797964757242248,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.5800000000000032,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7750403561812944,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.5900000000000034,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7700566674035039,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.6000000000000032,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7648444714379614,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.610000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7594059387816275,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.6200000000000032,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7537369873476989,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.6300000000000034,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7478271976222719,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.6400000000000032,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7416722768509281,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.650000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7352726853098329,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.6600000000000033,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.728621539821633,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.6700000000000035,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.721706019226691,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.6800000000000033,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7145175296473462,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.690000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.7070549514701217,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.7000000000000033,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6993175422659093,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.7100000000000035,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6912978031145084,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.7200000000000033,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6829849326743249,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.730000000000003,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6743722119793961,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.7400000000000033,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6654567940327365,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.7500000000000036,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6562359757932158,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.7600000000000033,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6467063154631181,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.7700000000000031,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6368637422009682,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.7800000000000034,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6267064891302122,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.7900000000000036,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6162350920221636,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.8000000000000034,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.6054456623675128,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.8100000000000032,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.5943291849500022,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.8200000000000034,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.5828761614321905,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.8300000000000036,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.5710793451055939,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.8400000000000034,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.5589344647536236,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.8500000000000032,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.5464363790154373,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.8600000000000034,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.5335770343785032,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.8700000000000037,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.520350066990089,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.8800000000000034,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.5067534173590099,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.8900000000000032,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.4927859144308425,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.9000000000000035,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.47844435674084373,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.9100000000000037,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.46372343029297225,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.9200000000000035,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.44861713660388275,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.9300000000000033,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.43312428334044617,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.9400000000000035,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.4172488396148628,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.9500000000000037,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.4009909355230215,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.9600000000000035,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.384344518928852,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.9700000000000033,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.3673050042651219,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.9800000000000035,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.34987665460893513,
+      "reason": null
+    },
+    {
+      "offset_seconds": 1.9900000000000038,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.33206898210775754,
+      "reason": null
+    },
+    {
+      "offset_seconds": 2.0000000000000036,
+      "finite_overlap_count": 210,
+      "admissible": true,
+      "correlation": -0.3138845442219245,
+      "reason": null
+    }
+  ],
+  "video_events": [
+    {
+      "bottom_time": 1.2166666666666666,
+      "source_row": 73,
+      "upright_interval": [
+        0.0166666666666666,
+        0.3666666666666666
+      ],
+      "following_upright_interval": [
+        1.9666666666666663,
+        2.1333333333333333
+      ],
+      "complete": true,
+      "cycle_id": 1,
+      "initial_source_cycle": true,
+      "finite_support_from_recording_start": true,
+      "terminal_source_cycle": false,
+      "recording_time_range_seconds": [
+        0.0,
+        13.266666666666667
+      ],
+      "finite_segment_time_range_seconds": [
+        0.0,
+        13.266666666666667
+      ],
+      "finite_support_to_recording_end": true
+    },
+    {
+      "bottom_time": 3.866666666666666,
+      "source_row": 232,
+      "upright_interval": [
+        1.9666666666666663,
+        2.1333333333333333
+      ],
+      "following_upright_interval": [
+        4.55,
+        4.733333333333333
+      ],
+      "complete": true,
+      "cycle_id": 2,
+      "initial_source_cycle": false,
+      "finite_support_from_recording_start": true,
+      "terminal_source_cycle": false,
+      "recording_time_range_seconds": [
+        0.0,
+        13.266666666666667
+      ],
+      "finite_segment_time_range_seconds": [
+        0.0,
+        13.266666666666667
+      ],
+      "finite_support_to_recording_end": true
+    },
+    {
+      "bottom_time": 6.633333333333334,
+      "source_row": 398,
+      "upright_interval": [
+        4.55,
+        4.733333333333333
+      ],
+      "following_upright_interval": [
+        7.25,
+        7.416666666666667
+      ],
+      "complete": true,
+      "cycle_id": 3,
+      "initial_source_cycle": false,
+      "finite_support_from_recording_start": true,
+      "terminal_source_cycle": false,
+      "recording_time_range_seconds": [
+        0.0,
+        13.266666666666667
+      ],
+      "finite_segment_time_range_seconds": [
+        0.0,
+        13.266666666666667
+      ],
+      "finite_support_to_recording_end": true
+    },
+    {
+      "bottom_time": 9.15,
+      "source_row": 549,
+      "upright_interval": [
+        8.133333333333333,
+        8.266666666666667
+      ],
+      "following_upright_interval": [
+        10.016666666666667,
+        10.233333333333333
+      ],
+      "complete": true,
+      "cycle_id": 4,
+      "initial_source_cycle": false,
+      "finite_support_from_recording_start": true,
+      "terminal_source_cycle": false,
+      "recording_time_range_seconds": [
+        0.0,
+        13.266666666666667
+      ],
+      "finite_segment_time_range_seconds": [
+        0.0,
+        13.266666666666667
+      ],
+      "finite_support_to_recording_end": true
+    },
+    {
+      "bottom_time": 12.15,
+      "source_row": 729,
+      "upright_interval": [
+        10.016666666666667,
+        10.233333333333333
+      ],
+      "following_upright_interval": [
+        12.933333333333334,
+        13.1
+      ],
+      "complete": true,
+      "cycle_id": 5,
+      "initial_source_cycle": false,
+      "finite_support_from_recording_start": true,
+      "terminal_source_cycle": true,
+      "recording_time_range_seconds": [
+        0.0,
+        13.266666666666667
+      ],
+      "finite_segment_time_range_seconds": [
+        0.0,
+        13.266666666666667
+      ],
+      "finite_support_to_recording_end": true
+    }
+  ],
+  "laboratory_events": [
+    {
+      "bottom_time": 1.36,
+      "source_row": 136,
+      "upright_interval": [
+        0.0,
+        0.55
+      ],
+      "following_upright_interval": [
+        2.08,
+        3.06
+      ],
+      "complete": true,
+      "cycle_id": 1,
+      "initial_source_cycle": true,
+      "finite_support_from_recording_start": true,
+      "terminal_source_cycle": false,
+      "recording_time_range_seconds": [
+        0.0,
+        13.45
+      ],
+      "finite_segment_time_range_seconds": [
+        0.0,
+        13.45
+      ],
+      "finite_support_to_recording_end": true
+    },
+    {
+      "bottom_time": 3.93,
+      "source_row": 393,
+      "upright_interval": [
+        2.08,
+        3.06
+      ],
+      "following_upright_interval": [
+        4.64,
+        5.77
+      ],
+      "complete": true,
+      "cycle_id": 2,
+      "initial_source_cycle": false,
+      "finite_support_from_recording_start": true,
+      "terminal_source_cycle": false,
+      "recording_time_range_seconds": [
+        0.0,
+        13.45
+      ],
+      "finite_segment_time_range_seconds": [
+        0.0,
+        13.45
+      ],
+      "finite_support_to_recording_end": true
+    },
+    {
+      "bottom_time": 6.72,
+      "source_row": 672,
+      "upright_interval": [
+        4.64,
+        5.77
+      ],
+      "following_upright_interval": [
+        7.4,
+        8.41
+      ],
+      "complete": true,
+      "cycle_id": 3,
+      "initial_source_cycle": false,
+      "finite_support_from_recording_start": true,
+      "terminal_source_cycle": false,
+      "recording_time_range_seconds": [
+        0.0,
+        13.45
+      ],
+      "finite_segment_time_range_seconds": [
+        0.0,
+        13.45
+      ],
+      "finite_support_to_recording_end": true
+    },
+    {
+      "bottom_time": 9.39,
+      "source_row": 939,
+      "upright_interval": [
+        7.4,
+        8.41
+      ],
+      "following_upright_interval": [
+        10.15,
+        11.33
+      ],
+      "complete": true,
+      "cycle_id": 4,
+      "initial_source_cycle": false,
+      "finite_support_from_recording_start": true,
+      "terminal_source_cycle": false,
+      "recording_time_range_seconds": [
+        0.0,
+        13.45
+      ],
+      "finite_segment_time_range_seconds": [
+        0.0,
+        13.45
+      ],
+      "finite_support_to_recording_end": true
+    },
+    {
+      "bottom_time": 12.25,
+      "source_row": 1225,
+      "upright_interval": [
+        10.15,
+        11.33
+      ],
+      "following_upright_interval": [
+        13.02,
+        13.45
+      ],
+      "complete": true,
+      "cycle_id": 5,
+      "initial_source_cycle": false,
+      "finite_support_from_recording_start": true,
+      "terminal_source_cycle": true,
+      "recording_time_range_seconds": [
+        0.0,
+        13.45
+      ],
+      "finite_segment_time_range_seconds": [
+        0.0,
+        13.45
+      ],
+      "finite_support_to_recording_end": true
+    }
+  ],
+  "cycle_identity_verified": false,
+  "event_cycle_assignment_verified": true,
+  "strict_0_10s_precision": true,
+  "lab_cycle_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "matches": [
+    {
+      "video_cycle_id": 1,
+      "video_bottom_time": 1.2166666666666666,
+      "video_upright_interval": [
+        0.0166666666666666,
+        0.3666666666666666
+      ],
+      "unique_match": true,
+      "candidate_match_count": 1,
+      "nearest_or_matched": {
+        "lab_cycle_id": 1,
+        "bottom_residual_seconds": 0.003333333333331634,
+        "strict_0_10s_precision": true,
+        "preceding_plateau_truncated_at_boundary": false,
+        "lab_bottom_time": 1.36,
+        "shifted_video_bottom_time": 1.3566666666666685,
+        "upright_interval_gap_seconds": 0.0,
+        "following_interval_gap_seconds": 0.0,
+        "original_video_preceding": [
+          0.0166666666666666,
+          0.3666666666666666
+        ],
+        "original_lab_preceding": [
+          0.0,
+          0.55
+        ],
+        "original_video_following": [
+          1.9666666666666663,
+          2.1333333333333333
+        ],
+        "original_lab_following": [
+          2.08,
+          3.06
+        ],
+        "clipped_video_preceding": [
+          0.1566666666666685,
+          0.5066666666666685
+        ],
+        "clipped_lab_preceding": [
+          0.1400000000000019,
+          0.55
+        ],
+        "clipped_video_following": [
+          2.1066666666666682,
+          2.273333333333335
+        ],
+        "clipped_lab_following": [
+          2.08,
+          3.06
+        ],
+        "preceding_plateau_clipped_at_boundary": true,
+        "following_plateau_clipped_at_boundary": false,
+        "following_plateau_truncated_at_boundary": false,
+        "following_check": "passed",
+        "failure_reasons": [],
+        "passes": true
+      }
+    },
+    {
+      "video_cycle_id": 2,
+      "video_bottom_time": 3.866666666666666,
+      "video_upright_interval": [
+        1.9666666666666663,
+        2.1333333333333333
+      ],
+      "unique_match": true,
+      "candidate_match_count": 1,
+      "nearest_or_matched": {
+        "lab_cycle_id": 2,
+        "bottom_residual_seconds": 0.07666666666666755,
+        "strict_0_10s_precision": true,
+        "preceding_plateau_truncated_at_boundary": false,
+        "lab_bottom_time": 3.93,
+        "shifted_video_bottom_time": 4.006666666666668,
+        "upright_interval_gap_seconds": 0.0,
+        "following_interval_gap_seconds": 0.0,
+        "original_video_preceding": [
+          1.9666666666666663,
+          2.1333333333333333
+        ],
+        "original_lab_preceding": [
+          2.08,
+          3.06
+        ],
+        "original_video_following": [
+          4.55,
+          4.733333333333333
+        ],
+        "original_lab_following": [
+          4.64,
+          5.77
+        ],
+        "clipped_video_preceding": [
+          2.1066666666666682,
+          2.273333333333335
+        ],
+        "clipped_lab_preceding": [
+          2.08,
+          3.06
+        ],
+        "clipped_video_following": [
+          4.690000000000001,
+          4.873333333333335
+        ],
+        "clipped_lab_following": [
+          4.64,
+          5.77
+        ],
+        "preceding_plateau_clipped_at_boundary": false,
+        "following_plateau_clipped_at_boundary": false,
+        "following_plateau_truncated_at_boundary": false,
+        "following_check": "passed",
+        "failure_reasons": [],
+        "passes": true
+      }
+    },
+    {
+      "video_cycle_id": 3,
+      "video_bottom_time": 6.633333333333334,
+      "video_upright_interval": [
+        4.55,
+        4.733333333333333
+      ],
+      "unique_match": true,
+      "candidate_match_count": 1,
+      "nearest_or_matched": {
+        "lab_cycle_id": 3,
+        "bottom_residual_seconds": 0.05333333333333545,
+        "strict_0_10s_precision": true,
+        "preceding_plateau_truncated_at_boundary": false,
+        "lab_bottom_time": 6.72,
+        "shifted_video_bottom_time": 6.773333333333335,
+        "upright_interval_gap_seconds": 0.0,
+        "following_interval_gap_seconds": 0.0,
+        "original_video_preceding": [
+          4.55,
+          4.733333333333333
+        ],
+        "original_lab_preceding": [
+          4.64,
+          5.77
+        ],
+        "original_video_following": [
+          7.25,
+          7.416666666666667
+        ],
+        "original_lab_following": [
+          7.4,
+          8.41
+        ],
+        "clipped_video_preceding": [
+          4.690000000000001,
+          4.873333333333335
+        ],
+        "clipped_lab_preceding": [
+          4.64,
+          5.77
+        ],
+        "clipped_video_following": [
+          7.390000000000002,
+          7.556666666666668
+        ],
+        "clipped_lab_following": [
+          7.4,
+          8.41
+        ],
+        "preceding_plateau_clipped_at_boundary": false,
+        "following_plateau_clipped_at_boundary": false,
+        "following_plateau_truncated_at_boundary": false,
+        "following_check": "passed",
+        "failure_reasons": [],
+        "passes": true
+      }
+    },
+    {
+      "video_cycle_id": 4,
+      "video_bottom_time": 9.15,
+      "video_upright_interval": [
+        8.133333333333333,
+        8.266666666666667
+      ],
+      "unique_match": true,
+      "candidate_match_count": 1,
+      "nearest_or_matched": {
+        "lab_cycle_id": 4,
+        "bottom_residual_seconds": 0.09999999999999787,
+        "strict_0_10s_precision": true,
+        "preceding_plateau_truncated_at_boundary": false,
+        "lab_bottom_time": 9.39,
+        "shifted_video_bottom_time": 9.290000000000003,
+        "upright_interval_gap_seconds": 0.0,
+        "following_interval_gap_seconds": 0.0,
+        "original_video_preceding": [
+          8.133333333333333,
+          8.266666666666667
+        ],
+        "original_lab_preceding": [
+          7.4,
+          8.41
+        ],
+        "original_video_following": [
+          10.016666666666667,
+          10.233333333333333
+        ],
+        "original_lab_following": [
+          10.15,
+          11.33
+        ],
+        "clipped_video_preceding": [
+          8.273333333333335,
+          8.40666666666667
+        ],
+        "clipped_lab_preceding": [
+          7.4,
+          8.41
+        ],
+        "clipped_video_following": [
+          10.15666666666667,
+          10.373333333333335
+        ],
+        "clipped_lab_following": [
+          10.15,
+          11.33
+        ],
+        "preceding_plateau_clipped_at_boundary": false,
+        "following_plateau_clipped_at_boundary": false,
+        "following_plateau_truncated_at_boundary": false,
+        "following_check": "passed",
+        "failure_reasons": [],
+        "passes": true
+      }
+    },
+    {
+      "video_cycle_id": 5,
+      "video_bottom_time": 12.15,
+      "video_upright_interval": [
+        10.016666666666667,
+        10.233333333333333
+      ],
+      "unique_match": true,
+      "candidate_match_count": 1,
+      "nearest_or_matched": {
+        "lab_cycle_id": 5,
+        "bottom_residual_seconds": 0.0400000000000027,
+        "strict_0_10s_precision": true,
+        "preceding_plateau_truncated_at_boundary": false,
+        "lab_bottom_time": 12.25,
+        "shifted_video_bottom_time": 12.290000000000003,
+        "upright_interval_gap_seconds": 0.0,
+        "following_interval_gap_seconds": 0.0,
+        "original_video_preceding": [
+          10.016666666666667,
+          10.233333333333333
+        ],
+        "original_lab_preceding": [
+          10.15,
+          11.33
+        ],
+        "original_video_following": [
+          12.933333333333334,
+          13.1
+        ],
+        "original_lab_following": [
+          13.02,
+          13.45
+        ],
+        "clipped_video_preceding": [
+          10.15666666666667,
+          10.373333333333335
+        ],
+        "clipped_lab_preceding": [
+          10.15,
+          11.33
+        ],
+        "clipped_video_following": [
+          13.073333333333336,
+          13.240000000000002
+        ],
+        "clipped_lab_following": [
+          13.02,
+          13.40666666666667
+        ],
+        "preceding_plateau_clipped_at_boundary": false,
+        "following_plateau_clipped_at_boundary": true,
+        "following_plateau_truncated_at_boundary": false,
+        "following_check": "passed",
+        "failure_reasons": [],
+        "passes": true
+      }
+    }
+  ],
+  "unmatched_lab_cycle_ids": [],
+  "complete_video_cycles": 5,
+  "complete_lab_cycles": 5,
+  "shared_coverage_lab_seconds": [
+    0.1400000000000019,
+    13.40666666666667
+  ],
+  "reasons": [],
+  "review_required_lab_cycle_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "recording_boundary_metadata": "missing initial/final boundary gaps are null; observed gaps tested; audit cycles never define scoring anchors",
+  "video_bottom_candidates": [
+    {
+      "candidate_id": 1,
+      "bottom_time": 1.2166666666666666,
+      "source_row": 73,
+      "prominence": 84.7096730834678,
+      "prominence_fraction": 1.081126100148808,
+      "source_height_range": 78.35318476892587,
+      "qualified": true,
+      "reason": null
+    },
+    {
+      "candidate_id": 2,
+      "bottom_time": 3.866666666666666,
+      "source_row": 232,
+      "prominence": 84.14870193232491,
+      "prominence_fraction": 1.0739665806883383,
+      "source_height_range": 78.35318476892587,
+      "qualified": true,
+      "reason": null
+    },
+    {
+      "candidate_id": 3,
+      "bottom_time": 6.633333333333334,
+      "source_row": 398,
+      "prominence": 80.61667168890722,
+      "prominence_fraction": 1.0288882567652697,
+      "source_height_range": 78.35318476892587,
+      "qualified": true,
+      "reason": null
+    },
+    {
+      "candidate_id": 4,
+      "bottom_time": 8.016666666666667,
+      "source_row": 481,
+      "prominence": 8.558677993454353,
+      "prominence_fraction": 0.10923203720046672,
+      "source_height_range": 78.35318476892587,
+      "qualified": false,
+      "reason": "prominence_below_0.25_source_range"
+    },
+    {
+      "candidate_id": 5,
+      "bottom_time": 9.15,
+      "source_row": 549,
+      "prominence": 75.79098245758587,
+      "prominence_fraction": 0.9672993214137207,
+      "source_height_range": 78.35318476892587,
+      "qualified": true,
+      "reason": null
+    },
+    {
+      "candidate_id": 6,
+      "bottom_time": 10.866666666666667,
+      "source_row": 652,
+      "prominence": 10.287628796272884,
+      "prominence_fraction": 0.13129815752368576,
+      "source_height_range": 78.35318476892587,
+      "qualified": false,
+      "reason": "prominence_below_0.25_source_range"
+    },
+    {
+      "candidate_id": 7,
+      "bottom_time": 12.15,
+      "source_row": 729,
+      "prominence": 80.22283398465981,
+      "prominence_fraction": 1.023861815205697,
+      "source_height_range": 78.35318476892587,
+      "qualified": true,
+      "reason": null
+    }
+  ],
+  "laboratory_bottom_candidates": [
+    {
+      "candidate_id": 1,
+      "bottom_time": 1.36,
+      "source_row": 136,
+      "prominence": 0.348917695,
+      "prominence_fraction": 1.1079325395545334,
+      "source_height_range": 0.31492684125000014,
+      "qualified": true,
+      "reason": null
+    },
+    {
+      "candidate_id": 2,
+      "bottom_time": 3.93,
+      "source_row": 393,
+      "prominence": 0.32437403,
+      "prominence_fraction": 1.029998042442182,
+      "source_height_range": 0.31492684125000014,
+      "qualified": true,
+      "reason": null
+    },
+    {
+      "candidate_id": 3,
+      "bottom_time": 6.72,
+      "source_row": 672,
+      "prominence": 0.31497314499999995,
+      "prominence_fraction": 1.0001470301795046,
+      "source_height_range": 0.31492684125000014,
+      "qualified": true,
+      "reason": null
+    },
+    {
+      "candidate_id": 4,
+      "bottom_time": 9.39,
+      "source_row": 939,
+      "prominence": 0.306575885,
+      "prominence_fraction": 0.973482869174143,
+      "source_height_range": 0.31492684125000014,
+      "qualified": true,
+      "reason": null
+    },
+    {
+      "candidate_id": 5,
+      "bottom_time": 12.25,
+      "source_row": 1225,
+      "prominence": 0.316999315,
+      "prominence_fraction": 1.0065808101391862,
+      "source_height_range": 0.31492684125000014,
+      "qualified": true,
+      "reason": null
+    }
+  ],
+  "audit_fitting_frame_ids": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239
+  ],
+  "removed_fitting_frame_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "audit_fitting_time_range_seconds": [
+    0.5,
+    3.983333333333333
+  ],
+  "quantitative_pair_verified": true,
+  "quantitative_reasons": [],
+  "visual_review_status": "pending",
+  "verified": false
+}

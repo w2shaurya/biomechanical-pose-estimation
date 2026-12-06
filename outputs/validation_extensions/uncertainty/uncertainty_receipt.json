@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "stage": "uncertainty",
+  "files": {
+    "outputs/validation_extensions/uncertainty/laboratory_uncertainty.json": "ac0855afde38e5a2e26635a701e055342afb7c176bdfea6a6051404a11982e77",
+    "outputs/validation_extensions/uncertainty/laboratory_uncertainty.csv": "4489cfaa5c1005badaf337f48db474b8684d026d90206362fee206b176e5b648",
+    "outputs/validation_extensions/uncertainty/laboratory_paired_contrasts.json": "9fc22cbaf08b25c8f08a282a32dcd71d70da608bac6321862e7120b5d22db6a2",
+    "outputs/validation_extensions/uncertainty/laboratory_paired_contrasts.csv": "785bb843d0e154b8db38c807f679f589ada1bf19187145777ccc18debeba8844",
+    "outputs/validation_extensions/uncertainty/laboratory_paired_values.json": "505cbc82dad360e770a804b46635c99b0bca8269511b93ebb8f2562c98e7de4f",
+    "outputs/validation_extensions/uncertainty/laboratory_paired_values.csv": "00da9e5637bf1c85d9ee8b2107abb4450f80aab105f7edf3ebbf96d49d661930",
+    "outputs/validation_extensions/uncertainty/field_condition_uncertainty.json": "25e94614fbc31b139639fe2cf9a1bcda67ba996fe3a27eb8e6781822d87dd52e",
+    "outputs/validation_extensions/uncertainty/field_condition_uncertainty.csv": "432c63953e9c0875ade58ae00c4759d5aa20877ec4897c9330b7c4bc6be0dc26"
+  },
+  "statistical_core_sha256": "75b8abe67cde4540bf063e2f48d2aec8bbb0b4c3bcafcd27ff3434496e88908b",
+  "implementation_sha256": {
+    "tools/secondary_analysis/analyze_uncertainty_holdout.py": "8dd30e81dc7c778f78cec3249661525f1bed83b6774ccc268a3fd00c0d73174d",
+    "tools/secondary_analysis/test_uncertainty_holdout.py": "97be937b4d5360a1330ff6c4096d9037a06fb302406d781398e5458adfec3cd4"
+  }
+}

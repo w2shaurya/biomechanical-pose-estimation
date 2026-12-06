@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "stage": "protocol",
+  "files": {
+    "outputs/validation_extensions/timing/v3/protocol.json": "756f67cb3f044151b60a9d077020533552bbb23f3a91c7052abb7a8ecb986bba"
+  },
+  "implementation_sha256": {
+    "tools/secondary_analysis/analyze_lab_timing.py": "021ec291b4f4900d20adf12fe7a16b7109b27c4fcb930a6c80a5b8cb28a47918",
+    "tools/secondary_analysis/test_lab_timing.py": "6a71bb86c899127958561dcd121811bbf74b0c89574a32bf705b54fd47bc8251"
+  },
+  "analysis_implementation_sha256": {
+    "tools/secondary_analysis/analyze_lab_timing.py": "4c1214305033ac1283b1b4ef05a5a0319165d5fe638c608131830e7ba98ab8e6",
+    "tools/secondary_analysis/test_lab_timing.py": "55b22de372ef3b5114b7d025f6180122985d62903d05f06ec7083243a1228c20"
+  },
+  "metadata_revision": {
+    "kind": "optional_local_provenance_classification_only",
+    "previous_receipt_sha256": "a0a122805905b2c9d6db565ee170d83bdb050778f9cd9cc7bfb901256196a0b7",
+    "analysis_protocol_sha256": "05b15eb31136eac491346091d0fb6e94a857b6bb429eb8752b6579d5b26d4bfb",
+    "implementation_scope": "Current public verification and metadata code; original analysis hashes retained separately"
+  }
+}

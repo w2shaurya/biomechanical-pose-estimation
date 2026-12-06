@@ -1,0 +1,564 @@
+{
+  "rows": [
+    {
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "metric": "MAE",
+      "value": 21.46759036702259,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "metric": "RMSE",
+      "value": 24.550428756223003,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "metric": "signed_bias",
+      "value": -21.14345373609638,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "metric": "r",
+      "value": 0.9781187973256238,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "metric": "MAE",
+      "value": 25.54492264417039,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "metric": "RMSE",
+      "value": 28.759508453947905,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "metric": "signed_bias",
+      "value": 21.85447074200429,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "metric": "r",
+      "value": 0.9684892123657003,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "metric": "MAE",
+      "value": 8.304542142376365,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "metric": "RMSE",
+      "value": 9.793298113603113,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "metric": "signed_bias",
+      "value": -6.413074452836874,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "metric": "r",
+      "value": 0.9898961212989184,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "metric": "MAE",
+      "value": 18.3284021186926,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "metric": "RMSE",
+      "value": 21.25261052974042,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "metric": "signed_bias",
+      "value": 17.803195737843303,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "metric": "r",
+      "value": 0.9749188031733483,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "metric": "MAE",
+      "value": 30.379061592793903,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "metric": "RMSE",
+      "value": 32.9388812067523,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "metric": "signed_bias",
+      "value": -26.960876924824156,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "metric": "r",
+      "value": 0.9750804656436858,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "metric": "MAE",
+      "value": 8.999583838626567,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "metric": "RMSE",
+      "value": 10.643205959632402,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "metric": "signed_bias",
+      "value": 1.002255895520281,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "metric": "r",
+      "value": 0.9849058532895955,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "metric": "MAE",
+      "value": 21.71446789547338,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "metric": "RMSE",
+      "value": 25.29303699054902,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "metric": "signed_bias",
+      "value": -21.409926908787572,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "metric": "r",
+      "value": 0.9722133515778747,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "metric": "MAE",
+      "value": 24.735145860622854,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "metric": "RMSE",
+      "value": 27.928017498071654,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "metric": "signed_bias",
+      "value": 23.139157366982758,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "metric": "r",
+      "value": 0.970142068618917,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "metric": "MAE",
+      "value": 11.59285354527486,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "metric": "RMSE",
+      "value": 12.959610309351238,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "metric": "signed_bias",
+      "value": -9.645036342182035,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "metric": "r",
+      "value": 0.9880706791421116,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "metric": "MAE",
+      "value": 17.824172980582194,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "metric": "RMSE",
+      "value": 20.862157527933036,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "metric": "signed_bias",
+      "value": 17.349705574822732,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "metric": "r",
+      "value": 0.9738308765197046,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "metric": "MAE",
+      "value": 33.957883470323246,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "metric": "RMSE",
+      "value": 36.38891483172305,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "metric": "signed_bias",
+      "value": -32.57858943475478,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "metric": "r",
+      "value": 0.9736877588079054,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "metric": "MAE",
+      "value": 7.436325726580632,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "metric": "RMSE",
+      "value": 8.859014721439994,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "metric": "signed_bias",
+      "value": -2.007877140153414,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "metric": "r",
+      "value": 0.9861076687085513,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "metric": "MAE",
+      "value": 8.266949185164766,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "metric": "RMSE",
+      "value": 10.02167044325391,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "metric": "signed_bias",
+      "value": -7.467577938041762,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "metric": "r",
+      "value": 0.8859936697805623,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "metric": "MAE",
+      "value": 2.3356803558481753,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "metric": "RMSE",
+      "value": 2.8709359301407575,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "metric": "signed_bias",
+      "value": 0.18219387860745812,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    },
+    {
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "metric": "r",
+      "value": 0.9140314478237549,
+      "weighting": "equal mean of five camera-specific participant means",
+      "frame_count": 22860,
+      "repetition_view_windows": 131,
+      "pairs": 42
+    }
+  ]
+}

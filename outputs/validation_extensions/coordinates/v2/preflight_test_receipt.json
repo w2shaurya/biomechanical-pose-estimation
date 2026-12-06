@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "component_tests": {
+    "phase": "component",
+    "public_numerical": false,
+    "tests_run": 62,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "seconds": 27.768122900044546,
+    "diagnostics_and_raw_access_blocked": false,
+    "implementation_sha256": {
+      "tools/secondary_analysis/analyze_lab_coordinates.py": "c82100fc1484448ddb660109112db3ba81ac14f06179078e92f44b6ec8a41175",
+      "tools/secondary_analysis/test_lab_coordinates.py": "e283a5cc31e22f9138b7690e55c2179a38e40598f88a830431502e8aa3b515a3"
+    },
+    "prepare_receipt_sha256": "568404de2787187cd629814c3219341e0844fb405805d6592df17db4ce8e0f75"
+  },
+  "coordinate_preflight_tests": {
+    "phase": "preflight",
+    "public_numerical": false,
+    "tests_run": 54,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "seconds": 18.503885500016622,
+    "diagnostics_and_raw_access_blocked": false
+  },
+  "implementation_sha256": {
+    "tools/secondary_analysis/analyze_lab_coordinates.py": "c82100fc1484448ddb660109112db3ba81ac14f06179078e92f44b6ec8a41175",
+    "tools/secondary_analysis/test_lab_coordinates.py": "e283a5cc31e22f9138b7690e55c2179a38e40598f88a830431502e8aa3b515a3"
+  },
+  "prepare_receipt_sha256": "568404de2787187cd629814c3219341e0844fb405805d6592df17db4ce8e0f75"
+}

@@ -1,0 +1,58 @@
+{
+  "final": {
+    "phase": "final",
+    "public_numerical": false,
+    "tests_run": 74,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "seconds": 49.849322400055826,
+    "historical_diagnostics_and_raw_reads_blocked": false
+  },
+  "public_numerical": {
+    "phase": "final",
+    "public_numerical": true,
+    "tests_run": 74,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "seconds": 52.526385799981654,
+    "historical_diagnostics_and_raw_reads_blocked": true
+  },
+  "component": {
+    "phase": "component",
+    "public_numerical": false,
+    "tests_run": 62,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "seconds": 26.31885390006937,
+    "historical_diagnostics_and_raw_reads_blocked": false
+  },
+  "preflight": {
+    "phase": "preflight",
+    "public_numerical": false,
+    "tests_run": 51,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "seconds": 27.872201399994083,
+    "historical_diagnostics_and_raw_reads_blocked": false,
+    "component_tests": {
+      "phase": "component",
+      "public_numerical": false,
+      "tests_run": 62,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true,
+      "seconds": 26.31885390006937,
+      "historical_diagnostics_and_raw_reads_blocked": false
+    }
+  },
+  "pytest": "deferred to v1.1.0 release verification"
+}

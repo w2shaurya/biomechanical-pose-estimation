@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "stage": "pilot_numerical",
+  "files": {
+    "outputs/validation_extensions/timing/v3/pilot_subject2.json": "4247f9e8169aaf64112c853bd63847371f3e1dc210123866cffe3130f5f6234a",
+    "outputs/validation_extensions/timing/v3/visual_evidence_metadata/subject2.json": "b43c64f93168b918152beb703c476ac6e345aed1cde46b6b33bb4969ae85b2a5",
+    "outputs/validation_extensions/timing/v3/pair_receipts/subject2_Cam0.json": "6ea12ac3190d53f1544a7e8da0295ad23011c1dfe75cf81bae0bcb88e836872d",
+    "outputs/validation_extensions/timing/v3/pair_receipts/subject2_Cam0.sha256.json": "d6283791cd4bb0a46d5290e6144cc986f47c9bfdc3ed24c80ab52d5b9754a8be",
+    "outputs/validation_extensions/timing/v3/pair_receipts/subject2_Cam1.json": "82b3ee85cf80fb3e19a4aa6e4cee90f101e367d7ad297ecc19f6a460b6604366",
+    "outputs/validation_extensions/timing/v3/pair_receipts/subject2_Cam1.sha256.json": "ed0713650c621a75a119b40033f9051d89e901aea3f85374044dc534449701f0",
+    "outputs/validation_extensions/timing/v3/pair_receipts/subject2_Cam2.json": "119f1d7b96fba0252ea6d8bedb91c4b61123f5c21906a7f48adf8a6557164db6",
+    "outputs/validation_extensions/timing/v3/pair_receipts/subject2_Cam2.sha256.json": "7df88e860103dc8658ed1b9ce1bf2fc2576baa1f1e6c0207cfd594d525135561",
+    "outputs/validation_extensions/timing/v3/pair_receipts/subject2_Cam3.json": "7f575dbd37ea321d81aa4044e6d07940d56a772382a16e66008a3d4f4d98c0bf",
+    "outputs/validation_extensions/timing/v3/pair_receipts/subject2_Cam3.sha256.json": "835af2baa8ba10bd54721e884b08c1e957f179e5ea147dfaddfb56158469793e",
+    "outputs/validation_extensions/timing/v3/pair_receipts/subject2_Cam4.json": "48e67ecbfc3697963536f5ccbe87e8a9554c4fb8e482d4d0df01f555e27840c3",
+    "outputs/validation_extensions/timing/v3/pair_receipts/subject2_Cam4.sha256.json": "05c83f43f5b9ea370318673d97653642bbec475c28a469814c623b8810d0914e"
+  },
+  "implementation_sha256": {
+    "tools/secondary_analysis/analyze_lab_timing.py": "021ec291b4f4900d20adf12fe7a16b7109b27c4fcb930a6c80a5b8cb28a47918",
+    "tools/secondary_analysis/test_lab_timing.py": "6a71bb86c899127958561dcd121811bbf74b0c89574a32bf705b54fd47bc8251"
+  },
+  "analysis_implementation_sha256": {
+    "tools/secondary_analysis/analyze_lab_timing.py": "4c1214305033ac1283b1b4ef05a5a0319165d5fe638c608131830e7ba98ab8e6",
+    "tools/secondary_analysis/test_lab_timing.py": "55b22de372ef3b5114b7d025f6180122985d62903d05f06ec7083243a1228c20"
+  },
+  "metadata_revision": {
+    "kind": "optional_local_provenance_classification_only",
+    "previous_receipt_sha256": "c835c0bb0d5f62e980cc51e282a1fc97802ada697c1b56c50001cb191cc61c06",
+    "analysis_protocol_sha256": "05b15eb31136eac491346091d0fb6e94a857b6bb429eb8752b6579d5b26d4bfb",
+    "implementation_scope": "Current public verification and metadata code; original analysis hashes retained separately"
+  }
+}

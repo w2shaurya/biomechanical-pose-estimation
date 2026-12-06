@@ -1,0 +1,4624 @@
+{
+  "rows": [
+    {
+      "subject": "subject2",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 39.84196291722465,
+      "comparison_MAE": 10.797217270467101,
+      "difference": 29.044745646757548
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 36.61460582323442,
+      "comparison_MAE": 7.975057294540302,
+      "difference": 28.639548528694117
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 39.703891444903476,
+      "comparison_MAE": 9.039037575820691,
+      "difference": 30.664853869082783
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 33.332262750546576,
+      "comparison_MAE": 8.309465153637074,
+      "difference": 25.022797596909502
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 37.9759459966786,
+      "comparison_MAE": 12.472801562959349,
+      "difference": 25.50314443371925
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 40.41976772266821,
+      "comparison_MAE": 7.658671810952629,
+      "difference": 32.761095911715586
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 39.70839355930704,
+      "comparison_MAE": 11.017528901032058,
+      "difference": 28.690864658274982
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 34.043755358383805,
+      "comparison_MAE": 8.880351561707606,
+      "difference": 25.1634037966762
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 32.3326556839008,
+      "comparison_MAE": 8.636830381786458,
+      "difference": 23.695825302114343
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 36.61460582323442,
+      "comparison_MAE": 12.253602556890673,
+      "difference": 24.361003266343747
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 39.703891444903476,
+      "comparison_MAE": 16.161036229688712,
+      "difference": 23.542855215214765
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 33.332262750546576,
+      "comparison_MAE": 14.495607329248154,
+      "difference": 18.836655421298424
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 37.9759459966786,
+      "comparison_MAE": 15.490540319356707,
+      "difference": 22.48540567732189
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 40.41976772266821,
+      "comparison_MAE": 23.232806972757295,
+      "difference": 17.186960749910916
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 39.70839355930704,
+      "comparison_MAE": 18.934969227968047,
+      "difference": 20.773424331338994
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 34.043755358383805,
+      "comparison_MAE": 12.969877039397634,
+      "difference": 21.07387831898617
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 32.3326556839008,
+      "comparison_MAE": 6.580856287015549,
+      "difference": 25.751799396885254
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 36.61460582323442,
+      "comparison_MAE": 33.83409377438244,
+      "difference": 2.780512048851982
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 39.703891444903476,
+      "comparison_MAE": 29.057330995652837,
+      "difference": 10.64656044925064
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 33.332262750546576,
+      "comparison_MAE": 39.145547119147125,
+      "difference": -5.813284368600549
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 37.9759459966786,
+      "comparison_MAE": 34.038747178976415,
+      "difference": 3.937198817702182
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 40.41976772266821,
+      "comparison_MAE": 15.18460240500059,
+      "difference": 25.235165317667622
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 39.70839355930704,
+      "comparison_MAE": 28.369195621313064,
+      "difference": 11.339197937993976
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 34.043755358383805,
+      "comparison_MAE": 33.873976021885824,
+      "difference": 0.1697793364979816
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 32.3326556839008,
+      "comparison_MAE": 42.17978375609591,
+      "difference": -9.847128072195105
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 36.61460582323442,
+      "comparison_MAE": 13.767081985530599,
+      "difference": 22.84752383770382
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 39.703891444903476,
+      "comparison_MAE": 13.658326639149113,
+      "difference": 26.045564805754363
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 33.332262750546576,
+      "comparison_MAE": 18.605884338910197,
+      "difference": 14.726378411636379
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 37.9759459966786,
+      "comparison_MAE": 15.75956845347704,
+      "difference": 22.216377543201556
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 40.41976772266821,
+      "comparison_MAE": 6.092287982564963,
+      "difference": 34.32747974010325
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 39.70839355930704,
+      "comparison_MAE": 14.686812338872015,
+      "difference": 25.021581220435024
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 34.043755358383805,
+      "comparison_MAE": 13.830776028712329,
+      "difference": 20.212979329671477
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 32.3326556839008,
+      "comparison_MAE": 14.269012728020735,
+      "difference": 18.06364295588007
+    },
+    {
+      "subject": "subject2",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 32.95124261491589,
+      "comparison_MAE": 16.174413499512397,
+      "difference": 16.776829115403494
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 28.976445712228386,
+      "comparison_MAE": 10.880667573685885,
+      "difference": 18.0957781385425
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 33.714532974229236,
+      "comparison_MAE": 13.411826909046162,
+      "difference": 20.302706065183074
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 27.002777173796684,
+      "comparison_MAE": 14.357278105558114,
+      "difference": 12.64549906823857
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 31.56617494754876,
+      "comparison_MAE": 11.453988433187805,
+      "difference": 20.112186514360957
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 23.864371146301377,
+      "comparison_MAE": 36.47182106126732,
+      "difference": -12.607449914965944
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 19.021881259468167,
+      "comparison_MAE": 8.644451147710333,
+      "difference": 10.377430111757834
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 32.55453821025306,
+      "comparison_MAE": 11.944715857887667,
+      "difference": 20.60982235236539
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 31.66646511247467,
+      "comparison_MAE": 15.909621754065315,
+      "difference": 15.756843358409354
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 28.976445712228386,
+      "comparison_MAE": 26.683419422090605,
+      "difference": 2.2930262901377816
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 33.714532974229236,
+      "comparison_MAE": 19.81604916963432,
+      "difference": 13.898483804594918
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 27.002777173796684,
+      "comparison_MAE": 24.446062474967267,
+      "difference": 2.556714698829417
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 31.56617494754876,
+      "comparison_MAE": 20.219687439701804,
+      "difference": 11.346487507846955
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 23.864371146301377,
+      "comparison_MAE": 25.525816605731197,
+      "difference": -1.661445459429821
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 19.021881259468167,
+      "comparison_MAE": 15.280429751242563,
+      "difference": 3.7414515082256035
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 32.55453821025306,
+      "comparison_MAE": 26.289895110612587,
+      "difference": 6.26464309964047
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 31.66646511247467,
+      "comparison_MAE": 28.98924513361301,
+      "difference": 2.6772199788616575
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 28.976445712228386,
+      "comparison_MAE": 28.3933668068961,
+      "difference": 0.583078905332286
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 33.714532974229236,
+      "comparison_MAE": 40.900634865277965,
+      "difference": -7.186101891048729
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 27.002777173796684,
+      "comparison_MAE": 34.021800618620475,
+      "difference": -7.019023444823791
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 31.56617494754876,
+      "comparison_MAE": 38.874075302370436,
+      "difference": -7.307900354821676
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 23.864371146301377,
+      "comparison_MAE": 32.068827970886005,
+      "difference": -8.204456824584629
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 19.021881259468167,
+      "comparison_MAE": 17.489402981527974,
+      "difference": 1.5324782779401929
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 32.55453821025306,
+      "comparison_MAE": 32.96917175873269,
+      "difference": -0.4146335484796353
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 31.66646511247467,
+      "comparison_MAE": 36.7575539014028,
+      "difference": -5.091088788928133
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 28.976445712228386,
+      "comparison_MAE": 26.979465212533885,
+      "difference": 1.9969804996945015
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 33.714532974229236,
+      "comparison_MAE": 36.98873730532584,
+      "difference": -3.2742043310966054
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 27.002777173796684,
+      "comparison_MAE": 21.448876031620507,
+      "difference": 5.553901142176176
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 31.56617494754876,
+      "comparison_MAE": 40.316710726981974,
+      "difference": -8.750535779433214
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 23.864371146301377,
+      "comparison_MAE": 20.86064541355082,
+      "difference": 3.0037257327505564
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 19.021881259468167,
+      "comparison_MAE": 17.62764078484229,
+      "difference": 1.394240474625878
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 32.55453821025306,
+      "comparison_MAE": 25.47604743658631,
+      "difference": 7.078490773666747
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 31.66646511247467,
+      "comparison_MAE": 27.31359821483322,
+      "difference": 4.352866897641448
+    },
+    {
+      "subject": "subject2",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 6.584700336854291,
+      "comparison_MAE": 10.878791158642601,
+      "difference": -4.29409082178831
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 4.904540353980548,
+      "comparison_MAE": 8.742401672202702,
+      "difference": -3.8378613182221537
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 6.827440480024314,
+      "comparison_MAE": 10.520274848391486,
+      "difference": -3.692834368367172
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 8.52396241041502,
+      "comparison_MAE": 8.670960010907516,
+      "difference": -0.14699760049249555
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 3.683762566472274,
+      "comparison_MAE": 15.615834437858279,
+      "difference": -11.932071871386004
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 6.671740374412768,
+      "comparison_MAE": 6.527012605004311,
+      "difference": 0.14472776940845744
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 14.456048560042085,
+      "comparison_MAE": 11.171973700181338,
+      "difference": 3.2840748598607465
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 4.654310126593138,
+      "comparison_MAE": 7.143030453396701,
+      "difference": -2.4887203268035627
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 3.949310179816939,
+      "comparison_MAE": 6.742094545977907,
+      "difference": -2.792784366160968
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 4.904540353980548,
+      "comparison_MAE": 7.654299834174364,
+      "difference": -2.7497594801938163
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 6.827440480024314,
+      "comparison_MAE": 8.682919344323677,
+      "difference": -1.8554788642993634
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 8.52396241041502,
+      "comparison_MAE": 7.4916895177637945,
+      "difference": 1.0322728926512257
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 3.683762566472274,
+      "comparison_MAE": 10.716568991488332,
+      "difference": -7.032806425016058
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 6.671740374412768,
+      "comparison_MAE": 5.35000207708802,
+      "difference": 1.3217382973247478
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 14.456048560042085,
+      "comparison_MAE": 12.252122494511035,
+      "difference": 2.20392606553105
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 4.654310126593138,
+      "comparison_MAE": 5.688793168567833,
+      "difference": -1.0344830419746947
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 3.949310179816939,
+      "comparison_MAE": 8.105886490499481,
+      "difference": -4.156576310682542
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 4.904540353980548,
+      "comparison_MAE": 11.307214847040797,
+      "difference": -6.402674493060249
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 6.827440480024314,
+      "comparison_MAE": 6.549927727525526,
+      "difference": 0.2775127524987875
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 8.52396241041502,
+      "comparison_MAE": 13.022098011159786,
+      "difference": -4.4981356007447655
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 3.683762566472274,
+      "comparison_MAE": 11.006136765080619,
+      "difference": -7.322374198608345
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 6.671740374412768,
+      "comparison_MAE": 3.4044778639206195,
+      "difference": 3.2672625104921487
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 14.456048560042085,
+      "comparison_MAE": 13.362209959682891,
+      "difference": 1.0938386003591933
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 4.654310126593138,
+      "comparison_MAE": 8.569402276008507,
+      "difference": -3.9150921494153685
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 3.949310179816939,
+      "comparison_MAE": 4.894471029090292,
+      "difference": -0.945160849273353
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 4.904540353980548,
+      "comparison_MAE": 10.902888236554352,
+      "difference": -5.998347882573804
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 6.827440480024314,
+      "comparison_MAE": 6.476266632800452,
+      "difference": 0.3511738472238619
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 8.52396241041502,
+      "comparison_MAE": 12.53662732927126,
+      "difference": -4.01266491885624
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 3.683762566472274,
+      "comparison_MAE": 11.4240246239844,
+      "difference": -7.740262057512125
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 6.671740374412768,
+      "comparison_MAE": 3.3168541284189605,
+      "difference": 3.3548862459938076
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 14.456048560042085,
+      "comparison_MAE": 8.163141818287066,
+      "difference": 6.292906741755019
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 4.654310126593138,
+      "comparison_MAE": 4.682377522993352,
+      "difference": -0.02806739640021405
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 3.949310179816939,
+      "comparison_MAE": 6.605117163775423,
+      "difference": -2.655806983958484
+    },
+    {
+      "subject": "subject2",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 26.528046918717113,
+      "comparison_MAE": 10.746034127283108,
+      "difference": 15.782012791434004
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 39.607167413951636,
+      "comparison_MAE": 4.649369285173284,
+      "difference": 34.95779812877835
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 38.34955797143059,
+      "comparison_MAE": 5.438951295270215,
+      "difference": 32.91060667616038
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 37.65011491104704,
+      "comparison_MAE": 5.185391701326435,
+      "difference": 32.4647232097206
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 42.58107851332877,
+      "comparison_MAE": 6.79658854145079,
+      "difference": 35.78448997187798
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 39.354058578090374,
+      "comparison_MAE": 5.43300941460451,
+      "difference": 33.92104916348586
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 45.47394669085481,
+      "comparison_MAE": 9.13618050073881,
+      "difference": 36.337766190116
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 31.46996362754077,
+      "comparison_MAE": 2.962257836394451,
+      "difference": 28.50770579114632
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 23.85387884357988,
+      "comparison_MAE": 5.61648710948303,
+      "difference": 18.237391734096853
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 39.607167413951636,
+      "comparison_MAE": 12.637683663130014,
+      "difference": 26.969483750821624
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 38.34955797143059,
+      "comparison_MAE": 13.912611554398172,
+      "difference": 24.43694641703242
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 37.65011491104704,
+      "comparison_MAE": 10.6883816448941,
+      "difference": 26.96173326615294
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 42.58107851332877,
+      "comparison_MAE": 14.949242633644031,
+      "difference": 27.631835879684736
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 39.354058578090374,
+      "comparison_MAE": 16.524500680899852,
+      "difference": 22.829557897190522
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 45.47394669085481,
+      "comparison_MAE": 17.22726226643794,
+      "difference": 28.24668442441687
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 31.46996362754077,
+      "comparison_MAE": 9.023945277834594,
+      "difference": 22.44601834970618
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 23.85387884357988,
+      "comparison_MAE": 6.411389584148874,
+      "difference": 17.442489259431007
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 39.607167413951636,
+      "comparison_MAE": 27.914258438921397,
+      "difference": 11.692908975030239
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 38.34955797143059,
+      "comparison_MAE": 21.767764445676054,
+      "difference": 16.581793525754538
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 37.65011491104704,
+      "comparison_MAE": 27.298730851978036,
+      "difference": 10.351384059069005
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 42.58107851332877,
+      "comparison_MAE": 27.414267989030204,
+      "difference": 15.166810524298565
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 39.354058578090374,
+      "comparison_MAE": 14.373207250486587,
+      "difference": 24.980851327603787
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 45.47394669085481,
+      "comparison_MAE": 26.44565153464643,
+      "difference": 19.02829515620838
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 31.46996362754077,
+      "comparison_MAE": 27.7572484147873,
+      "difference": 3.712715212753473
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 23.85387884357988,
+      "comparison_MAE": 37.19897695440644,
+      "difference": -13.345098110826559
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 39.607167413951636,
+      "comparison_MAE": 13.307099385869702,
+      "difference": 26.300068028081935
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 38.34955797143059,
+      "comparison_MAE": 7.3875168379130844,
+      "difference": 30.96204113351751
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 37.65011491104704,
+      "comparison_MAE": 10.426571916548477,
+      "difference": 27.223542994498565
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 42.58107851332877,
+      "comparison_MAE": 13.00822045025226,
+      "difference": 29.57285806307651
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 39.354058578090374,
+      "comparison_MAE": 3.9624914176409716,
+      "difference": 35.391567160449405
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 45.47394669085481,
+      "comparison_MAE": 8.069867902298075,
+      "difference": 37.40407878855673
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 31.46996362754077,
+      "comparison_MAE": 11.118356183335045,
+      "difference": 20.351607444205726
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 23.85387884357988,
+      "comparison_MAE": 15.793430108290224,
+      "difference": 8.060448735289658
+    },
+    {
+      "subject": "subject2",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 56.73508022067632,
+      "comparison_MAE": 11.255571546919297,
+      "difference": 45.479508673757024
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 59.03396194737639,
+      "comparison_MAE": 12.763255390794,
+      "difference": 46.27070655658239
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 54.43807594134553,
+      "comparison_MAE": 8.669806830090753,
+      "difference": 45.76826911125478
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 47.27159689547485,
+      "comparison_MAE": 7.923363863553253,
+      "difference": 39.348233031921595
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 58.59992439422111,
+      "comparison_MAE": 7.54271809110701,
+      "difference": 51.0572063031141
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 62.580543448244015,
+      "comparison_MAE": 30.59349025079517,
+      "difference": 31.987053197448844
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 34.13891881554929,
+      "comparison_MAE": 11.51967595145322,
+      "difference": 22.61924286409607
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 63.590300222743124,
+      "comparison_MAE": 8.771107404414446,
+      "difference": 54.81919281832868
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 60.564984479827324,
+      "comparison_MAE": 9.362417660982494,
+      "difference": 51.20256681884483
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 59.03396194737639,
+      "comparison_MAE": 34.777254988204575,
+      "difference": 24.256706959171815
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 54.43807594134553,
+      "comparison_MAE": 26.04594744158682,
+      "difference": 28.392128499758712
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 47.27159689547485,
+      "comparison_MAE": 28.27503778647681,
+      "difference": 18.996559108998042
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 58.59992439422111,
+      "comparison_MAE": 22.601472426884843,
+      "difference": 35.998451967336266
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 62.580543448244015,
+      "comparison_MAE": 42.0783922582336,
+      "difference": 20.502151190010416
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 34.13891881554929,
+      "comparison_MAE": 20.01474187479976,
+      "difference": 14.124176940749528
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 63.590300222743124,
+      "comparison_MAE": 35.11091237662256,
+      "difference": 28.479387846120567
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 60.564984479827324,
+      "comparison_MAE": 38.10583917702524,
+      "difference": 22.459145302802085
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 59.03396194737639,
+      "comparison_MAE": 41.76267351211789,
+      "difference": 17.271288435258498
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 54.43807594134553,
+      "comparison_MAE": 45.61065478666819,
+      "difference": 8.827421154677339
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 47.27159689547485,
+      "comparison_MAE": 38.60118552329948,
+      "difference": 8.670411372175373
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 58.59992439422111,
+      "comparison_MAE": 31.71043409586975,
+      "difference": 26.88949029835136
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 62.580543448244015,
+      "comparison_MAE": 37.86116151136099,
+      "difference": 24.719381936883025
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 34.13891881554929,
+      "comparison_MAE": 27.77317883437511,
+      "difference": 6.36573998117418
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 63.590300222743124,
+      "comparison_MAE": 50.74482281362158,
+      "difference": 12.845477409121543
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 60.564984479827324,
+      "comparison_MAE": 26.588454036860078,
+      "difference": 33.976530442967245
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 59.03396194737639,
+      "comparison_MAE": 21.375890905180874,
+      "difference": 37.658071042195516
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 54.43807594134553,
+      "comparison_MAE": 19.327900188968066,
+      "difference": 35.110175752377465
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 47.27159689547485,
+      "comparison_MAE": 14.64886990839568,
+      "difference": 32.62272698707917
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 58.59992439422111,
+      "comparison_MAE": 12.413151316381636,
+      "difference": 46.186773077839476
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 62.580543448244015,
+      "comparison_MAE": 8.750441315655413,
+      "difference": 53.8301021325886
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 34.13891881554929,
+      "comparison_MAE": 12.394079179446832,
+      "difference": 21.744839636102455
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 63.590300222743124,
+      "comparison_MAE": 23.965481016692074,
+      "difference": 39.62481920605105
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 60.564984479827324,
+      "comparison_MAE": 16.531336787634782,
+      "difference": 44.033647692192545
+    },
+    {
+      "subject": "subject2",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 7.7716184459985,
+      "comparison_MAE": 8.934618364992403,
+      "difference": -1.1629999189939033
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 12.137050841974796,
+      "comparison_MAE": 6.159008484796814,
+      "difference": 5.978042357177982
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 9.16714463783428,
+      "comparison_MAE": 10.840097867282852,
+      "difference": -1.6729532294485718
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 9.285042874914797,
+      "comparison_MAE": 5.582114878990604,
+      "difference": 3.7029279959241936
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 7.4370879662729505,
+      "comparison_MAE": 11.899848746800131,
+      "difference": -4.462760780527181
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 13.280754768347345,
+      "comparison_MAE": 11.336489223294485,
+      "difference": 1.9442655450528594
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 12.98926428302188,
+      "comparison_MAE": 10.855260342221325,
+      "difference": 2.1340039408005556
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 9.850850909645581,
+      "comparison_MAE": 9.412049439777315,
+      "difference": 0.43880146986826674
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 13.777303542801446,
+      "comparison_MAE": 7.6650075238501145,
+      "difference": 6.112296018951332
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 12.137050841974796,
+      "comparison_MAE": 4.1182073906057255,
+      "difference": 8.01884345136907
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 9.16714463783428,
+      "comparison_MAE": 6.428132118633202,
+      "difference": 2.7390125192010784
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 9.285042874914797,
+      "comparison_MAE": 6.1708319467043315,
+      "difference": 3.1142109282104657
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 7.4370879662729505,
+      "comparison_MAE": 6.019020690814464,
+      "difference": 1.4180672754584869
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 13.280754768347345,
+      "comparison_MAE": 13.024194552417779,
+      "difference": 0.2565602159295661
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 12.98926428302188,
+      "comparison_MAE": 6.374570315000885,
+      "difference": 6.614693968020995
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 9.850850909645581,
+      "comparison_MAE": 5.158737562188749,
+      "difference": 4.692113347456832
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 13.777303542801446,
+      "comparison_MAE": 8.0098880400743,
+      "difference": 5.767415502727147
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 12.137050841974796,
+      "comparison_MAE": 5.003556065596549,
+      "difference": 7.133494776378247
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 9.16714463783428,
+      "comparison_MAE": 8.568531720628474,
+      "difference": 0.5986129172058057
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 9.285042874914797,
+      "comparison_MAE": 9.208586370249837,
+      "difference": 0.07645650466496079
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 7.4370879662729505,
+      "comparison_MAE": 9.702008830901075,
+      "difference": -2.2649208646281247
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 13.280754768347345,
+      "comparison_MAE": 8.694356731775885,
+      "difference": 4.58639803657146
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 12.98926428302188,
+      "comparison_MAE": 8.206787181791732,
+      "difference": 4.782477101230148
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 9.850850909645581,
+      "comparison_MAE": 8.708624925021931,
+      "difference": 1.14222598462365
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 13.777303542801446,
+      "comparison_MAE": 8.355555358158437,
+      "difference": 5.421748184643009
+    },
+    {
+      "subject": "subject3",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 12.137050841974796,
+      "comparison_MAE": 9.567541366032904,
+      "difference": 2.569509475941892
+    },
+    {
+      "subject": "subject4",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 9.16714463783428,
+      "comparison_MAE": 10.19968500417224,
+      "difference": -1.03254036633796
+    },
+    {
+      "subject": "subject5",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 9.285042874914797,
+      "comparison_MAE": 11.76965416671371,
+      "difference": -2.484611291798913
+    },
+    {
+      "subject": "subject7",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 7.4370879662729505,
+      "comparison_MAE": 14.551022555446503,
+      "difference": -7.113934589173552
+    },
+    {
+      "subject": "subject8",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 13.280754768347345,
+      "comparison_MAE": 8.527465710899106,
+      "difference": 4.753289057448239
+    },
+    {
+      "subject": "subject9",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 12.98926428302188,
+      "comparison_MAE": 8.0369334354395,
+      "difference": 4.952330847582379
+    },
+    {
+      "subject": "subject10",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 9.850850909645581,
+      "comparison_MAE": 7.533814660768163,
+      "difference": 2.317036248877418
+    },
+    {
+      "subject": "subject11",
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 13.777303542801446,
+      "comparison_MAE": 9.48510182918927,
+      "difference": 4.292201713612176
+    },
+    {
+      "subject": "subject2",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 43.51896483377094,
+      "comparison_MAE": 9.802933380901456,
+      "difference": 33.71603145286948
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 38.11179706340237,
+      "comparison_MAE": 10.638153945159635,
+      "difference": 27.473643118242734
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 38.806996019325055,
+      "comparison_MAE": 8.87969511260414,
+      "difference": 29.927300906720916
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 30.8545202276537,
+      "comparison_MAE": 14.13083738013389,
+      "difference": 16.72368284751981
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 42.73842926525371,
+      "comparison_MAE": 16.035187711225948,
+      "difference": 26.70324155402776
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 42.770432940170465,
+      "comparison_MAE": 6.505020733451857,
+      "difference": 36.26541220671861
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 32.88556594232258,
+      "comparison_MAE": 15.050312398516118,
+      "difference": 17.83525354380646
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 41.55255072962922,
+      "comparison_MAE": 10.49734175418573,
+      "difference": 31.055208975443488
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 40.58313156809574,
+      "comparison_MAE": 10.202787714976898,
+      "difference": 30.380343853118838
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 38.11179706340237,
+      "comparison_MAE": 36.5937917958512,
+      "difference": 1.5180052675511675
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 38.806996019325055,
+      "comparison_MAE": 31.78903644098089,
+      "difference": 7.017959578344165
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 30.8545202276537,
+      "comparison_MAE": 36.80242077374419,
+      "difference": -5.947900546090487
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 42.73842926525371,
+      "comparison_MAE": 36.706121934056036,
+      "difference": 6.032307331197671
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 42.770432940170465,
+      "comparison_MAE": 10.84795865634759,
+      "difference": 31.922474283822876
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 32.88556594232258,
+      "comparison_MAE": 37.01793976666504,
+      "difference": -4.132373824342459
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 41.55255072962922,
+      "comparison_MAE": 34.92245324061223,
+      "difference": 6.63009748901699
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 40.58313156809574,
+      "comparison_MAE": 41.70128067658141,
+      "difference": -1.1181491084856745
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 38.11179706340237,
+      "comparison_MAE": 10.967727373631673,
+      "difference": 27.144069689770696
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 38.806996019325055,
+      "comparison_MAE": 16.350681693408283,
+      "difference": 22.45631432591677
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 30.8545202276537,
+      "comparison_MAE": 15.003566985049188,
+      "difference": 15.850953242604513
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 42.73842926525371,
+      "comparison_MAE": 16.86372951072377,
+      "difference": 25.87469975452994
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 42.770432940170465,
+      "comparison_MAE": 27.813554701847693,
+      "difference": 14.956878238322773
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 32.88556594232258,
+      "comparison_MAE": 12.772125816937539,
+      "difference": 20.11344012538504
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 41.55255072962922,
+      "comparison_MAE": 14.66076680469261,
+      "difference": 26.891783924936608
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 40.58313156809574,
+      "comparison_MAE": 11.989427759751072,
+      "difference": 28.593703808344664
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 38.11179706340237,
+      "comparison_MAE": 9.123616000779004,
+      "difference": 28.98818106262337
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 38.806996019325055,
+      "comparison_MAE": 9.158642384062306,
+      "difference": 29.64835363526275
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 30.8545202276537,
+      "comparison_MAE": 10.329768919280577,
+      "difference": 20.524751308373126
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 42.73842926525371,
+      "comparison_MAE": 10.727205636536345,
+      "difference": 32.01122362871736
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 42.770432940170465,
+      "comparison_MAE": 7.216934731004805,
+      "difference": 35.55349820916566
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 32.88556594232258,
+      "comparison_MAE": 9.429096358877867,
+      "difference": 23.45646958344471
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 41.55255072962922,
+      "comparison_MAE": 7.840751346471822,
+      "difference": 33.7117993831574
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 40.58313156809574,
+      "comparison_MAE": 8.78153098146027,
+      "difference": 31.801600586635466
+    },
+    {
+      "subject": "subject2",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 37.74202553945063,
+      "comparison_MAE": 20.051213901351133,
+      "difference": 17.690811638099497
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 29.631515897288565,
+      "comparison_MAE": 18.95651909896342,
+      "difference": 10.674996798325147
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 37.378672199733735,
+      "comparison_MAE": 28.20542030604559,
+      "difference": 9.173251893688146
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 34.08778586968669,
+      "comparison_MAE": 17.79454729935428,
+      "difference": 16.29323857033241
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 32.75573306882125,
+      "comparison_MAE": 24.911875177063944,
+      "difference": 7.843857891757306
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 25.137887772589792,
+      "comparison_MAE": 21.563220214001714,
+      "difference": 3.5746675585880787
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 15.807903055057817,
+      "comparison_MAE": 16.99763607245377,
+      "difference": -1.1897330173959517
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 33.30486155529675,
+      "comparison_MAE": 23.866134309863998,
+      "difference": 9.438727245432755
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 31.616741577711934,
+      "comparison_MAE": 23.905366026630574,
+      "difference": 7.71137555108136
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 29.631515897288565,
+      "comparison_MAE": 34.0971980908634,
+      "difference": -4.465682193574835
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 37.378672199733735,
+      "comparison_MAE": 42.64326004171397,
+      "difference": -5.264587841980237
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 34.08778586968669,
+      "comparison_MAE": 40.81787194436039,
+      "difference": -6.7300860746737
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 32.75573306882125,
+      "comparison_MAE": 37.91294902960721,
+      "difference": -5.157215960785962
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 25.137887772589792,
+      "comparison_MAE": 18.03673939670824,
+      "difference": 7.101148375881554
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 15.807903055057817,
+      "comparison_MAE": 27.10349651853382,
+      "difference": -11.295593463476003
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 33.30486155529675,
+      "comparison_MAE": 36.75947010879607,
+      "difference": -3.4546085534993196
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 31.616741577711934,
+      "comparison_MAE": 30.910096370122172,
+      "difference": 0.7066452075897622
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 29.631515897288565,
+      "comparison_MAE": 21.500043329887887,
+      "difference": 8.131472567400678
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 37.378672199733735,
+      "comparison_MAE": 20.727667726165024,
+      "difference": 16.65100447356871
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 34.08778586968669,
+      "comparison_MAE": 24.24718337897692,
+      "difference": 9.84060249070977
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 32.75573306882125,
+      "comparison_MAE": 20.203294610056577,
+      "difference": 12.552438458764673
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 25.137887772589792,
+      "comparison_MAE": 28.43946657758632,
+      "difference": -3.3015788049965273
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 15.807903055057817,
+      "comparison_MAE": 6.426357676259138,
+      "difference": 9.38154537879868
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 33.30486155529675,
+      "comparison_MAE": 21.261088654779567,
+      "difference": 12.043772900517187
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 31.616741577711934,
+      "comparison_MAE": 30.824633329676203,
+      "difference": 0.7921082480357313
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 29.631515897288565,
+      "comparison_MAE": 19.27003471415424,
+      "difference": 10.361481183134327
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 37.378672199733735,
+      "comparison_MAE": 14.9374820696216,
+      "difference": 22.441190130112133
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 34.08778586968669,
+      "comparison_MAE": 16.0483120440785,
+      "difference": 18.03947382560819
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 32.75573306882125,
+      "comparison_MAE": 12.445521901453644,
+      "difference": 20.310211167367605
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 25.137887772589792,
+      "comparison_MAE": 24.88711184472529,
+      "difference": 0.25077592786450253
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 15.807903055057817,
+      "comparison_MAE": 6.6373533081350145,
+      "difference": 9.170549746922802
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 33.30486155529675,
+      "comparison_MAE": 15.18005303437779,
+      "difference": 18.12480852091896
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 31.616741577711934,
+      "comparison_MAE": 17.00909633195011,
+      "difference": 14.607645245761823
+    },
+    {
+      "subject": "subject2",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 14.644526437994699,
+      "comparison_MAE": 7.656086817613597,
+      "difference": 6.988439620381102
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 15.258577160913932,
+      "comparison_MAE": 9.077484153165589,
+      "difference": 6.181093007748343
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 17.566412633161484,
+      "comparison_MAE": 6.5094292943221745,
+      "difference": 11.05698333883931
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 18.991320624594145,
+      "comparison_MAE": 10.690849052053483,
+      "difference": 8.300471572540662
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 14.570043749722084,
+      "comparison_MAE": 11.326394374439245,
+      "difference": 3.243649375282839
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 18.586291193097374,
+      "comparison_MAE": 8.227609455925917,
+      "difference": 10.358681737171457
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 24.851725854634168,
+      "comparison_MAE": 10.596443213995459,
+      "difference": 14.25528264063871
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 14.608262451887937,
+      "comparison_MAE": 6.533015144614728,
+      "difference": 8.075247307273209
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 14.050213523138925,
+      "comparison_MAE": 7.00616353692665,
+      "difference": 7.044049986212276
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 15.258577160913932,
+      "comparison_MAE": 16.916356181636232,
+      "difference": -1.6577790207223
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 17.566412633161484,
+      "comparison_MAE": 13.043217600222373,
+      "difference": 4.52319503293911
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 18.991320624594145,
+      "comparison_MAE": 17.877186152198057,
+      "difference": 1.1141344723960884
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 14.570043749722084,
+      "comparison_MAE": 17.44795988201266,
+      "difference": -2.8779161322905775
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 18.586291193097374,
+      "comparison_MAE": 6.637196147322902,
+      "difference": 11.949095045774472
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 24.851725854634168,
+      "comparison_MAE": 21.483665458406957,
+      "difference": 3.368060396227211
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 14.608262451887937,
+      "comparison_MAE": 17.196520103223815,
+      "difference": -2.588257651335878
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 14.050213523138925,
+      "comparison_MAE": 13.78120682500952,
+      "difference": 0.2690066981294059
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 15.258577160913932,
+      "comparison_MAE": 6.8298912788988115,
+      "difference": 8.42868588201512
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 17.566412633161484,
+      "comparison_MAE": 10.493800589657507,
+      "difference": 7.072612043503977
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 18.991320624594145,
+      "comparison_MAE": 12.929429185844379,
+      "difference": 6.061891438749766
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 14.570043749722084,
+      "comparison_MAE": 11.053182325509098,
+      "difference": 3.516861424212985
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 18.586291193097374,
+      "comparison_MAE": 14.024925694589305,
+      "difference": 4.561365498508069
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 24.851725854634168,
+      "comparison_MAE": 13.091344272593645,
+      "difference": 11.760381582040523
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 14.608262451887937,
+      "comparison_MAE": 9.133831571069209,
+      "difference": 5.474430880818728
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 14.050213523138925,
+      "comparison_MAE": 7.207235983863614,
+      "difference": 6.842977539275311
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 15.258577160913932,
+      "comparison_MAE": 7.251757161032939,
+      "difference": 8.006819999880992
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 17.566412633161484,
+      "comparison_MAE": 3.5741707789377766,
+      "difference": 13.992241854223707
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 18.991320624594145,
+      "comparison_MAE": 7.257064563061431,
+      "difference": 11.734256061532715
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 14.570043749722084,
+      "comparison_MAE": 6.192562969868798,
+      "difference": 8.377480779853286
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 18.586291193097374,
+      "comparison_MAE": 8.793577541143584,
+      "difference": 9.79271365195379
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 24.851725854634168,
+      "comparison_MAE": 4.749528802818829,
+      "difference": 20.102197051815338
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 14.608262451887937,
+      "comparison_MAE": 5.081732802486129,
+      "difference": 9.526529649401809
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 14.050213523138925,
+      "comparison_MAE": 6.554932453185396,
+      "difference": 7.4952810699535295
+    },
+    {
+      "subject": "subject2",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 29.68530558043169,
+      "comparison_MAE": 6.9757468930041036,
+      "difference": 22.709558687427588
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 40.35549327282718,
+      "comparison_MAE": 10.303635809592258,
+      "difference": 30.051857463234924
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 40.74961178296387,
+      "comparison_MAE": 4.610980086418365,
+      "difference": 36.1386316965455
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 36.20926222210634,
+      "comparison_MAE": 7.477083189232608,
+      "difference": 28.73217903287373
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 42.72614504247211,
+      "comparison_MAE": 13.362943832245037,
+      "difference": 29.363201210227075
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 39.58135088661135,
+      "comparison_MAE": 3.372823679456065,
+      "difference": 36.208527207155285
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 38.932399392877606,
+      "comparison_MAE": 6.376719416119791,
+      "difference": 32.555679976757816
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 41.47537473629552,
+      "comparison_MAE": 5.695826294370446,
+      "difference": 35.77954844192507
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 32.86092263571599,
+      "comparison_MAE": 7.118684173932793,
+      "difference": 25.742238461783195
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 40.35549327282718,
+      "comparison_MAE": 31.97191047364903,
+      "difference": 8.383582799178154
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 40.74961178296387,
+      "comparison_MAE": 22.72646552782319,
+      "difference": 18.023146255140677
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 36.20926222210634,
+      "comparison_MAE": 24.0129820106417,
+      "difference": 12.19628021146464
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 42.72614504247211,
+      "comparison_MAE": 30.792395049252598,
+      "difference": 11.933749993219514
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 39.58135088661135,
+      "comparison_MAE": 10.926726199067664,
+      "difference": 28.65462468754368
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 38.932399392877606,
+      "comparison_MAE": 27.882143041754716,
+      "difference": 11.05025635112289
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 41.47537473629552,
+      "comparison_MAE": 25.177482242941704,
+      "difference": 16.297892493353817
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 32.86092263571599,
+      "comparison_MAE": 33.257044888293,
+      "difference": -0.3961222525770154
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 40.35549327282718,
+      "comparison_MAE": 10.948375633630755,
+      "difference": 29.40711763919643
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 40.74961178296387,
+      "comparison_MAE": 14.815604354771246,
+      "difference": 25.934007428192622
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 36.20926222210634,
+      "comparison_MAE": 10.479913116660603,
+      "difference": 25.729349105445735
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 42.72614504247211,
+      "comparison_MAE": 14.874445664912999,
+      "difference": 27.851699377559115
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 39.58135088661135,
+      "comparison_MAE": 17.590788390475577,
+      "difference": 21.99056249613577
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 38.932399392877606,
+      "comparison_MAE": 11.71466639531736,
+      "difference": 27.217732997560248
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 41.47537473629552,
+      "comparison_MAE": 13.25290199794523,
+      "difference": 28.22247273835029
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 32.86092263571599,
+      "comparison_MAE": 9.229786071685394,
+      "difference": 23.63113656403059
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 40.35549327282718,
+      "comparison_MAE": 6.150873098058544,
+      "difference": 34.204620174768635
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 40.74961178296387,
+      "comparison_MAE": 6.2132515644565975,
+      "difference": 34.53636021850727
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 36.20926222210634,
+      "comparison_MAE": 3.3238248234603494,
+      "difference": 32.88543739864599
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 42.72614504247211,
+      "comparison_MAE": 5.459223536620103,
+      "difference": 37.26692150585201
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 39.58135088661135,
+      "comparison_MAE": 3.4489663436948472,
+      "difference": 36.1323845429165
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 38.932399392877606,
+      "comparison_MAE": 5.619130656367633,
+      "difference": 33.313268736509976
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 41.47537473629552,
+      "comparison_MAE": 4.248025823019438,
+      "difference": 37.22734891327608
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 32.86092263571599,
+      "comparison_MAE": 6.298606606189071,
+      "difference": 26.562316029526915
+    },
+    {
+      "subject": "subject2",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 57.10607995996514,
+      "comparison_MAE": 9.21208053248716,
+      "difference": 47.89399942747798
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 58.971281024069924,
+      "comparison_MAE": 16.160374127650048,
+      "difference": 42.81090689641988
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 56.82652074666415,
+      "comparison_MAE": 14.39491534469296,
+      "difference": 42.43160540197119
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 52.79084314628321,
+      "comparison_MAE": 8.221654395646098,
+      "difference": 44.56918875063711
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 61.3003396219941,
+      "comparison_MAE": 9.204429862325147,
+      "difference": 52.09590975966895
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 65.60761972024362,
+      "comparison_MAE": 15.954281797550477,
+      "difference": 49.65333792269314
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 45.9161539697306,
+      "comparison_MAE": 10.44707446371687,
+      "difference": 35.46907950601373
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 67.8017115405022,
+      "comparison_MAE": 19.73886543034324,
+      "difference": 48.06284611015896
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 63.30838811514975,
+      "comparison_MAE": 13.721379035849983,
+      "difference": 49.58700907929976
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 58.971281024069924,
+      "comparison_MAE": 57.040296549696365,
+      "difference": 1.9309844743735596
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 56.82652074666415,
+      "comparison_MAE": 39.60114921827078,
+      "difference": 17.225371528393374
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 52.79084314628321,
+      "comparison_MAE": 40.18295304462464,
+      "difference": 12.607890101658569
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 61.3003396219941,
+      "comparison_MAE": 40.68250126877246,
+      "difference": 20.617838353221636
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 65.60761972024362,
+      "comparison_MAE": 46.04988872335382,
+      "difference": 19.557730996889802
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 45.9161539697306,
+      "comparison_MAE": 41.286459720216286,
+      "difference": 4.629694249514316
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 67.8017115405022,
+      "comparison_MAE": 52.22389589409185,
+      "difference": 15.57781564641035
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 63.30838811514975,
+      "comparison_MAE": 38.32699388824166,
+      "difference": 24.981394226908087
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 58.971281024069924,
+      "comparison_MAE": 33.55684488150938,
+      "difference": 25.414436142560547
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 56.82652074666415,
+      "comparison_MAE": 36.16700840098069,
+      "difference": 20.65951234568346
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 52.79084314628321,
+      "comparison_MAE": 25.50148903217118,
+      "difference": 27.28935411411203
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 61.3003396219941,
+      "comparison_MAE": 27.542683695340703,
+      "difference": 33.7576559266534
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 65.60761972024362,
+      "comparison_MAE": 48.04436423857958,
+      "difference": 17.563255481664036
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 45.9161539697306,
+      "comparison_MAE": 28.21059914234786,
+      "difference": 17.70555482738274
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 67.8017115405022,
+      "comparison_MAE": 45.161117411273956,
+      "difference": 22.64059412922824
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 63.30838811514975,
+      "comparison_MAE": 34.54224179168157,
+      "difference": 28.766146323468178
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 58.971281024069924,
+      "comparison_MAE": 24.998721892773805,
+      "difference": 33.97255913129612
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 56.82652074666415,
+      "comparison_MAE": 17.672752524371234,
+      "difference": 39.15376822229292
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 52.79084314628321,
+      "comparison_MAE": 14.719747277273035,
+      "difference": 38.07109586901017
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 61.3003396219941,
+      "comparison_MAE": 16.58699416880251,
+      "difference": 44.71334545319159
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 65.60761972024362,
+      "comparison_MAE": 22.19835287183749,
+      "difference": 43.40926684840613
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 45.9161539697306,
+      "comparison_MAE": 8.980522225460353,
+      "difference": 36.935631744270246
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 67.8017115405022,
+      "comparison_MAE": 28.44037179663742,
+      "difference": 39.361339743864775
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 63.30838811514975,
+      "comparison_MAE": 15.767173301408421,
+      "difference": 47.54121481374133
+    },
+    {
+      "subject": "subject2",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 7.487079861007267,
+      "comparison_MAE": 8.221321305242725,
+      "difference": -0.7342414442354581
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 7.222299892581571,
+      "comparison_MAE": 4.759992773990571,
+      "difference": 2.462307118591
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 6.710863339110692,
+      "comparison_MAE": 3.729723313818692,
+      "difference": 2.9811400252920004
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 13.272251025143948,
+      "comparison_MAE": 4.07191491588204,
+      "difference": 9.200336109261908
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 7.51211652022535,
+      "comparison_MAE": 5.4311910653355415,
+      "difference": 2.080925454889808
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 12.980967933967468,
+      "comparison_MAE": 4.700257379430877,
+      "difference": 8.280710554536592
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 11.387763352955426,
+      "comparison_MAE": 3.530695586160231,
+      "difference": 7.857067766795195
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 11.321020157975592,
+      "comparison_MAE": 4.076062446272232,
+      "difference": 7.244957711703361
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 13.51896613975273,
+      "comparison_MAE": 5.431141448618997,
+      "difference": 8.087824691133733
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 7.222299892581571,
+      "comparison_MAE": 9.895993962343274,
+      "difference": -2.6736940697617033
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 6.710863339110692,
+      "comparison_MAE": 6.82927091145138,
+      "difference": -0.1184075723406881
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 13.272251025143948,
+      "comparison_MAE": 11.831311365472311,
+      "difference": 1.4409396596716366
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 7.51211652022535,
+      "comparison_MAE": 4.958125553371657,
+      "difference": 2.553990966853693
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 12.980967933967468,
+      "comparison_MAE": 9.22793964437146,
+      "difference": 3.753028289596008
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 11.387763352955426,
+      "comparison_MAE": 8.896394158630885,
+      "difference": 2.491369194324541
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 11.321020157975592,
+      "comparison_MAE": 7.566728865364477,
+      "difference": 3.754291292611115
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 13.51896613975273,
+      "comparison_MAE": 5.106479454332675,
+      "difference": 8.412486685420054
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 7.222299892581571,
+      "comparison_MAE": 5.407064495230312,
+      "difference": 1.815235397351259
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 6.710863339110692,
+      "comparison_MAE": 6.107079236658337,
+      "difference": 0.6037841024523551
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 13.272251025143948,
+      "comparison_MAE": 10.561057115258425,
+      "difference": 2.711193909885523
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 7.51211652022535,
+      "comparison_MAE": 8.452938213268737,
+      "difference": -0.9408216930433877
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 12.980967933967468,
+      "comparison_MAE": 9.57599612106491,
+      "difference": 3.4049718129025592
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 11.387763352955426,
+      "comparison_MAE": 5.0771662445526795,
+      "difference": 6.310597108402747
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 11.321020157975592,
+      "comparison_MAE": 6.279975988557758,
+      "difference": 5.041044169417835
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 13.51896613975273,
+      "comparison_MAE": 4.562098647332323,
+      "difference": 8.956867492420407
+    },
+    {
+      "subject": "subject3",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 7.222299892581571,
+      "comparison_MAE": 10.57655153737515,
+      "difference": -3.35425164479358
+    },
+    {
+      "subject": "subject4",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 6.710863339110692,
+      "comparison_MAE": 7.32130221135735,
+      "difference": -0.6104388722466574
+    },
+    {
+      "subject": "subject5",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 13.272251025143948,
+      "comparison_MAE": 6.025389027384391,
+      "difference": 7.246861997759557
+    },
+    {
+      "subject": "subject7",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 7.51211652022535,
+      "comparison_MAE": 6.822438445732516,
+      "difference": 0.6896780744928339
+    },
+    {
+      "subject": "subject8",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 12.980967933967468,
+      "comparison_MAE": 7.184053448615692,
+      "difference": 5.796914485351777
+    },
+    {
+      "subject": "subject9",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 11.387763352955426,
+      "comparison_MAE": 5.455333769622883,
+      "difference": 5.932429583332543
+    },
+    {
+      "subject": "subject10",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 11.321020157975592,
+      "comparison_MAE": 6.476649349231731,
+      "difference": 4.844370808743862
+    },
+    {
+      "subject": "subject11",
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 13.51896613975273,
+      "comparison_MAE": 6.930688223335596,
+      "difference": 6.588277916417133
+    },
+    {
+      "subject": "subject2",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 33.81347044974221,
+      "comparison_MAE": 3.852998976818103,
+      "difference": 29.96047147292411
+    },
+    {
+      "subject": "subject3",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 20.287032971490802,
+      "comparison_MAE": 1.43182964510173,
+      "difference": 18.855203326389073
+    },
+    {
+      "subject": "subject4",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 20.03574036714605,
+      "comparison_MAE": 1.9344149605855958,
+      "difference": 18.101325406560456
+    },
+    {
+      "subject": "subject5",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 16.035937352458742,
+      "comparison_MAE": 3.535179131403927,
+      "difference": 12.500758221054815
+    },
+    {
+      "subject": "subject7",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 20.460730176713795,
+      "comparison_MAE": 2.0938103671176997,
+      "difference": 18.366919809596094
+    },
+    {
+      "subject": "subject8",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 23.591573978402206,
+      "comparison_MAE": 1.7701220059244114,
+      "difference": 21.821451972477796
+    },
+    {
+      "subject": "subject9",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 15.551563741062944,
+      "comparison_MAE": 1.79948885562929,
+      "difference": 13.752074885433654
+    },
+    {
+      "subject": "subject10",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 21.27694612657867,
+      "comparison_MAE": 2.117199127573105,
+      "difference": 19.159746999005566
+    },
+    {
+      "subject": "subject11",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 28.41610884931826,
+      "comparison_MAE": 2.679778695487226,
+      "difference": 25.736330153831034
+    },
+    {
+      "subject": "subject3",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 20.287032971490802,
+      "comparison_MAE": 6.277444196936247,
+      "difference": 14.009588774554555
+    },
+    {
+      "subject": "subject4",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 20.03574036714605,
+      "comparison_MAE": 5.738666448582888,
+      "difference": 14.297073918563163
+    },
+    {
+      "subject": "subject5",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 16.035937352458742,
+      "comparison_MAE": 7.2822934207895145,
+      "difference": 8.753643931669227
+    },
+    {
+      "subject": "subject7",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 20.460730176713795,
+      "comparison_MAE": 6.183857093344962,
+      "difference": 14.276873083368834
+    },
+    {
+      "subject": "subject8",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 23.591573978402206,
+      "comparison_MAE": 2.3615439521866373,
+      "difference": 21.23003002621557
+    },
+    {
+      "subject": "subject9",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 15.551563741062944,
+      "comparison_MAE": 7.286212726978298,
+      "difference": 8.265351014084647
+    },
+    {
+      "subject": "subject10",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 21.27694612657867,
+      "comparison_MAE": 6.249688493197965,
+      "difference": 15.027257633380707
+    },
+    {
+      "subject": "subject11",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 28.41610884931826,
+      "comparison_MAE": 8.695011162933506,
+      "difference": 19.721097686384752
+    },
+    {
+      "subject": "subject3",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 20.287032971490802,
+      "comparison_MAE": 5.164109154973071,
+      "difference": 15.122923816517732
+    },
+    {
+      "subject": "subject4",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 20.03574036714605,
+      "comparison_MAE": 5.512225860486178,
+      "difference": 14.523514506659872
+    },
+    {
+      "subject": "subject5",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 16.035937352458742,
+      "comparison_MAE": 9.746561518259941,
+      "difference": 6.2893758341988
+    },
+    {
+      "subject": "subject7",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 20.460730176713795,
+      "comparison_MAE": 7.20535525189619,
+      "difference": 13.255374924817605
+    },
+    {
+      "subject": "subject8",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 23.591573978402206,
+      "comparison_MAE": 5.6896584852714485,
+      "difference": 17.90191549313076
+    },
+    {
+      "subject": "subject9",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 15.551563741062944,
+      "comparison_MAE": 6.810442674815836,
+      "difference": 8.741121066247107
+    },
+    {
+      "subject": "subject10",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 21.27694612657867,
+      "comparison_MAE": 7.45609019266109,
+      "difference": 13.820855933917581
+    },
+    {
+      "subject": "subject11",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 28.41610884931826,
+      "comparison_MAE": 11.856864076534459,
+      "difference": 16.5592447727838
+    },
+    {
+      "subject": "subject3",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 20.287032971490802,
+      "comparison_MAE": 1.8357903861893747,
+      "difference": 18.45124258530143
+    },
+    {
+      "subject": "subject4",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 20.03574036714605,
+      "comparison_MAE": 1.005947102688799,
+      "difference": 19.02979326445725
+    },
+    {
+      "subject": "subject5",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 16.035937352458742,
+      "comparison_MAE": 4.8751559596968255,
+      "difference": 11.160781392761915
+    },
+    {
+      "subject": "subject7",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 20.460730176713795,
+      "comparison_MAE": 3.7648784356149023,
+      "difference": 16.695851741098892
+    },
+    {
+      "subject": "subject8",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 23.591573978402206,
+      "comparison_MAE": 5.272627887833557,
+      "difference": 18.318946090568648
+    },
+    {
+      "subject": "subject9",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 15.551563741062944,
+      "comparison_MAE": 3.06478838936891,
+      "difference": 12.486775351694034
+    },
+    {
+      "subject": "subject10",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 21.27694612657867,
+      "comparison_MAE": 1.4042695871117126,
+      "difference": 19.87267653946696
+    },
+    {
+      "subject": "subject11",
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 28.41610884931826,
+      "comparison_MAE": 3.7749953673007552,
+      "difference": 24.641113482017506
+    },
+    {
+      "subject": "subject2",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 7.843325529370299,
+      "comparison_MAE": 3.3348260946137893,
+      "difference": 4.5084994347565095
+    },
+    {
+      "subject": "subject3",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 1.1965911052313642,
+      "comparison_MAE": 2.2787617084846974,
+      "difference": -1.0821706032533331
+    },
+    {
+      "subject": "subject4",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 0.4835390952609664,
+      "comparison_MAE": 2.582349991344209,
+      "difference": -2.0988108960832426
+    },
+    {
+      "subject": "subject5",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 1.5762699223217131,
+      "comparison_MAE": 3.03641685655786,
+      "difference": -1.460146934236147
+    },
+    {
+      "subject": "subject7",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 1.5651448199187572,
+      "comparison_MAE": 1.8046442284186925,
+      "difference": -0.23949940849993534
+    },
+    {
+      "subject": "subject8",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 1.7490615628276616,
+      "comparison_MAE": 5.090643632177894,
+      "difference": -3.3415820693502325
+    },
+    {
+      "subject": "subject9",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 0.9077132394010712,
+      "comparison_MAE": 2.1222060847802253,
+      "difference": -1.2144928453791541
+    },
+    {
+      "subject": "subject10",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 0.4924001742063038,
+      "comparison_MAE": 2.1069211978270905,
+      "difference": -1.6145210236207868
+    },
+    {
+      "subject": "subject11",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -70",
+      "comparison_camera": "Cam0",
+      "front_MAE": 0.8897390076763285,
+      "comparison_MAE": 2.074374081336792,
+      "difference": -1.1846350736604636
+    },
+    {
+      "subject": "subject3",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 1.1965911052313642,
+      "comparison_MAE": 1.609224243662888,
+      "difference": -0.4126331384315238
+    },
+    {
+      "subject": "subject4",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 0.4835390952609664,
+      "comparison_MAE": 2.3546224908990876,
+      "difference": -1.8710833956381212
+    },
+    {
+      "subject": "subject5",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 1.5762699223217131,
+      "comparison_MAE": 2.724784945389565,
+      "difference": -1.1485150230678518
+    },
+    {
+      "subject": "subject7",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 1.5651448199187572,
+      "comparison_MAE": 2.229194980730787,
+      "difference": -0.6640501608120297
+    },
+    {
+      "subject": "subject8",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 1.7490615628276616,
+      "comparison_MAE": 6.5909915066909655,
+      "difference": -4.841929943863304
+    },
+    {
+      "subject": "subject9",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 0.9077132394010712,
+      "comparison_MAE": 2.3517583372750654,
+      "difference": -1.4440450978739943
+    },
+    {
+      "subject": "subject10",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 0.4924001742063038,
+      "comparison_MAE": 2.033142901360881,
+      "difference": -1.540742727154577
+    },
+    {
+      "subject": "subject11",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus -45",
+      "comparison_camera": "Cam1",
+      "front_MAE": 0.8897390076763285,
+      "comparison_MAE": 2.2573272610679322,
+      "difference": -1.3675882533916037
+    },
+    {
+      "subject": "subject3",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 1.1965911052313642,
+      "comparison_MAE": 2.6087912643899323,
+      "difference": -1.412200159158568
+    },
+    {
+      "subject": "subject4",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 0.4835390952609664,
+      "comparison_MAE": 1.688828328079131,
+      "difference": -1.2052892328181646
+    },
+    {
+      "subject": "subject5",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 1.5762699223217131,
+      "comparison_MAE": 2.7676074811505873,
+      "difference": -1.1913375588288742
+    },
+    {
+      "subject": "subject7",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 1.5651448199187572,
+      "comparison_MAE": 1.0334681191922148,
+      "difference": 0.5316767007265424
+    },
+    {
+      "subject": "subject8",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 1.7490615628276616,
+      "comparison_MAE": 2.0494727436760805,
+      "difference": -0.3004111808484189
+    },
+    {
+      "subject": "subject9",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 0.9077132394010712,
+      "comparison_MAE": 1.1277968434840218,
+      "difference": -0.22008360408295058
+    },
+    {
+      "subject": "subject10",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 0.4924001742063038,
+      "comparison_MAE": 3.0862649294522213,
+      "difference": -2.5938647552459173
+    },
+    {
+      "subject": "subject11",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +45",
+      "comparison_camera": "Cam3",
+      "front_MAE": 0.8897390076763285,
+      "comparison_MAE": 2.718178942382744,
+      "difference": -1.8284399347064153
+    },
+    {
+      "subject": "subject3",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 1.1965911052313642,
+      "comparison_MAE": 1.8470940322801437,
+      "difference": -0.6505029270487794
+    },
+    {
+      "subject": "subject4",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 0.4835390952609664,
+      "comparison_MAE": 1.4346064792329836,
+      "difference": -0.9510673839720172
+    },
+    {
+      "subject": "subject5",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 1.5762699223217131,
+      "comparison_MAE": 2.0704343412413135,
+      "difference": -0.4941644189196004
+    },
+    {
+      "subject": "subject7",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 1.5651448199187572,
+      "comparison_MAE": 1.1939978461664769,
+      "difference": 0.37114697375228034
+    },
+    {
+      "subject": "subject8",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 1.7490615628276616,
+      "comparison_MAE": 5.0007870222838635,
+      "difference": -3.251725459456202
+    },
+    {
+      "subject": "subject9",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 0.9077132394010712,
+      "comparison_MAE": 1.765603351753199,
+      "difference": -0.8578901123521279
+    },
+    {
+      "subject": "subject10",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 0.4924001742063038,
+      "comparison_MAE": 2.1794542108469046,
+      "difference": -1.6870540366406008
+    },
+    {
+      "subject": "subject11",
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "contrast": "0 minus +70",
+      "comparison_camera": "Cam4",
+      "front_MAE": 0.8897390076763285,
+      "comparison_MAE": 2.139400891899612,
+      "difference": -1.2496618842232836
+    }
+  ]
+}

@@ -1,0 +1,3788 @@
+{
+  "schema_version": 1,
+  "pairs": [
+    {
+      "subject": "subject2",
+      "camera": "Cam0",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam0/metrics.json",
+          "size": 10979,
+          "sha256": "4413d7f7f9a22e6bae718b45e6ee57157330c2ce399c343d9596c6e315bc319c",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam0/synchronization.json",
+          "size": 369,
+          "sha256": "9d2d5c93384038ec11af0b63388fda22cd753b91828d510668ab2a047e9ade08",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam0/mediapipe_landmarks.csv",
+          "size": 1217898,
+          "sha256": "3e4e417d797d112e746f112f946a6ea0c4d903e6479e143c867bcabc936dbc07",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam0/mediapipe_landmarks_smoothed.csv",
+          "size": 1205237,
+          "sha256": "47673c798750ebc2a2cd71d9a2ada7a3fe00c078e07cc7b22d4bd7e30e093885",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam0/mediapipe_knee_angles.csv",
+          "size": 28742,
+          "sha256": "1fda9acc87afbb2d9e4743f181b399179128f55cd97ab074608ad688613d50cc",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam0/mediapipe_biomechanical_angles.csv",
+          "size": 53864,
+          "sha256": "ff186c13e6323cc948d4e98e1bd4d915d3795e02b3117d86525a952cbaca9a58",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam0/lab_knee_angles.csv",
+          "size": 69000,
+          "sha256": "9f8961666892f96e11695f437659612cb20a3557bb402fc24939476f40d80d36",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam0/lab_mot_biomechanical.csv",
+          "size": 78214,
+          "sha256": "a46efc2054375cd89057e407730b85f529379f7b8126bf664a1d3da08796281d",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam0/synchronized_scoring_angles.csv",
+          "size": 36789,
+          "sha256": "1cd32e6ab88c977225f7917c3ef0505eb0d739b23a15259e015dd8a9080e0a05",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam0/synchronized_biomechanical_scoring.csv",
+          "size": 103038,
+          "sha256": "36724fce94c18a11783534c7e7cf69387b8890cde5c5e4fe226aaba8fd5d5853",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject2/MarkerData/Mocap/squats1.trc",
+          "size": 1318451,
+          "sha256": "40bf9f550ab4ddb569ac41b48f81e1e7d3136f2a5ab70b9e3e79d009b9227802",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject2/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 491748,
+          "sha256": "a071a31d0525beca8092328c5027f9428fce2dee75b6bd1efa24cbcb844dcff7",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject2/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+          "size": 18171380,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam1",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam1/metrics.json",
+          "size": 11012,
+          "sha256": "dd9189b7336f8ade4f48ff76bdcffa390b364f837cf0d32d2d970fee245b3635",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam1/synchronization.json",
+          "size": 368,
+          "sha256": "3450539a9c3d93f82e489d9b44ec8b3a0f5e89534ce6ab7231819613685a9c10",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam1/mediapipe_landmarks.csv",
+          "size": 1216814,
+          "sha256": "0cf2a106a6b8413e7fc6d8a277a0a593e176f0452962f157227341f6e337415b",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam1/mediapipe_landmarks_smoothed.csv",
+          "size": 1207256,
+          "sha256": "785a99b9962eb0f5e7e451079e8ee4449eab841adde7e0041fd49ad666280af2",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam1/mediapipe_knee_angles.csv",
+          "size": 28432,
+          "sha256": "cdf8c054aafb166ea32f22873f050113c95ec004446fb099794b71597885b057",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam1/mediapipe_biomechanical_angles.csv",
+          "size": 54489,
+          "sha256": "5bd7030d1b75e9e928064e23526af7b1578e3a1c6c2d0a0ef800c3c10a65161e",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam1/lab_knee_angles.csv",
+          "size": 69000,
+          "sha256": "9f8961666892f96e11695f437659612cb20a3557bb402fc24939476f40d80d36",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam1/lab_mot_biomechanical.csv",
+          "size": 78214,
+          "sha256": "a46efc2054375cd89057e407730b85f529379f7b8126bf664a1d3da08796281d",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam1/synchronized_scoring_angles.csv",
+          "size": 36389,
+          "sha256": "d6b1111f94bf17fcd1bb8e5c97f14f88c27436249c03e6f4c5aa355e27fa9f94",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam1/synchronized_biomechanical_scoring.csv",
+          "size": 101964,
+          "sha256": "576ec44420b70de94188b09e2127ce7095cfc420ff48fc2267a33b4eec43a31f",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject2/MarkerData/Mocap/squats1.trc",
+          "size": 1318451,
+          "sha256": "40bf9f550ab4ddb569ac41b48f81e1e7d3136f2a5ab70b9e3e79d009b9227802",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject2/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 491748,
+          "sha256": "a071a31d0525beca8092328c5027f9428fce2dee75b6bd1efa24cbcb844dcff7",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject2/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+          "size": 20207148,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam2",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam2/metrics.json",
+          "size": 11042,
+          "sha256": "abda19077836408031aea140a78f72f446f2dde19fcac5bc29e7769eadb286d6",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam2/synchronization.json",
+          "size": 368,
+          "sha256": "0dd1972b8cb67201aa41ebc39aac87097dadfd702d1edc27bf01fabbc43683b2",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam2/mediapipe_landmarks.csv",
+          "size": 1221480,
+          "sha256": "c5e245e933e71b8b3b7758e1fab856f6f725a687e148161245314912e54be343",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam2/mediapipe_landmarks_smoothed.csv",
+          "size": 1209570,
+          "sha256": "8dc53d0cf04719be88b76919ad9956e6271e8b8907781858c7900e04c6d68ae8",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam2/mediapipe_knee_angles.csv",
+          "size": 28372,
+          "sha256": "50c9f48e6b6d4fa66f827e5e89bdadc662f6e5ec241a4cce01f59ebb3d7f1765",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam2/mediapipe_biomechanical_angles.csv",
+          "size": 54288,
+          "sha256": "9c7865d60afcb9fea1c83c3f57a54e823b9167cfdc522ba9670f40e25058b726",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam2/lab_knee_angles.csv",
+          "size": 69000,
+          "sha256": "9f8961666892f96e11695f437659612cb20a3557bb402fc24939476f40d80d36",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam2/lab_mot_biomechanical.csv",
+          "size": 78214,
+          "sha256": "a46efc2054375cd89057e407730b85f529379f7b8126bf664a1d3da08796281d",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam2/synchronized_scoring_angles.csv",
+          "size": 36511,
+          "sha256": "fb9c7cbd28d6b9f8c61f0e1ca8138be61592734ac2bcb662f688a53331588079",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam2/synchronized_biomechanical_scoring.csv",
+          "size": 102924,
+          "sha256": "d5bd6ecd560ad9f4ab62c119d9954af256a88b910c5b1e21920a2e595ca7b2c3",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject2/MarkerData/Mocap/squats1.trc",
+          "size": 1318451,
+          "sha256": "40bf9f550ab4ddb569ac41b48f81e1e7d3136f2a5ab70b9e3e79d009b9227802",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject2/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 491748,
+          "sha256": "a071a31d0525beca8092328c5027f9428fce2dee75b6bd1efa24cbcb844dcff7",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject2/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+          "size": 17914290,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam3",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam3/metrics.json",
+          "size": 11009,
+          "sha256": "2eff477f62279e5edd6f7c2d79d970236147877066ab87b608d0969fb508c5f4",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam3/synchronization.json",
+          "size": 368,
+          "sha256": "1929311a0d4d3884334b6dbc95d528591707f3b17af45cb7d321bcb4742903d9",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam3/mediapipe_landmarks.csv",
+          "size": 1223508,
+          "sha256": "700f405bfee7b692f39ebb6dcaa63a2c2d352abc2711f0f7c140cc6ba1868fac",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam3/mediapipe_landmarks_smoothed.csv",
+          "size": 1208011,
+          "sha256": "68b0bddf6b1e99e9c4d427f925ff8ff1fa8ea52224c3e4281a0e91f16dbe0d65",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam3/mediapipe_knee_angles.csv",
+          "size": 28448,
+          "sha256": "1e59d0ec3e6848bf8582a618eb9e6f08f42ab147b9fb2b2a3f5a436fc86c8989",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam3/mediapipe_biomechanical_angles.csv",
+          "size": 54171,
+          "sha256": "3065f73356c2e1287344ea554e8819ecff7821b3ba395b52878934b1df14d33f",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam3/lab_knee_angles.csv",
+          "size": 69000,
+          "sha256": "9f8961666892f96e11695f437659612cb20a3557bb402fc24939476f40d80d36",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam3/lab_mot_biomechanical.csv",
+          "size": 78214,
+          "sha256": "a46efc2054375cd89057e407730b85f529379f7b8126bf664a1d3da08796281d",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam3/synchronized_scoring_angles.csv",
+          "size": 36506,
+          "sha256": "1a01ea52419e366f0b9c67f1238a74c70801d3b598955bfb2c4dcac1ec98d034",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam3/synchronized_biomechanical_scoring.csv",
+          "size": 102091,
+          "sha256": "6cd904502ee06f9a9fe7df698458a729da7c4c369a6f112f3ed6c54176e289f2",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject2/MarkerData/Mocap/squats1.trc",
+          "size": 1318451,
+          "sha256": "40bf9f550ab4ddb569ac41b48f81e1e7d3136f2a5ab70b9e3e79d009b9227802",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject2/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 491748,
+          "sha256": "a071a31d0525beca8092328c5027f9428fce2dee75b6bd1efa24cbcb844dcff7",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject2/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+          "size": 16431122,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject2",
+      "camera": "Cam4",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam4/metrics.json",
+          "size": 11037,
+          "sha256": "b59ea854421051037f260b374292b8745d73542eea0dc43a1e955b2c74dcbea2",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam4/synchronization.json",
+          "size": 368,
+          "sha256": "fbf0f7b9db3c1b50601ef39cabee268b28468b3826e0c8bb939e15e757bc9a6d",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam4/mediapipe_landmarks.csv",
+          "size": 1225081,
+          "sha256": "621baf15d0a7bfa814e9cc926112955d099492fcc5acc9397285404a2bd043e2",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam4/mediapipe_landmarks_smoothed.csv",
+          "size": 1207571,
+          "sha256": "8310d12d19d50a4ba68945776f8e13ab9296f412f2847fb3a85fcafd1840f4e4",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam4/mediapipe_knee_angles.csv",
+          "size": 28451,
+          "sha256": "973fbbe12b3f38e758ce3ee9d9847b911849bd1ad5d42525eadd936cd03aadd1",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam4/mediapipe_biomechanical_angles.csv",
+          "size": 53960,
+          "sha256": "881ea5630ad22069403f1c0b3b08b7055b8697f4280b5c60e84dd24aa80c69c6",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam4/lab_knee_angles.csv",
+          "size": 69000,
+          "sha256": "9f8961666892f96e11695f437659612cb20a3557bb402fc24939476f40d80d36",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam4/lab_mot_biomechanical.csv",
+          "size": 78214,
+          "sha256": "a46efc2054375cd89057e407730b85f529379f7b8126bf664a1d3da08796281d",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam4/synchronized_scoring_angles.csv",
+          "size": 36398,
+          "sha256": "41e5b6eb286ba9caf9051a1ebe2b17b5110992f2dfdb4840888bce460e3a58b2",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject2/Cam4/synchronized_biomechanical_scoring.csv",
+          "size": 101692,
+          "sha256": "b46d83e12ab4e9b193ed6ec2d844d081a84203ddcd092200b2089560ab61e7d8",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject2/MarkerData/Mocap/squats1.trc",
+          "size": 1318451,
+          "sha256": "40bf9f550ab4ddb569ac41b48f81e1e7d3136f2a5ab70b9e3e79d009b9227802",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject2/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 491748,
+          "sha256": "a071a31d0525beca8092328c5027f9428fce2dee75b6bd1efa24cbcb844dcff7",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject2/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+          "size": 16953862,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam0",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam0/metrics.json",
+          "size": 11038,
+          "sha256": "3fcb1e2983e16c60776662a8339d03aa17906b0755308f95ff978b8fd089aebd",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam0/synchronization.json",
+          "size": 367,
+          "sha256": "c4bd5984127ed1e8cedbdf44e8a353125d42580683024ad9a59bee736d490575",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam0/mediapipe_landmarks.csv",
+          "size": 1807512,
+          "sha256": "fc52a210b1e7ec6496f9022878e7400f58f67a25516d24bed8dcd1c86e628c85",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam0/mediapipe_landmarks_smoothed.csv",
+          "size": 1787512,
+          "sha256": "c305a2114fed4c03bdd8363e962be96815ccedaed42ee5ac49613f264f179e44",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam0/mediapipe_knee_angles.csv",
+          "size": 42291,
+          "sha256": "cbf9c0a2f69afeeb225cd51a7f582dccc65ad3576f260430a83e5c1c73d2fbf3",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam0/mediapipe_biomechanical_angles.csv",
+          "size": 80906,
+          "sha256": "57951161237c3117f7777cc4185e213cd3653f348ed6c505bacdcc85b30a6068",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam0/lab_knee_angles.csv",
+          "size": 101474,
+          "sha256": "7171094ed0da913fdef2acf309ea3c0cb9091c69db78b9abc16934f93420208f",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam0/lab_mot_biomechanical.csv",
+          "size": 113795,
+          "sha256": "b81ec3b1f4a8b0b35c26f254ec8cad901c8fa84b243a746167cdd0d6ec4e3ec2",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam0/synchronized_scoring_angles.csv",
+          "size": 53085,
+          "sha256": "3b04a60c7c23377979bd2abf6ee94cd352abb22b1359879606bebeff2bac9546",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam0/synchronized_biomechanical_scoring.csv",
+          "size": 149617,
+          "sha256": "9280b7d98fd06821cbc17c941ff23b3a6bfb08c8a2a2bc03017ed32add69facd",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject3/MarkerData/Mocap/squats1.trc",
+          "size": 1940459,
+          "sha256": "9c5b1d2221d794dd9c655fb0da8c97a8b0933063c82e2f6afc8850d177f63682",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject3/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 709364,
+          "sha256": "650c87dac588869e2fdd0be95b5ff15a98b00d1429b906c40d91af82616cd050",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject3/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+          "size": 30826958,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam1",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam1/metrics.json",
+          "size": 11007,
+          "sha256": "4885c115916791d2971f2411c393d694db1943792a196b6c049b2948704aadf3",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam1/synchronization.json",
+          "size": 367,
+          "sha256": "07caa7caec7f16b23e01cda82aaa61dcac5a50073a8487d31a450f1d93614bde",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam1/mediapipe_landmarks.csv",
+          "size": 1799153,
+          "sha256": "6c5c252873c313758c62321c33acd168610bca115214ce30c628b8754743ca95",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam1/mediapipe_landmarks_smoothed.csv",
+          "size": 1789145,
+          "sha256": "42ba878e21af967a9135c302f95105852fe8be202405c3666d9b3bb2e1ce57ee",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam1/mediapipe_knee_angles.csv",
+          "size": 42391,
+          "sha256": "7c3557974bbb1d69c31ceb6fd5527e83d061c195b5468caecde28903d293a949",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam1/mediapipe_biomechanical_angles.csv",
+          "size": 81218,
+          "sha256": "14ac9aaddec553fdb5278138d22b5d1b56ed236e19fe98bf3558821f086c800a",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam1/lab_knee_angles.csv",
+          "size": 101474,
+          "sha256": "7171094ed0da913fdef2acf309ea3c0cb9091c69db78b9abc16934f93420208f",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam1/lab_mot_biomechanical.csv",
+          "size": 113795,
+          "sha256": "b81ec3b1f4a8b0b35c26f254ec8cad901c8fa84b243a746167cdd0d6ec4e3ec2",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam1/synchronized_scoring_angles.csv",
+          "size": 52105,
+          "sha256": "38923c7fa1e1d679cfab47f594453270f2451fde5479df5d28c3fcc1545246bc",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam1/synchronized_biomechanical_scoring.csv",
+          "size": 147378,
+          "sha256": "0e54825a8eb2540150bcedbd56169561d1ebed0e8e978f67dbeb8f31b3a47520",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject3/MarkerData/Mocap/squats1.trc",
+          "size": 1940459,
+          "sha256": "9c5b1d2221d794dd9c655fb0da8c97a8b0933063c82e2f6afc8850d177f63682",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject3/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 709364,
+          "sha256": "650c87dac588869e2fdd0be95b5ff15a98b00d1429b906c40d91af82616cd050",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject3/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+          "size": 30474588,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam2",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam2/metrics.json",
+          "size": 11000,
+          "sha256": "8556179746f5a1b276ce7ad35aeba165056036d771f73e023a76acc4786651db",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam2/synchronization.json",
+          "size": 368,
+          "sha256": "17a897113d460f99cecf57ef67a5f68ade83236a91f3d7bd145fdf20882a41dc",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam2/mediapipe_landmarks.csv",
+          "size": 1810204,
+          "sha256": "ee4946944ab664484973d3e19811a94e2988bb7163a72938f546fb6c59a2053a",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam2/mediapipe_landmarks_smoothed.csv",
+          "size": 1793166,
+          "sha256": "71f05261fa685b1c5f84c8e28ffa2b79518ff4a424acf7c4f443f7c54fd04b85",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam2/mediapipe_knee_angles.csv",
+          "size": 42420,
+          "sha256": "285b89df5020cc6e3edc8d061609a8bcb1d099e2dcb3345428165407bea7197f",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam2/mediapipe_biomechanical_angles.csv",
+          "size": 81300,
+          "sha256": "bf3117a8f691825501a9376aec707616d92280ec893da2d137dd52148fc0dff1",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam2/lab_knee_angles.csv",
+          "size": 101474,
+          "sha256": "7171094ed0da913fdef2acf309ea3c0cb9091c69db78b9abc16934f93420208f",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam2/lab_mot_biomechanical.csv",
+          "size": 113795,
+          "sha256": "b81ec3b1f4a8b0b35c26f254ec8cad901c8fa84b243a746167cdd0d6ec4e3ec2",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam2/synchronized_scoring_angles.csv",
+          "size": 52081,
+          "sha256": "a9420b8cb9ef2b03795b63bf6083935448930e1c08065acdef4f0b957cb084cf",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam2/synchronized_biomechanical_scoring.csv",
+          "size": 147557,
+          "sha256": "72b0957931c99ca2c5d67f124fddb3ae41cdf9d0df9ad8f316e5f02f1e831c12",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject3/MarkerData/Mocap/squats1.trc",
+          "size": 1940459,
+          "sha256": "9c5b1d2221d794dd9c655fb0da8c97a8b0933063c82e2f6afc8850d177f63682",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject3/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 709364,
+          "sha256": "650c87dac588869e2fdd0be95b5ff15a98b00d1429b906c40d91af82616cd050",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject3/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+          "size": 27240798,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam3",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam3/metrics.json",
+          "size": 10993,
+          "sha256": "031284466717825d495ef2fa15654e2dccecf328368d5aff6eebca0a6e864caa",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam3/synchronization.json",
+          "size": 368,
+          "sha256": "69412dd464454934e1a8f733747e836c386bcc32bbe38cfd94da0191ba93ae27",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam3/mediapipe_landmarks.csv",
+          "size": 1810280,
+          "sha256": "50b5358562ec694fbb4e7cfe60684ae134c97b8dca5dcc9c59bc51604bc46357",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam3/mediapipe_landmarks_smoothed.csv",
+          "size": 1790899,
+          "sha256": "4c53119fb0eaa4af40a99f3804395bbdbaf90d343e6c233476178ac91f0b8b59",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam3/mediapipe_knee_angles.csv",
+          "size": 42272,
+          "sha256": "23137cf95b37fa21dadb066e5e705c0fa4541087cf04edbb3a7216a4b9839f9e",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam3/mediapipe_biomechanical_angles.csv",
+          "size": 80454,
+          "sha256": "772f26f3830a914b08c23aab75ccb2cb7a5f4be70a91959624f6a785827c3d50",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam3/lab_knee_angles.csv",
+          "size": 101474,
+          "sha256": "7171094ed0da913fdef2acf309ea3c0cb9091c69db78b9abc16934f93420208f",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam3/lab_mot_biomechanical.csv",
+          "size": 113795,
+          "sha256": "b81ec3b1f4a8b0b35c26f254ec8cad901c8fa84b243a746167cdd0d6ec4e3ec2",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam3/synchronized_scoring_angles.csv",
+          "size": 52645,
+          "sha256": "12579e87649ca0ab5be84aeaaae0418d4229d846c98e0e98255dd66b8421747b",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam3/synchronized_biomechanical_scoring.csv",
+          "size": 148342,
+          "sha256": "452f838cfee9f4ce714395a78f4939eeea6b74c9191aac9196f9f46d6b069320",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject3/MarkerData/Mocap/squats1.trc",
+          "size": 1940459,
+          "sha256": "9c5b1d2221d794dd9c655fb0da8c97a8b0933063c82e2f6afc8850d177f63682",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject3/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 709364,
+          "sha256": "650c87dac588869e2fdd0be95b5ff15a98b00d1429b906c40d91af82616cd050",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject3/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+          "size": 27500484,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject3",
+      "camera": "Cam4",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam4/metrics.json",
+          "size": 10993,
+          "sha256": "7f34f7bba74c8c88f1ca79a47e69ffad08606777efdd687e8f5bdd403ff9cb71",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam4/synchronization.json",
+          "size": 367,
+          "sha256": "9359ea3530508fcb5598fcf251516dd821dcfb3d2b86bc5b516bc722ccef3ef3",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam4/mediapipe_landmarks.csv",
+          "size": 1818935,
+          "sha256": "fade0449c8d1aed1094420bda669616c6630adde30b9f9a14c4de94f3683d711",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam4/mediapipe_landmarks_smoothed.csv",
+          "size": 1790122,
+          "sha256": "a5f8c98f1527ba5f87fc551fc993f300051ce7ad2ac11e370f487ab263a709a0",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam4/mediapipe_knee_angles.csv",
+          "size": 42301,
+          "sha256": "bfe7f2435808d526a7f19e44c24fd20137eeb3a0f71f2a07d951b3a90666e5eb",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam4/mediapipe_biomechanical_angles.csv",
+          "size": 80281,
+          "sha256": "f742f9db5ddc24126d883ddf1591c8b87836a23f74a967772e8fc5e8b6fed55f",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam4/lab_knee_angles.csv",
+          "size": 101474,
+          "sha256": "7171094ed0da913fdef2acf309ea3c0cb9091c69db78b9abc16934f93420208f",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam4/lab_mot_biomechanical.csv",
+          "size": 113795,
+          "sha256": "b81ec3b1f4a8b0b35c26f254ec8cad901c8fa84b243a746167cdd0d6ec4e3ec2",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam4/synchronized_scoring_angles.csv",
+          "size": 53658,
+          "sha256": "c13e4e764a9e2270be7932b4e887b2240281abd7bc9f64d95e1cc2d6d9857b47",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject3/Cam4/synchronized_biomechanical_scoring.csv",
+          "size": 150696,
+          "sha256": "57dbef657a1e852681c1219d62f7b64cf3425209c06dcf89eb6fed0ed374e4dd",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject3/MarkerData/Mocap/squats1.trc",
+          "size": 1940459,
+          "sha256": "9c5b1d2221d794dd9c655fb0da8c97a8b0933063c82e2f6afc8850d177f63682",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject3/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 709364,
+          "sha256": "650c87dac588869e2fdd0be95b5ff15a98b00d1429b906c40d91af82616cd050",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject3/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+          "size": 30413410,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam0",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam0/metrics.json",
+          "size": 11031,
+          "sha256": "bc02e15054713b28ef8a30e425f1d251239cf38a313d7f5cbaf78c01dd920d23",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam0/synchronization.json",
+          "size": 367,
+          "sha256": "ae319cb14953e49c80cd8c09ff78748b2d8335ec73b304f8733ff531728fbe23",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam0/mediapipe_landmarks.csv",
+          "size": 2055535,
+          "sha256": "a5a2a785831a2e5fb32c373ef3f7e59ad9e23d0ce31edc02176f97676b6c272b",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam0/mediapipe_landmarks_smoothed.csv",
+          "size": 2036656,
+          "sha256": "f1ace7da56c0b6386093314d4cd4b4925746a1ad9354704042251f5c4032c090",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam0/mediapipe_knee_angles.csv",
+          "size": 48573,
+          "sha256": "97b4bbfb510d8716c2ad732962ff31fe9b1c60c91ef06ae37a930c116e625b68",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam0/mediapipe_biomechanical_angles.csv",
+          "size": 91262,
+          "sha256": "5c651a03308bf739b3658b8df10e3dd5fa56dfc2d9bf2e3ca46d11beb111ec64",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam0/lab_knee_angles.csv",
+          "size": 116103,
+          "sha256": "094f3930687b71a0f15a7bcdaf6a92af12ef75a77b9e7df31f4012851e8eb57c",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam0/lab_mot_biomechanical.csv",
+          "size": 132774,
+          "sha256": "0c811d1549e76d7428f69735483989326b38243a06f5ab7b03d4868312eb3887",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam0/synchronized_scoring_angles.csv",
+          "size": 61825,
+          "sha256": "a913ae04828a9dd4b7f0e264c52ac2a3e00b78d86c680ffe3269a9e5a9bafff1",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam0/synchronized_biomechanical_scoring.csv",
+          "size": 172763,
+          "sha256": "6b5d015d3594a0cf44b31309c82851fc60e0eabce3be82d8044fd251d0ef2121",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject4/MarkerData/Mocap/squats1.trc",
+          "size": 2207690,
+          "sha256": "fdc7eac6ccb0b23e8413bf64541200552cb4c15fcf7356dd0d742ba8d02902e8",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject4/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 825834,
+          "sha256": "58ef8cf09c1376000f3631f47d95de153d31a30d7a0c95a278235990f4231840",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject4/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+          "size": 18585388,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam1",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam1/metrics.json",
+          "size": 11015,
+          "sha256": "3af67879f60885be6b89929cf9d843a7e4c4ac20680aa7f671c9e43e3fd35012",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam1/synchronization.json",
+          "size": 367,
+          "sha256": "1fc5895df450ec1f2dc951039759e522ccae0cfd54c11d73827258fd42a99685",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam1/mediapipe_landmarks.csv",
+          "size": 2055290,
+          "sha256": "3af2cd7752f276a829a9db014cc8e10ace2920bddca4af2a5267f4fb3c5135fe",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam1/mediapipe_landmarks_smoothed.csv",
+          "size": 2039978,
+          "sha256": "fa6c01fffaa7faa341d50c19db5f3c1efc8c03f8cbe5d53393dedb854f7172bf",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam1/mediapipe_knee_angles.csv",
+          "size": 48325,
+          "sha256": "784f5c9ca4b6111b83e9cf84ee445ae92ad27ba4419948dbd31ad3c09f8ea73b",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam1/mediapipe_biomechanical_angles.csv",
+          "size": 92357,
+          "sha256": "5cade0fc91544f9272d2534e12612f5bc84aaafd1edab4cd7284751236e7abd3",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam1/lab_knee_angles.csv",
+          "size": 116103,
+          "sha256": "094f3930687b71a0f15a7bcdaf6a92af12ef75a77b9e7df31f4012851e8eb57c",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam1/lab_mot_biomechanical.csv",
+          "size": 132774,
+          "sha256": "0c811d1549e76d7428f69735483989326b38243a06f5ab7b03d4868312eb3887",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam1/synchronized_scoring_angles.csv",
+          "size": 61798,
+          "sha256": "282b0be800f47702d0b07c404df0560753deeaa54760ddef419217cc4cc0bb96",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam1/synchronized_biomechanical_scoring.csv",
+          "size": 173897,
+          "sha256": "6f0d3059aa6b3a37387b74ed718c08a1137b8c60a736e77e85c79093f68cba0c",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject4/MarkerData/Mocap/squats1.trc",
+          "size": 2207690,
+          "sha256": "fdc7eac6ccb0b23e8413bf64541200552cb4c15fcf7356dd0d742ba8d02902e8",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject4/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 825834,
+          "sha256": "58ef8cf09c1376000f3631f47d95de153d31a30d7a0c95a278235990f4231840",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject4/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+          "size": 21148468,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam2",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam2/metrics.json",
+          "size": 10996,
+          "sha256": "df639bd0bc2d0364b34ba5fe7abec699a773c216fc36eb0a8c7a9228bb9f1e4e",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam2/synchronization.json",
+          "size": 367,
+          "sha256": "bdf3af0ed75c72f4e626f8f46a922100cbb2b524294c6f36432ed602aeee48ed",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam2/mediapipe_landmarks.csv",
+          "size": 2064467,
+          "sha256": "e46caa59a0a701f682490e9b2079e87a4f719b37633201bb899260869c0771e9",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam2/mediapipe_landmarks_smoothed.csv",
+          "size": 2044610,
+          "sha256": "936110c6b33e204027c85ee3d3033e0c9f7134d6cb8d72ea809cce115ccb7ce0",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam2/mediapipe_knee_angles.csv",
+          "size": 48535,
+          "sha256": "ed9547b2e751f963eb097a855099bdd6a2cb35bcece767f269c073a140de9ec0",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam2/mediapipe_biomechanical_angles.csv",
+          "size": 92138,
+          "sha256": "4d8655207e29507fc3ae0d2e7d9cf0bd9a3ac76a7e6df08c4bd924c80cc01816",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam2/lab_knee_angles.csv",
+          "size": 116103,
+          "sha256": "094f3930687b71a0f15a7bcdaf6a92af12ef75a77b9e7df31f4012851e8eb57c",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam2/lab_mot_biomechanical.csv",
+          "size": 132774,
+          "sha256": "0c811d1549e76d7428f69735483989326b38243a06f5ab7b03d4868312eb3887",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam2/synchronized_scoring_angles.csv",
+          "size": 61666,
+          "sha256": "9c0ddbf9f87fd938d8b20b38c1ffee875e34be1340ac9c1d138fc54f5a154ba2",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam2/synchronized_biomechanical_scoring.csv",
+          "size": 173005,
+          "sha256": "05199b42d77cdbcfddb7be583badfd8fad3c9c980bc8537bc3dcbe5dd32cb1bd",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject4/MarkerData/Mocap/squats1.trc",
+          "size": 2207690,
+          "sha256": "fdc7eac6ccb0b23e8413bf64541200552cb4c15fcf7356dd0d742ba8d02902e8",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject4/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 825834,
+          "sha256": "58ef8cf09c1376000f3631f47d95de153d31a30d7a0c95a278235990f4231840",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject4/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+          "size": 16637790,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam3",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam3/metrics.json",
+          "size": 10987,
+          "sha256": "4b7ed130f63d3aff1a9d483628d4aaff8dfac37b8b50270a222429cb987f33c4",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam3/synchronization.json",
+          "size": 367,
+          "sha256": "28c84c6677b42119c82a373157ca27125c9a86cb393bef41a5311759387aec41",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam3/mediapipe_landmarks.csv",
+          "size": 2063392,
+          "sha256": "30cfffb409531102773a180c7be5b78ac5ed4cf11f71e8cad2b0cc1ab546a312",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam3/mediapipe_landmarks_smoothed.csv",
+          "size": 2041122,
+          "sha256": "d97a6ba824e94b7ba6cb86b7c4b7725e07a2ee503e5746096a8012078d8fa5eb",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam3/mediapipe_knee_angles.csv",
+          "size": 48380,
+          "sha256": "2045dde091773652112826d1ea72a2b4af1df79ed8ef25cbec268fb68202ae91",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam3/mediapipe_biomechanical_angles.csv",
+          "size": 92517,
+          "sha256": "3a7c3b05e9e4f4089268a677a546f9b975fed5641873729651ebce6e0004b124",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam3/lab_knee_angles.csv",
+          "size": 116103,
+          "sha256": "094f3930687b71a0f15a7bcdaf6a92af12ef75a77b9e7df31f4012851e8eb57c",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam3/lab_mot_biomechanical.csv",
+          "size": 132774,
+          "sha256": "0c811d1549e76d7428f69735483989326b38243a06f5ab7b03d4868312eb3887",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam3/synchronized_scoring_angles.csv",
+          "size": 61305,
+          "sha256": "0625229eb07b4e5f286803f4bb25ae158d9d0235d96b963888c36ceda35c793a",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam3/synchronized_biomechanical_scoring.csv",
+          "size": 172586,
+          "sha256": "460d8645ceda7172a72f7d2cb076b006ab2327929b13bb69282120182cfd7ca5",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject4/MarkerData/Mocap/squats1.trc",
+          "size": 2207690,
+          "sha256": "fdc7eac6ccb0b23e8413bf64541200552cb4c15fcf7356dd0d742ba8d02902e8",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject4/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 825834,
+          "sha256": "58ef8cf09c1376000f3631f47d95de153d31a30d7a0c95a278235990f4231840",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject4/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+          "size": 18120204,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject4",
+      "camera": "Cam4",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam4/metrics.json",
+          "size": 10999,
+          "sha256": "bb0f3df7843d243808c112ce83ae7dfe7d0a1ebd48e34fe933b69ecf05a587cf",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam4/synchronization.json",
+          "size": 366,
+          "sha256": "312de1f87c6cc7903200959e98a7dff64e0a841f8e2061ca9f7aab4ff26791a1",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam4/mediapipe_landmarks.csv",
+          "size": 2070782,
+          "sha256": "4b625e4fc0cd36b2235382b8700352dd3156a678c1c194eecbee2f423308904d",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam4/mediapipe_landmarks_smoothed.csv",
+          "size": 2042123,
+          "sha256": "baaf5dd0453d5a4951f44023af7f810935b6f3a032eee150850f8a13cf078e09",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam4/mediapipe_knee_angles.csv",
+          "size": 48307,
+          "sha256": "2c82e371868f9f6fd32a9aa05840a73e33e6a5d9e7d97883ab909de2de022adc",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam4/mediapipe_biomechanical_angles.csv",
+          "size": 91557,
+          "sha256": "c8ee128783b10bde107f3c7dd957757f0b410467b326523a744b9ce9aa790b39",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam4/lab_knee_angles.csv",
+          "size": 116103,
+          "sha256": "094f3930687b71a0f15a7bcdaf6a92af12ef75a77b9e7df31f4012851e8eb57c",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam4/lab_mot_biomechanical.csv",
+          "size": 132774,
+          "sha256": "0c811d1549e76d7428f69735483989326b38243a06f5ab7b03d4868312eb3887",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam4/synchronized_scoring_angles.csv",
+          "size": 61857,
+          "sha256": "a5ec07ef95b23ca21390108d505388cd4e6c034951ab688652e9b9c750ab1293",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject4/Cam4/synchronized_biomechanical_scoring.csv",
+          "size": 173789,
+          "sha256": "43c9d8bb100c1516f976ab2864f796a7d2f514b2086dfb50818cd45eb34c4e3c",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject4/MarkerData/Mocap/squats1.trc",
+          "size": 2207690,
+          "sha256": "fdc7eac6ccb0b23e8413bf64541200552cb4c15fcf7356dd0d742ba8d02902e8",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject4/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 825834,
+          "sha256": "58ef8cf09c1376000f3631f47d95de153d31a30d7a0c95a278235990f4231840",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject4/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+          "size": 18486468,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam0",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam0/metrics.json",
+          "size": 12464,
+          "sha256": "1613d1294e4c26c59fb1478099c45cacdd474e76fc0272b01e65ac26c5facb27",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam0/synchronization.json",
+          "size": 381,
+          "sha256": "bb80d156a7a2282c59b8cb86a6824f5cce3c0db5cc69ef0cd67d381e53af0b6b",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam0/mediapipe_landmarks.csv",
+          "size": 2485473,
+          "sha256": "2830123bd1b3ba8748ee054f1b51bb51b109100809a135a219b85713cd10063a",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam0/mediapipe_landmarks_smoothed.csv",
+          "size": 2464108,
+          "sha256": "bacccda1638df4f98c9e089d2835cb69a0f8c43336aa6bb069070161cb2a9245",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam0/mediapipe_knee_angles.csv",
+          "size": 58610,
+          "sha256": "0d154a38f5f3694dc566a626c6a64052b87763c77cff0a172421420fb5f1a316",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam0/mediapipe_biomechanical_angles.csv",
+          "size": 110977,
+          "sha256": "5c65fa6df07aacadfb889ade8baf84f61afc50f576b8215f6b4ca83b71839149",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam0/lab_knee_angles.csv",
+          "size": 139893,
+          "sha256": "067f474ac3a3e9c3d41d2745c2ccb5c2d497686a9be0fde9d83b179f05e3c412",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam0/lab_mot_biomechanical.csv",
+          "size": 161038,
+          "sha256": "64c747f65dd3c95a9d4f80a5eea39e8467aad94831020a5f8992e216bc50302e",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam0/synchronized_scoring_angles.csv",
+          "size": 75183,
+          "sha256": "1b814ea324f75a0ea5bb0bc7ed8aa2842006c2600d903e8cef78982ddab3ad47",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam0/synchronized_biomechanical_scoring.csv",
+          "size": 209825,
+          "sha256": "1ba6b665a5b43f41c2b7291882ce3ead3bff046ee7034623acfb1b7cf5512ffe",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject5/MarkerData/Mocap/squats1.trc",
+          "size": 2683341,
+          "sha256": "98a2a4470379452c3cfb3a7b938004a35346802b186698c87e75df01599b59c0",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject5/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 995635,
+          "sha256": "4384ef9d3702eb31c96ffadd5877b87d1ec230c300d548005b777f196ea8edde",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject5/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+          "size": 23754080,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam1",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam1/metrics.json",
+          "size": 12474,
+          "sha256": "612565ea5c76c64ea4da04c67645ff1bec48684c36ad55a3c13bcfbcdd37787a",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam1/synchronization.json",
+          "size": 381,
+          "sha256": "26f84d312cfb21588e689019f837e9de164665755d00adbbde58b4f159c45f7b",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam1/mediapipe_landmarks.csv",
+          "size": 2488419,
+          "sha256": "5ea0c0f2ba3c573b9b621f5b3c299c7934d3ded27eda4663bb8e0f355fa91be5",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam1/mediapipe_landmarks_smoothed.csv",
+          "size": 2468815,
+          "sha256": "5eb25671fb87d4e6882e4b113b824692ef2faee36c155775de1d1b39a2a277fc",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam1/mediapipe_knee_angles.csv",
+          "size": 58594,
+          "sha256": "e3c9717e0c92a47b2d3d53087215944afb4b59b2734dcb88c2a0fabcfbfccd43",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam1/mediapipe_biomechanical_angles.csv",
+          "size": 112275,
+          "sha256": "67201778cb82c055cceff01e389a08bbdd33e1ec3346cdfea0786b8c20bb599a",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam1/lab_knee_angles.csv",
+          "size": 139893,
+          "sha256": "067f474ac3a3e9c3d41d2745c2ccb5c2d497686a9be0fde9d83b179f05e3c412",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam1/lab_mot_biomechanical.csv",
+          "size": 161038,
+          "sha256": "64c747f65dd3c95a9d4f80a5eea39e8467aad94831020a5f8992e216bc50302e",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam1/synchronized_scoring_angles.csv",
+          "size": 74647,
+          "sha256": "8860058b5302260d13256ce7df26c9a65050e6f85b93355d1ddde843d36886e3",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam1/synchronized_biomechanical_scoring.csv",
+          "size": 208903,
+          "sha256": "f98243751aab7f61c320d7c945dc3b733f34c7dded56f55cfed5228877cc3824",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject5/MarkerData/Mocap/squats1.trc",
+          "size": 2683341,
+          "sha256": "98a2a4470379452c3cfb3a7b938004a35346802b186698c87e75df01599b59c0",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject5/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 995635,
+          "sha256": "4384ef9d3702eb31c96ffadd5877b87d1ec230c300d548005b777f196ea8edde",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject5/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+          "size": 25147490,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam2",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam2/metrics.json",
+          "size": 12454,
+          "sha256": "fcd410e69b83b932b836b0c9537e2ab10909c18759598af51f125b044fc83655",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam2/synchronization.json",
+          "size": 368,
+          "sha256": "17b06af0fb243949856737ea5c7192965fbd962d494acd323190f56d8d5f502b",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam2/mediapipe_landmarks.csv",
+          "size": 2503359,
+          "sha256": "af2d9807e693f7e076c4f191f4bdc99a9a7830c5cba3607ee46877a32c6254ed",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam2/mediapipe_landmarks_smoothed.csv",
+          "size": 2475576,
+          "sha256": "64a019be000937adce6810ac74a86649e9c254d12fe9bd2865bf00631456a517",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam2/mediapipe_knee_angles.csv",
+          "size": 58659,
+          "sha256": "955db7e84b6b1c5a073f7a8940db42004f68731e2e902bc37bdc2064efae5b63",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam2/mediapipe_biomechanical_angles.csv",
+          "size": 111418,
+          "sha256": "82849db2d051ae03b1b0a73377491ddc3fc3e7303defc4847716b57cc383de7e",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam2/lab_knee_angles.csv",
+          "size": 139893,
+          "sha256": "067f474ac3a3e9c3d41d2745c2ccb5c2d497686a9be0fde9d83b179f05e3c412",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam2/lab_mot_biomechanical.csv",
+          "size": 161038,
+          "sha256": "64c747f65dd3c95a9d4f80a5eea39e8467aad94831020a5f8992e216bc50302e",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam2/synchronized_scoring_angles.csv",
+          "size": 75018,
+          "sha256": "69d120aec95a4fe6b7a6654cecfa1adffbf23b98cd35d0beb5f2dddbc0d5040a",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam2/synchronized_biomechanical_scoring.csv",
+          "size": 209686,
+          "sha256": "108b619724f0725c78ab282613f90cf275192e5df6e5f1b8b97dfc3012493205",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject5/MarkerData/Mocap/squats1.trc",
+          "size": 2683341,
+          "sha256": "98a2a4470379452c3cfb3a7b938004a35346802b186698c87e75df01599b59c0",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject5/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 995635,
+          "sha256": "4384ef9d3702eb31c96ffadd5877b87d1ec230c300d548005b777f196ea8edde",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject5/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+          "size": 20280828,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam3",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam3/metrics.json",
+          "size": 12444,
+          "sha256": "30d29b06cf32bc51876a1b3ca350e6f10c51c5e683e2bcfef811a35f2f017345",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam3/synchronization.json",
+          "size": 368,
+          "sha256": "78edfaa5a3a3fd62d166b0661a259e92ac7a0131c46ddba82e29cc111e25c54c",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam3/mediapipe_landmarks.csv",
+          "size": 2498300,
+          "sha256": "833e1d9ec35311c78709d5f2b066b0ad23804273594f65d55ca712a54b24172a",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam3/mediapipe_landmarks_smoothed.csv",
+          "size": 2470692,
+          "sha256": "d848f892b122e7f50e68bf10f1df8c25573a3d30df106496dc357d014f9f6766",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam3/mediapipe_knee_angles.csv",
+          "size": 58571,
+          "sha256": "56ed161ce9921f5e1752dabd69586f97e0c2a5bafc8f40576c6e10b88672b488",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam3/mediapipe_biomechanical_angles.csv",
+          "size": 111135,
+          "sha256": "e069fe83b31a041ad7f25fd45152c08f26e7b106cb775081a80610a581994974",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam3/lab_knee_angles.csv",
+          "size": 139893,
+          "sha256": "067f474ac3a3e9c3d41d2745c2ccb5c2d497686a9be0fde9d83b179f05e3c412",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam3/lab_mot_biomechanical.csv",
+          "size": 161038,
+          "sha256": "64c747f65dd3c95a9d4f80a5eea39e8467aad94831020a5f8992e216bc50302e",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam3/synchronized_scoring_angles.csv",
+          "size": 74916,
+          "sha256": "b9dcbaa297b18ba8fe973babd82d3f13f98ec35ab31ff77ea4714ce87072dfff",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam3/synchronized_biomechanical_scoring.csv",
+          "size": 209344,
+          "sha256": "80a2860f779a270d6ea488bd206845d33a1d2c515d3b1d3a688d12f6133e7aa2",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject5/MarkerData/Mocap/squats1.trc",
+          "size": 2683341,
+          "sha256": "98a2a4470379452c3cfb3a7b938004a35346802b186698c87e75df01599b59c0",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject5/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 995635,
+          "sha256": "4384ef9d3702eb31c96ffadd5877b87d1ec230c300d548005b777f196ea8edde",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject5/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+          "size": 21958176,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject5",
+      "camera": "Cam4",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam4/metrics.json",
+          "size": 12440,
+          "sha256": "961f41413e82faf8d8fbbec530923809f8394fa0495773c5d02c28ec63f4aefb",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam4/synchronization.json",
+          "size": 381,
+          "sha256": "a1d3c5f78b9252a6a036e4fc14ff674556852d9c47fdf062f4c4c119c14a9c4b",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam4/mediapipe_landmarks.csv",
+          "size": 2503243,
+          "sha256": "db80364649123dc15d698d0c9ef1d398d6dbb628695def5dfeb17eaa8ea59d13",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam4/mediapipe_landmarks_smoothed.csv",
+          "size": 2470849,
+          "sha256": "3464d4cb52b7ba163a83e0d7f78ee4377ef4a988c4f251f9359de2a5cb32e6ce",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam4/mediapipe_knee_angles.csv",
+          "size": 58431,
+          "sha256": "943ec3e7ed7672d43c95dfcac54e1543bf9febb705a765b3891c3476c3a6370c",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam4/mediapipe_biomechanical_angles.csv",
+          "size": 111001,
+          "sha256": "55bee6e0af88176e896f9abd8c549cf6fadbac75e11ea1be70ea3be093ecc4dd",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam4/lab_knee_angles.csv",
+          "size": 139893,
+          "sha256": "067f474ac3a3e9c3d41d2745c2ccb5c2d497686a9be0fde9d83b179f05e3c412",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam4/lab_mot_biomechanical.csv",
+          "size": 161038,
+          "sha256": "64c747f65dd3c95a9d4f80a5eea39e8467aad94831020a5f8992e216bc50302e",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam4/synchronized_scoring_angles.csv",
+          "size": 74628,
+          "sha256": "d78423c22ae0d3897b85088dec132a4f595c8d1e41d6fc7145bf74e6c2a28cc5",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject5/Cam4/synchronized_biomechanical_scoring.csv",
+          "size": 208786,
+          "sha256": "c31541117337c86ec47d284147df0f04ebc0dbec4e4ff1290051b3f9a096c2af",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject5/MarkerData/Mocap/squats1.trc",
+          "size": 2683341,
+          "sha256": "98a2a4470379452c3cfb3a7b938004a35346802b186698c87e75df01599b59c0",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject5/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 995635,
+          "sha256": "4384ef9d3702eb31c96ffadd5877b87d1ec230c300d548005b777f196ea8edde",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject5/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+          "size": 21725718,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam0",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam0/metrics.json",
+          "size": 11025,
+          "sha256": "5767c00598c79d7211ba653c9edb267a68a3a8facb948a8f748446381d8c429e",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam0/synchronization.json",
+          "size": 370,
+          "sha256": "c242f0b0cb3233d338a0f8ae85d0a2df92441860cbfe078d58487e59bfcbe673",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam0/mediapipe_landmarks.csv",
+          "size": 1979585,
+          "sha256": "30d8609adaba557bce6d8a7e2677090b7d89ee3d44b06e8f678fa5bcf27dd032",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam0/mediapipe_landmarks_smoothed.csv",
+          "size": 1960856,
+          "sha256": "e835bfa7d97c65420e9b7d25468aa247c2f1917ba5c6b5f23560319c7adb86a4",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam0/mediapipe_knee_angles.csv",
+          "size": 46548,
+          "sha256": "294e6a42cb9c6b8847b16a215dbe4c7d8fdac432c1b12605be6b8212c7d8369e",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam0/mediapipe_biomechanical_angles.csv",
+          "size": 88617,
+          "sha256": "995b7afd6f6cfda51ea8d0c5881feee88a35c2f35d5ef3722a1fd33e8bec5d73",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam0/lab_knee_angles.csv",
+          "size": 110252,
+          "sha256": "ae92d17f7d06f3bab17f43042e96e80dc9f147ee9f8d8f4d040c2e848ed1257f",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam0/lab_mot_biomechanical.csv",
+          "size": 126602,
+          "sha256": "8ab230b6705509c2d84e28d754cf5e329b6d60a8a11ed5dabc18592d73721bed",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam0/synchronized_scoring_angles.csv",
+          "size": 59421,
+          "sha256": "b0984b1fe06e5a25d28cba44c2a8fe277ddd5256e912bce38612f6a3713ec2e5",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam0/synchronized_biomechanical_scoring.csv",
+          "size": 167618,
+          "sha256": "8c39eec502d45539448d91adfa216d8e820ce2e4a4715bc4fdbe6a5981dc54fa",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject7/MarkerData/Mocap/squats1.trc",
+          "size": 2088749,
+          "sha256": "3a6bcae915e400701b2a5d671c972e087ffbd8e68ee0bfeb3234de7adf88905a",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject7/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 785989,
+          "sha256": "0a72611040be122992d125adb7f1f00632cbc2f9f7cec873d766f48e875e2b05",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject7/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+          "size": 19448424,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam1",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam1/metrics.json",
+          "size": 10977,
+          "sha256": "e41e20930ec9caeccab958d7746e0f031433fb536a02c58b713ede2bbaf0cfa4",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam1/synchronization.json",
+          "size": 354,
+          "sha256": "fad48c5094cc6928914ce155786c09d59730734d8dd1bd9fb2a3815c07cb238b",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam1/mediapipe_landmarks.csv",
+          "size": 1974602,
+          "sha256": "d2b140ffeb11bafcd052f0b1e08a51f962f857ef9af454d2faf4e3a7687b35ad",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam1/mediapipe_landmarks_smoothed.csv",
+          "size": 1962584,
+          "sha256": "c8952ccbd83981a7659541f413921753ebb1f3060acfdb240b8387bc37965316",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam1/mediapipe_knee_angles.csv",
+          "size": 46487,
+          "sha256": "68ee8aa6fd6d752c3217b0038182a6a55b565de44b6fb0b6dc2b2485977297b3",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam1/mediapipe_biomechanical_angles.csv",
+          "size": 89006,
+          "sha256": "f4d109af54865d7d74d55ba3df598f50c97445d114791ed9bd6cfc562793ac21",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam1/lab_knee_angles.csv",
+          "size": 110252,
+          "sha256": "ae92d17f7d06f3bab17f43042e96e80dc9f147ee9f8d8f4d040c2e848ed1257f",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam1/lab_mot_biomechanical.csv",
+          "size": 126602,
+          "sha256": "8ab230b6705509c2d84e28d754cf5e329b6d60a8a11ed5dabc18592d73721bed",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam1/synchronized_scoring_angles.csv",
+          "size": 58680,
+          "sha256": "e6b6ff49b68fb82d92a8f4d49b4ba552aa651b038b29abdf89035cdd82d40dc6",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam1/synchronized_biomechanical_scoring.csv",
+          "size": 165936,
+          "sha256": "ce1360a5eb39ec2f749630254212d0778d93bd1d3c26603421cd035b47956636",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject7/MarkerData/Mocap/squats1.trc",
+          "size": 2088749,
+          "sha256": "3a6bcae915e400701b2a5d671c972e087ffbd8e68ee0bfeb3234de7adf88905a",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject7/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 785989,
+          "sha256": "0a72611040be122992d125adb7f1f00632cbc2f9f7cec873d766f48e875e2b05",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject7/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+          "size": 17289004,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam2",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam2/metrics.json",
+          "size": 11016,
+          "sha256": "b8ce28670d722a887ac96c95cceafb8e1a746d7176f84d5c5d6c80bf44044a74",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam2/synchronization.json",
+          "size": 370,
+          "sha256": "7055ad73b496ad2ef61ffde64d212b874e167b14a121748065d322130de5d8b4",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam2/mediapipe_landmarks.csv",
+          "size": 1983506,
+          "sha256": "cd7c1710aed660bb7599b57d43e986e67cd08cb0f2acc540f7e2661de41f30d7",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam2/mediapipe_landmarks_smoothed.csv",
+          "size": 1967528,
+          "sha256": "abf97ebcb77abf197c72f7dfec99d20220835c5ca39e7b597b6f110001ad7f6a",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam2/mediapipe_knee_angles.csv",
+          "size": 46751,
+          "sha256": "4514fba02ed0e8e4717ded99389f806e3f918aa52b9130ead16f66485ed2e14e",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam2/mediapipe_biomechanical_angles.csv",
+          "size": 89046,
+          "sha256": "62f3230280d524894e169e856aedb7b137109b6c6460e90bb7e5d5374602efdd",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam2/lab_knee_angles.csv",
+          "size": 110252,
+          "sha256": "ae92d17f7d06f3bab17f43042e96e80dc9f147ee9f8d8f4d040c2e848ed1257f",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam2/lab_mot_biomechanical.csv",
+          "size": 126602,
+          "sha256": "8ab230b6705509c2d84e28d754cf5e329b6d60a8a11ed5dabc18592d73721bed",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam2/synchronized_scoring_angles.csv",
+          "size": 59232,
+          "sha256": "c0f7dd1c758f3b8828b952fbc09c644a4f75ebdcae07af0b71c3719e4488d3bc",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam2/synchronized_biomechanical_scoring.csv",
+          "size": 166557,
+          "sha256": "0747313b289850382299ee8fd1234c15b427ac4f539bbe060b50c6d4dba54022",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject7/MarkerData/Mocap/squats1.trc",
+          "size": 2088749,
+          "sha256": "3a6bcae915e400701b2a5d671c972e087ffbd8e68ee0bfeb3234de7adf88905a",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject7/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 785989,
+          "sha256": "0a72611040be122992d125adb7f1f00632cbc2f9f7cec873d766f48e875e2b05",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject7/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+          "size": 17726140,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam3",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam3/metrics.json",
+          "size": 10987,
+          "sha256": "1346289fec3538d7f3fc939480f95d2a63c8d89c604b959976ab196708bfe291",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam3/synchronization.json",
+          "size": 370,
+          "sha256": "73e8a9b8b0bbb09b9465e5dfe5ea31fe6c024c99b42802a3ab7097c379e24d88",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam3/mediapipe_landmarks.csv",
+          "size": 1984299,
+          "sha256": "07dcf11580448bb012b49a58cac4adbe811f2cb765df999f118ffafc41a6b3dc",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam3/mediapipe_landmarks_smoothed.csv",
+          "size": 1964066,
+          "sha256": "c8ae95909c12e444a21dae56b83254b20ccf1aaed6c03df0db242767b10e3c44",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam3/mediapipe_knee_angles.csv",
+          "size": 46437,
+          "sha256": "66cb2db3e17716338880bc46ffee27da795e9968eded86a6e3153666f84394d9",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam3/mediapipe_biomechanical_angles.csv",
+          "size": 88248,
+          "sha256": "b037691b4d753449c943c3bbc4c674a29a7d60b4e66b7a5aeecf5fedbb8a8b43",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam3/lab_knee_angles.csv",
+          "size": 110252,
+          "sha256": "ae92d17f7d06f3bab17f43042e96e80dc9f147ee9f8d8f4d040c2e848ed1257f",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam3/lab_mot_biomechanical.csv",
+          "size": 126602,
+          "sha256": "8ab230b6705509c2d84e28d754cf5e329b6d60a8a11ed5dabc18592d73721bed",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam3/synchronized_scoring_angles.csv",
+          "size": 58849,
+          "sha256": "2b9c5d2ccb2b6b5990e3641f1fddc470baceccbf18d28ec6ea21baf479b916a2",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam3/synchronized_biomechanical_scoring.csv",
+          "size": 166072,
+          "sha256": "a018d7cf9214a4da5ed8605f38554070321d66fcee25f5d771b4bbfc6818ade8",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject7/MarkerData/Mocap/squats1.trc",
+          "size": 2088749,
+          "sha256": "3a6bcae915e400701b2a5d671c972e087ffbd8e68ee0bfeb3234de7adf88905a",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject7/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 785989,
+          "sha256": "0a72611040be122992d125adb7f1f00632cbc2f9f7cec873d766f48e875e2b05",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject7/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+          "size": 16273846,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam4",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam4/metrics.json",
+          "size": 11028,
+          "sha256": "a3cffff362715dfcbb804edcdcc94de6805e56e619d8e54e63ed60c67d9124b6",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam4/synchronization.json",
+          "size": 370,
+          "sha256": "f79b1e2fed4bca9af49dc923d264000400af4f7294af2fb63f3b9c9b71c5a9cd",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam4/mediapipe_landmarks.csv",
+          "size": 1989201,
+          "sha256": "fe67a4545c60eb0554417c9b51108aaea95fea18d64cd9c79f57d5c3b081adc3",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam4/mediapipe_landmarks_smoothed.csv",
+          "size": 1963971,
+          "sha256": "75a205c27ae84f957d983ad56fd9bfd30fc5d509efec409e7acd972488403fff",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam4/mediapipe_knee_angles.csv",
+          "size": 46334,
+          "sha256": "2cde3848b69aafdbc59e2f9d2425ccec7f5f55b9a67a53f3b82062925a8737a2",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam4/mediapipe_biomechanical_angles.csv",
+          "size": 88055,
+          "sha256": "e2e8c11ae8164d961ece622bfc387fb338aab0ca663bb4721471684dc15a1907",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam4/lab_knee_angles.csv",
+          "size": 110252,
+          "sha256": "ae92d17f7d06f3bab17f43042e96e80dc9f147ee9f8d8f4d040c2e848ed1257f",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam4/lab_mot_biomechanical.csv",
+          "size": 126602,
+          "sha256": "8ab230b6705509c2d84e28d754cf5e329b6d60a8a11ed5dabc18592d73721bed",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam4/synchronized_scoring_angles.csv",
+          "size": 59044,
+          "sha256": "fd3f323bd8c4b4f0b19bfed16edf2089e6fa5d25433701403752dff3f3cae968",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject7/Cam4/synchronized_biomechanical_scoring.csv",
+          "size": 166156,
+          "sha256": "2959762ea9b4c6348fc4090a45aa1de007fc6781efb08b450d57104c2d51d886",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject7/MarkerData/Mocap/squats1.trc",
+          "size": 2088749,
+          "sha256": "3a6bcae915e400701b2a5d671c972e087ffbd8e68ee0bfeb3234de7adf88905a",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject7/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 785989,
+          "sha256": "0a72611040be122992d125adb7f1f00632cbc2f9f7cec873d766f48e875e2b05",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject7/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+          "size": 17968370,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam0",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam0/metrics.json",
+          "size": 11005,
+          "sha256": "dbac7dee17b337c87887ae44740bee456fd485fe9b5791e261d924a986e5f9b0",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam0/synchronization.json",
+          "size": 355,
+          "sha256": "ab03ec4e4e7102f9c82cf7960e4f94d7631f33f68f794e6615b0e0b024f00f3a",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam0/mediapipe_landmarks.csv",
+          "size": 2052247,
+          "sha256": "eb79cfc2912bcfa56bce6cd54a508ef952a28dec5e599bf330f3a80f74697bad",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam0/mediapipe_landmarks_smoothed.csv",
+          "size": 2023742,
+          "sha256": "543f1de606c3c0bd427b98cc79fa630bff1504166f6920d1a017334320b6d2a9",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam0/mediapipe_knee_angles.csv",
+          "size": 47868,
+          "sha256": "2dc22568c9869f3914ca1be0b38ae4efe958afd2b7bd68dd7132bd92473b682e",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam0/mediapipe_biomechanical_angles.csv",
+          "size": 90717,
+          "sha256": "e9492801eca6593f64c2a6ca33fb687048754e303287a5a4cbacfa050d556702",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam0/lab_knee_angles.csv",
+          "size": 114030,
+          "sha256": "872574d28d53bc67ce9d894d39b2526c10c2ae97bf25ee528e956719c5115825",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam0/lab_mot_biomechanical.csv",
+          "size": 130104,
+          "sha256": "69a3a9c039f470e8de30de3ef69620f2ae494907c5d0c40fbcfd41fc9b135e9e",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam0/synchronized_scoring_angles.csv",
+          "size": 60780,
+          "sha256": "26962e05796503bd3c51ac9eba650a4022fc167558a9ce959964cf6d0f4dd907",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam0/synchronized_biomechanical_scoring.csv",
+          "size": 170522,
+          "sha256": "4763271e890612d296a23bee2a3ff484e221b7538a451f60d083a84941e81139",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject8/MarkerData/Mocap/squats1.trc",
+          "size": 2162853,
+          "sha256": "7856db68622543cd145c0681de38b9d3f926a80fc67ad8585cce1b55a65496c3",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject8/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 810509,
+          "sha256": "fec3dfb594ed3545759cfdfdcd8f59c42eaf57bc83a4161148fd1bc551eb56cc",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject8/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+          "size": 16843822,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam1",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam1/metrics.json",
+          "size": 10995,
+          "sha256": "d852a9333a6956b0ce5a14a550d77a7b245a5eeb5e6bc059306d10936eebfff7",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam1/synchronization.json",
+          "size": 356,
+          "sha256": "04addaa55ef39e6c1aa07e173c449b30406c0bae1cfe147a49240061601effad",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam1/mediapipe_landmarks.csv",
+          "size": 2051074,
+          "sha256": "2645fb0a827d8c75e8b921d5b685ae5b7659cb9beaa15ddba91944971a645704",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam1/mediapipe_landmarks_smoothed.csv",
+          "size": 2024779,
+          "sha256": "231805085dea9b35a9ebdfca0589899bb14af11d175ae230a0a0bb23692d6218",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam1/mediapipe_knee_angles.csv",
+          "size": 47901,
+          "sha256": "fc4c5b63cecf8fa60f2c50587528d2b6673a1fbfb4d368928460a192c9e28634",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam1/mediapipe_biomechanical_angles.csv",
+          "size": 90983,
+          "sha256": "b9fb04f860494e357a5e93c3070df595fdb05423c883f2993efd1b56c9260a5f",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam1/lab_knee_angles.csv",
+          "size": 114030,
+          "sha256": "872574d28d53bc67ce9d894d39b2526c10c2ae97bf25ee528e956719c5115825",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam1/lab_mot_biomechanical.csv",
+          "size": 130104,
+          "sha256": "69a3a9c039f470e8de30de3ef69620f2ae494907c5d0c40fbcfd41fc9b135e9e",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam1/synchronized_scoring_angles.csv",
+          "size": 61085,
+          "sha256": "18441fcd526c1f6077fc46ed24e79b6a9ff263e99f45825668a4d1318104c066",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam1/synchronized_biomechanical_scoring.csv",
+          "size": 171830,
+          "sha256": "a24c1a2944014ea20fab38b4a124ec946f37ba37f0f2fb2816dc10e29ad38aea",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject8/MarkerData/Mocap/squats1.trc",
+          "size": 2162853,
+          "sha256": "7856db68622543cd145c0681de38b9d3f926a80fc67ad8585cce1b55a65496c3",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject8/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 810509,
+          "sha256": "fec3dfb594ed3545759cfdfdcd8f59c42eaf57bc83a4161148fd1bc551eb56cc",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject8/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+          "size": 16489892,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam2",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam2/metrics.json",
+          "size": 11115,
+          "sha256": "dc203e1e8b5ef521f052d7c68097841c931d68a434692bba23d17a141eeb3a6f",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam2/synchronization.json",
+          "size": 356,
+          "sha256": "20ef73c0857a331887d0213c9e0531a4375f9c6d22f9cc52ef8197021fdcd64c",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam2/mediapipe_landmarks.csv",
+          "size": 2048733,
+          "sha256": "5462c02a71c87ade56c5036589a37a08a526032bac7ab56667b8b3faa39b60ed",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam2/mediapipe_landmarks_smoothed.csv",
+          "size": 2027650,
+          "sha256": "39fde87805143aab4b8f6961619d8717307f226bf68880d5bd896fc391a50a96",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam2/mediapipe_knee_angles.csv",
+          "size": 48098,
+          "sha256": "1d7a5868a9cfe7309348696acd1d7349da4cfc8330ce2404a01adb47d0d91f7b",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam2/mediapipe_biomechanical_angles.csv",
+          "size": 91775,
+          "sha256": "12726c7a2a99b1ef05291383b0cfcfe6dd01554e6e6a3f0ec3cdef688df57006",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam2/lab_knee_angles.csv",
+          "size": 114030,
+          "sha256": "872574d28d53bc67ce9d894d39b2526c10c2ae97bf25ee528e956719c5115825",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam2/lab_mot_biomechanical.csv",
+          "size": 130104,
+          "sha256": "69a3a9c039f470e8de30de3ef69620f2ae494907c5d0c40fbcfd41fc9b135e9e",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam2/synchronized_scoring_angles.csv",
+          "size": 60983,
+          "sha256": "4f18b64188f66e94f9a9095d792a012da661ca9ed511868845f4fa859f3867c7",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam2/synchronized_biomechanical_scoring.csv",
+          "size": 171318,
+          "sha256": "10208e7879ae6359100633630917f6d2b27ab7319d96ea79f9c5d1fa5ae8d7e1",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject8/MarkerData/Mocap/squats1.trc",
+          "size": 2162853,
+          "sha256": "7856db68622543cd145c0681de38b9d3f926a80fc67ad8585cce1b55a65496c3",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject8/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 810509,
+          "sha256": "fec3dfb594ed3545759cfdfdcd8f59c42eaf57bc83a4161148fd1bc551eb56cc",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject8/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+          "size": 16130500,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam3",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam3/metrics.json",
+          "size": 11132,
+          "sha256": "6f0ce76f2ed31b8fefc64d3954177a7533b6ce261b165c311c0cace4818f12ee",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam3/synchronization.json",
+          "size": 356,
+          "sha256": "942c4c0e7c237173e8eb4c438ac45f320df5476458a053fb46c11a2134f33667",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam3/mediapipe_landmarks.csv",
+          "size": 2034497,
+          "sha256": "11644348cc2fb4fd130f250e9a3c045ffeba88222fe6992df487f550db97f8d0",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam3/mediapipe_landmarks_smoothed.csv",
+          "size": 2020949,
+          "sha256": "20a960533217bff2726aef98da9a5839c40b6ed583027f9ea5555a1cf266fd8b",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam3/mediapipe_knee_angles.csv",
+          "size": 48060,
+          "sha256": "069ceb7520bb97a7aa819cd9f945d95a4f3a699e4b50365c79589e7890e9dd7e",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam3/mediapipe_biomechanical_angles.csv",
+          "size": 91676,
+          "sha256": "8d9271c1df040e7a8bf432f7911e22c767feebf86c6765944ad0d3856beb41f5",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam3/lab_knee_angles.csv",
+          "size": 114030,
+          "sha256": "872574d28d53bc67ce9d894d39b2526c10c2ae97bf25ee528e956719c5115825",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam3/lab_mot_biomechanical.csv",
+          "size": 130104,
+          "sha256": "69a3a9c039f470e8de30de3ef69620f2ae494907c5d0c40fbcfd41fc9b135e9e",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam3/synchronized_scoring_angles.csv",
+          "size": 61395,
+          "sha256": "d63cb080429c8735f4e29dc52675f5e2e16c47f3ad498553aca57958c9301101",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam3/synchronized_biomechanical_scoring.csv",
+          "size": 172822,
+          "sha256": "85135c7451829566e47ddfd8b997615b5da96c4a10e0b3823efd773a32681e1b",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject8/MarkerData/Mocap/squats1.trc",
+          "size": 2162853,
+          "sha256": "7856db68622543cd145c0681de38b9d3f926a80fc67ad8585cce1b55a65496c3",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject8/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 810509,
+          "sha256": "fec3dfb594ed3545759cfdfdcd8f59c42eaf57bc83a4161148fd1bc551eb56cc",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject8/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+          "size": 20174524,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject8",
+      "camera": "Cam4",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam4/metrics.json",
+          "size": 10990,
+          "sha256": "4e6e836e60f4c7a95d1ccf40f580751c651eb363611cde7bf05697cb65020b9f",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam4/synchronization.json",
+          "size": 356,
+          "sha256": "47252edd6723357135d0be284953bd948f4f04728886e527d2f8dc2473c498b1",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam4/mediapipe_landmarks.csv",
+          "size": 2037366,
+          "sha256": "ffa0d4cb105779e289e7253c6bfc6fca25639434c4c080f16212c45adb55b09f",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam4/mediapipe_landmarks_smoothed.csv",
+          "size": 2019704,
+          "sha256": "17f58dd9a5223b8fdf0644799c429758f0df8103dfa2c37fe3e98c2a444538a6",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam4/mediapipe_knee_angles.csv",
+          "size": 48105,
+          "sha256": "774b9de1e7d119b0fef28070f29465ebf238ebf14bcde7297d552114d2f1b9c7",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam4/mediapipe_biomechanical_angles.csv",
+          "size": 90573,
+          "sha256": "a408a4864ff6c9b63eced91c5b62375607953480487b69190f683792e73c7498",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam4/lab_knee_angles.csv",
+          "size": 114030,
+          "sha256": "872574d28d53bc67ce9d894d39b2526c10c2ae97bf25ee528e956719c5115825",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam4/lab_mot_biomechanical.csv",
+          "size": 130104,
+          "sha256": "69a3a9c039f470e8de30de3ef69620f2ae494907c5d0c40fbcfd41fc9b135e9e",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam4/synchronized_scoring_angles.csv",
+          "size": 61280,
+          "sha256": "4d0b1162fbd894503d9da7aab8df283e4def24689a24c52a28a242e4a10b96bc",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject8/Cam4/synchronized_biomechanical_scoring.csv",
+          "size": 171111,
+          "sha256": "4dab38f56b849701a38895defcb2052cca1833464855f28a1ff207927162eebe",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject8/MarkerData/Mocap/squats1.trc",
+          "size": 2162853,
+          "sha256": "7856db68622543cd145c0681de38b9d3f926a80fc67ad8585cce1b55a65496c3",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject8/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 810509,
+          "sha256": "fec3dfb594ed3545759cfdfdcd8f59c42eaf57bc83a4161148fd1bc551eb56cc",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject8/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+          "size": 17984820,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam0",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam0/metrics.json",
+          "size": 11006,
+          "sha256": "d23c9e4b854f131997dcfa1b9705fd406cd512c1e2628e69419f145aec444560",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam0/synchronization.json",
+          "size": 354,
+          "sha256": "cb2e5b8f9d46680db377aca171ccda9e41c2fd2c7608a22fb3b3782570ec9bae",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam0/mediapipe_landmarks.csv",
+          "size": 2006865,
+          "sha256": "099bbde17c06ce690bc7262c4de83f2ffc3302b59a7cc4ae44dee010aa62b49c",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam0/mediapipe_landmarks_smoothed.csv",
+          "size": 1987383,
+          "sha256": "d9dca6111c9a12ef7f886ea1fc9fe7555fb15f868f92ff6b8b031cb6b751d940",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam0/mediapipe_knee_angles.csv",
+          "size": 47193,
+          "sha256": "f17bac69f9178e7c26eaa0dd0457a301bbe4a90692462fb4066d3537389395e8",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam0/mediapipe_biomechanical_angles.csv",
+          "size": 89502,
+          "sha256": "99209cfac27134faf72df78e5d28036b784a7dc7bff259811846180dffec0d90",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam0/lab_knee_angles.csv",
+          "size": 112161,
+          "sha256": "a0404fdca904323a2247c583d12e9e2ea31ab058cf57c8fd88a859b1382a368c",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam0/lab_mot_biomechanical.csv",
+          "size": 127822,
+          "sha256": "99594212b7836430775acb96a44dc6b5c2f6a2060bc121696d2b307c95b6a92c",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam0/synchronized_scoring_angles.csv",
+          "size": 60155,
+          "sha256": "3e7c881155c2025c242361293303a39c68a48cb30fa63f30bfad2b112e424c6f",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam0/synchronized_biomechanical_scoring.csv",
+          "size": 168682,
+          "sha256": "7323cd423f2c15b5d2094b78f62ce3737f173bfcbbc9229dcc6f6f852c152f48",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject9/MarkerData/Mocap/squats1.trc",
+          "size": 2143284,
+          "sha256": "06c35fb81952eb0651056fbccfa12e757ed8558f30b156063f6180ea4f076c81",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject9/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 798249,
+          "sha256": "c17f106c9b950c00d5c87bad91cf67f70fbfa7e133a82145dbd3dcb9f74fe390",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject9/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+          "size": 17930336,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam1",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam1/metrics.json",
+          "size": 11017,
+          "sha256": "7e749db041368560b8e7a597e76facb29e07ba5cb66c4c5a2b147570282b4e4b",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam1/synchronization.json",
+          "size": 367,
+          "sha256": "71098c82bf51e9d4cdd2d455e44c14598ff64d282fc11eb0b2cf1bd55f4c3b12",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam1/mediapipe_landmarks.csv",
+          "size": 2007884,
+          "sha256": "757130b664f9495e5e6a3ab9094d36c1cbcc1b28d8962304a1088cb3908ba65f",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam1/mediapipe_landmarks_smoothed.csv",
+          "size": 1990842,
+          "sha256": "8ab346a46afd6649e8fa52c67eaabe0284bfbce9646f48f1312adf88eaa1e230",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam1/mediapipe_knee_angles.csv",
+          "size": 47275,
+          "sha256": "1c87d3317a7b6965899317e864120959170c3bafe2cbab42abd428628bceb270",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam1/mediapipe_biomechanical_angles.csv",
+          "size": 89675,
+          "sha256": "bf03557587f7f399269307aeec9caef81e190699650c4642055d177d221dbbd9",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam1/lab_knee_angles.csv",
+          "size": 112161,
+          "sha256": "a0404fdca904323a2247c583d12e9e2ea31ab058cf57c8fd88a859b1382a368c",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam1/lab_mot_biomechanical.csv",
+          "size": 127822,
+          "sha256": "99594212b7836430775acb96a44dc6b5c2f6a2060bc121696d2b307c95b6a92c",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam1/synchronized_scoring_angles.csv",
+          "size": 60255,
+          "sha256": "decba76825239d31a1d2ac4e9b90877e8cde1dbfb3e9eef55d7024bc5eb411a7",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam1/synchronized_biomechanical_scoring.csv",
+          "size": 169404,
+          "sha256": "c8e8e4d56f124058331d7eb44e136d0a319bc6497d678bafd201929503175c0d",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject9/MarkerData/Mocap/squats1.trc",
+          "size": 2143284,
+          "sha256": "06c35fb81952eb0651056fbccfa12e757ed8558f30b156063f6180ea4f076c81",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject9/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 798249,
+          "sha256": "c17f106c9b950c00d5c87bad91cf67f70fbfa7e133a82145dbd3dcb9f74fe390",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject9/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+          "size": 16864618,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam2",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam2/metrics.json",
+          "size": 11012,
+          "sha256": "a0636815fbf4b02b94e971cd5237455ad5ce40e4f4a7e51cd610af3a6b55eb0f",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam2/synchronization.json",
+          "size": 354,
+          "sha256": "1fdb1a864ebdd0d3cf9cbab09942c5528628e9a503eb72bd2718a4abd9efb524",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam2/mediapipe_landmarks.csv",
+          "size": 2016059,
+          "sha256": "43094a920a9ec89d14b39be5c3146056c0cb2500ab9d7f0c7094f0ef80adf4fd",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam2/mediapipe_landmarks_smoothed.csv",
+          "size": 1995473,
+          "sha256": "4e61f5634265b8923503024779f8943b13dcf9bf2483d36ebecd4b638e35ac25",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam2/mediapipe_knee_angles.csv",
+          "size": 47369,
+          "sha256": "3423aeb541c12c580d3f9760be67083a1e3f98aeb97e147c17b65b5125e1b10a",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam2/mediapipe_biomechanical_angles.csv",
+          "size": 90959,
+          "sha256": "328b81324005e6cc6b50af4137a6a85ec0f7d12d32c7bca726d8b7273a784d6d",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam2/lab_knee_angles.csv",
+          "size": 112161,
+          "sha256": "a0404fdca904323a2247c583d12e9e2ea31ab058cf57c8fd88a859b1382a368c",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam2/lab_mot_biomechanical.csv",
+          "size": 127822,
+          "sha256": "99594212b7836430775acb96a44dc6b5c2f6a2060bc121696d2b307c95b6a92c",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam2/synchronized_scoring_angles.csv",
+          "size": 60172,
+          "sha256": "1f59dd05cbd8d0b60c167ac2edf069973355b642ad347cab884cc652a691a38a",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam2/synchronized_biomechanical_scoring.csv",
+          "size": 169788,
+          "sha256": "b3a8aee2e422f551f0aee5fcd63d5a02758b2b8ce7aafe1d64629ada62879a32",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject9/MarkerData/Mocap/squats1.trc",
+          "size": 2143284,
+          "sha256": "06c35fb81952eb0651056fbccfa12e757ed8558f30b156063f6180ea4f076c81",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject9/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 798249,
+          "sha256": "c17f106c9b950c00d5c87bad91cf67f70fbfa7e133a82145dbd3dcb9f74fe390",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject9/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+          "size": 16074738,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam3",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam3/metrics.json",
+          "size": 11021,
+          "sha256": "8d20f99a1034240a56d145e167494bf079ca0280a8860ca1f51ab253975ab594",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam3/synchronization.json",
+          "size": 355,
+          "sha256": "d4cfecb7cda1f66fbd964480f23e13b6f8a1bf336ebddde8dc74dea1b2c153a1",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam3/mediapipe_landmarks.csv",
+          "size": 2017432,
+          "sha256": "3c40b2362ce5f239efa5f5309d308102559830465c248573561ff778bce3fd38",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam3/mediapipe_landmarks_smoothed.csv",
+          "size": 1992410,
+          "sha256": "39ac8fc89d0d62611e0415911c92768b910c91a9bcb7e0c3a4539d10db48231e",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam3/mediapipe_knee_angles.csv",
+          "size": 47232,
+          "sha256": "bbac5889f1cee8532b49d8afaef1730c7da5a6ffab8fe88981aee144b06cd00b",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam3/mediapipe_biomechanical_angles.csv",
+          "size": 90332,
+          "sha256": "986c23f7ec7671e8cf69fb1774a2ddb2d1e02fd1b9eae92e33cc01a0373d16ab",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam3/lab_knee_angles.csv",
+          "size": 112161,
+          "sha256": "a0404fdca904323a2247c583d12e9e2ea31ab058cf57c8fd88a859b1382a368c",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam3/lab_mot_biomechanical.csv",
+          "size": 127822,
+          "sha256": "99594212b7836430775acb96a44dc6b5c2f6a2060bc121696d2b307c95b6a92c",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam3/synchronized_scoring_angles.csv",
+          "size": 59846,
+          "sha256": "1bbec3874a8ae75c4662a08a2909509646b7a0ee1604e5dd9d98099eddde0e01",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam3/synchronized_biomechanical_scoring.csv",
+          "size": 168219,
+          "sha256": "c342cbebaee7668a03257ef3a3b90b7d84651e7b5a0bc157996907c5d2029f1e",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject9/MarkerData/Mocap/squats1.trc",
+          "size": 2143284,
+          "sha256": "06c35fb81952eb0651056fbccfa12e757ed8558f30b156063f6180ea4f076c81",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject9/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 798249,
+          "sha256": "c17f106c9b950c00d5c87bad91cf67f70fbfa7e133a82145dbd3dcb9f74fe390",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject9/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+          "size": 18448304,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject9",
+      "camera": "Cam4",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam4/metrics.json",
+          "size": 11010,
+          "sha256": "eb90a2cbacb9746e8e7db1391426f3f04ab41db35896856d43fd46e47ed19786",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam4/synchronization.json",
+          "size": 355,
+          "sha256": "e9200ce6e878451684f60752c87fb12450c73afe9700db89ebcc51e0c9c6a5aa",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam4/mediapipe_landmarks.csv",
+          "size": 2019741,
+          "sha256": "7e3c7ec160e67e78d37fe24e20730c1f0f3bd1b4cfacfa96952cf4bb9e8d2668",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam4/mediapipe_landmarks_smoothed.csv",
+          "size": 1989792,
+          "sha256": "911552d682499b5697658c7e0074ee53c99126d60a1dfd65559a059d52d78581",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam4/mediapipe_knee_angles.csv",
+          "size": 47162,
+          "sha256": "29539df5c2560fbdafe71d6c0609771f00355e177d4469c5b4a1f00cec9d0381",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam4/mediapipe_biomechanical_angles.csv",
+          "size": 89484,
+          "sha256": "a86cf1ee7c10bd4f0a61c4c1367de2847c51a151986443211540f00e426643fc",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam4/lab_knee_angles.csv",
+          "size": 112161,
+          "sha256": "a0404fdca904323a2247c583d12e9e2ea31ab058cf57c8fd88a859b1382a368c",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam4/lab_mot_biomechanical.csv",
+          "size": 127822,
+          "sha256": "99594212b7836430775acb96a44dc6b5c2f6a2060bc121696d2b307c95b6a92c",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam4/synchronized_scoring_angles.csv",
+          "size": 60140,
+          "sha256": "2d3e791201e13a0cd0a62f99e6df6aa5b76d756a41e8dffeea4c7f16cf8e691d",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject9/Cam4/synchronized_biomechanical_scoring.csv",
+          "size": 168183,
+          "sha256": "e582d29220a22a4e8f64480bb910b1829b139a5e97cd549c474042018bff795d",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject9/MarkerData/Mocap/squats1.trc",
+          "size": 2143284,
+          "sha256": "06c35fb81952eb0651056fbccfa12e757ed8558f30b156063f6180ea4f076c81",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject9/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 798249,
+          "sha256": "c17f106c9b950c00d5c87bad91cf67f70fbfa7e133a82145dbd3dcb9f74fe390",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject9/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+          "size": 19354670,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam0",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam0/metrics.json",
+          "size": 11018,
+          "sha256": "0fa8cadbae12bf3b9adf6912aca0afa0df5f6f739afe4491dc3e181de5e08c2b",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam0/synchronization.json",
+          "size": 356,
+          "sha256": "ff24ce0d0604fb22c25470cf3a79ea1cf635655d2292a289e438e534c16c8f99",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam0/mediapipe_landmarks.csv",
+          "size": 1991285,
+          "sha256": "7fcfa6de3d456c1272364e958131cbc8f50beaeae0f7af8f210766cdc9628198",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam0/mediapipe_landmarks_smoothed.csv",
+          "size": 1974616,
+          "sha256": "adfa9587fb88fb9cb60064772c2c8a7d2b35f585fec8139cd14221cf792c4590",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam0/mediapipe_knee_angles.csv",
+          "size": 46783,
+          "sha256": "7c8e94604551b39dae5a4abd023b42e9e814d4cac69834d2f1137c68acc88152",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam0/mediapipe_biomechanical_angles.csv",
+          "size": 88780,
+          "sha256": "e446e2653c82945850be2b59ebdd278198d50712453dcda24a3c332e0098ba6b",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam0/lab_knee_angles.csv",
+          "size": 111056,
+          "sha256": "dbf5b3b42cf11a47d4caf512c16f09bd294df2af4f56ed16c0bb2d1c73f78edf",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam0/lab_mot_biomechanical.csv",
+          "size": 127514,
+          "sha256": "85b6d7183a9b461b934a1133b7f4a033352578049d64ce814a7837fbe5e114a7",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam0/synchronized_scoring_angles.csv",
+          "size": 59712,
+          "sha256": "3da16f3631e1a4a54db0595b9dcf24a9643be337fbbeac05c54aac87d615c44d",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam0/synchronized_biomechanical_scoring.csv",
+          "size": 167157,
+          "sha256": "338aeecf453a0f5ab6aa180d86d68c28d05933e778c9d92b0734b986782825d7",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject10/MarkerData/Mocap/squats1.trc",
+          "size": 2113019,
+          "sha256": "b6691928e1d1ae71fe8a517a35584bf63461301cd80ac38c56f2637b256f9a1f",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject10/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 790280,
+          "sha256": "2486ff482f2e5cc66b6b8170bf712e70eaef7327e396fbd5833189eedb4e4ca9",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject10/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+          "size": 17111024,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam1",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam1/metrics.json",
+          "size": 11024,
+          "sha256": "9985028a39061ee08f066f058110ba7c9c83ef881d26163a578a6891222ecfd4",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam1/synchronization.json",
+          "size": 369,
+          "sha256": "f03afd60599e9c1ffe4f77d0b1ee031b008d5c922f5144c2f94a55d1644ce6c4",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam1/mediapipe_landmarks.csv",
+          "size": 1987629,
+          "sha256": "e2729f042253e103fc88fab4c4808b72f48a413cd9443f908944a235d8766a16",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam1/mediapipe_landmarks_smoothed.csv",
+          "size": 1975442,
+          "sha256": "651cef8b76767eebedeb698f3df22e43aa1f01dac6212598eab9b113bf6a56ad",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam1/mediapipe_knee_angles.csv",
+          "size": 46857,
+          "sha256": "41d33e5415b3a2c16aab6a9f8b2f8caba8934db3de0f3ba82c1d65290b6acad3",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam1/mediapipe_biomechanical_angles.csv",
+          "size": 89631,
+          "sha256": "0e3c2054674202533855db9229bbb140f4f6245cff138f9c8b30378fb3b5be0a",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam1/lab_knee_angles.csv",
+          "size": 111056,
+          "sha256": "dbf5b3b42cf11a47d4caf512c16f09bd294df2af4f56ed16c0bb2d1c73f78edf",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam1/lab_mot_biomechanical.csv",
+          "size": 127514,
+          "sha256": "85b6d7183a9b461b934a1133b7f4a033352578049d64ce814a7837fbe5e114a7",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam1/synchronized_scoring_angles.csv",
+          "size": 59595,
+          "sha256": "95392382cdbe7f39f107c30356560d0ed69af1b2d84432dfdf49cbb456be75e5",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam1/synchronized_biomechanical_scoring.csv",
+          "size": 167380,
+          "sha256": "f51db69ca442b284fea92871e11354d5879a6305e6cdc3e8287f0194c6aa8dbd",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject10/MarkerData/Mocap/squats1.trc",
+          "size": 2113019,
+          "sha256": "b6691928e1d1ae71fe8a517a35584bf63461301cd80ac38c56f2637b256f9a1f",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject10/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 790280,
+          "sha256": "2486ff482f2e5cc66b6b8170bf712e70eaef7327e396fbd5833189eedb4e4ca9",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject10/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+          "size": 17088558,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam2",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam2/metrics.json",
+          "size": 11001,
+          "sha256": "ece7f0d813482f1c2c2caa888d03288da26f90df8b523df6d184906300b62145",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam2/synchronization.json",
+          "size": 356,
+          "sha256": "0b77d51f85f50a948a9fc103d03368faaab0b6dc2d6586bd52f420a39a0d08eb",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam2/mediapipe_landmarks.csv",
+          "size": 1996315,
+          "sha256": "4534193f3ee163742df3e5966ef0cde24ec40fcd224dfade229e4a7a04bdf5f5",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam2/mediapipe_landmarks_smoothed.csv",
+          "size": 1980514,
+          "sha256": "ad69a14499ba22a8dd23253bb9f6c069e366d4c9fe4c2e654380783d02fdc653",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam2/mediapipe_knee_angles.csv",
+          "size": 46749,
+          "sha256": "1759c8f445707350bb589c33b370ba31108d4d22763379f7731158e40ac98ccb",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam2/mediapipe_biomechanical_angles.csv",
+          "size": 89866,
+          "sha256": "977fd6a451479fa33855e458903547bf8aff97a2315c1dd02178944115589f6f",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam2/lab_knee_angles.csv",
+          "size": 111056,
+          "sha256": "dbf5b3b42cf11a47d4caf512c16f09bd294df2af4f56ed16c0bb2d1c73f78edf",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam2/lab_mot_biomechanical.csv",
+          "size": 127514,
+          "sha256": "85b6d7183a9b461b934a1133b7f4a033352578049d64ce814a7837fbe5e114a7",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam2/synchronized_scoring_angles.csv",
+          "size": 59351,
+          "sha256": "8aaa5f92bd5f133ee00df25669bdbd8afa73380dd425ba9b28168768f65d01db",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam2/synchronized_biomechanical_scoring.csv",
+          "size": 167367,
+          "sha256": "28301b73d672a3f1f823663c073225792b91b9bf2a1c5049264024ae24946171",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject10/MarkerData/Mocap/squats1.trc",
+          "size": 2113019,
+          "sha256": "b6691928e1d1ae71fe8a517a35584bf63461301cd80ac38c56f2637b256f9a1f",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject10/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 790280,
+          "sha256": "2486ff482f2e5cc66b6b8170bf712e70eaef7327e396fbd5833189eedb4e4ca9",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject10/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+          "size": 15426420,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam3",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam3/metrics.json",
+          "size": 11009,
+          "sha256": "2bb940e2f090301f9637837e1828850d1e41314dd102ba482847f47512306240",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam3/synchronization.json",
+          "size": 356,
+          "sha256": "46a7087eb63cb5321b5617462e25f22e068fa8ca3671e3c309d2b39814b1f1b4",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam3/mediapipe_landmarks.csv",
+          "size": 1998214,
+          "sha256": "800a24d63ad8502b13545da84e823115f52aed24860659222c73697b6bd8d4aa",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam3/mediapipe_landmarks_smoothed.csv",
+          "size": 1977489,
+          "sha256": "2cb305ae690545206dd4890132351a91aa3ec00ecf74aebd1a78f1b8bd68ac4a",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam3/mediapipe_knee_angles.csv",
+          "size": 46826,
+          "sha256": "2629f646c3ca01618aa1b924f6b194fc2fbff7f856b5c648f4fd7aa48a4b3e19",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam3/mediapipe_biomechanical_angles.csv",
+          "size": 88847,
+          "sha256": "373a0b0d8a976d864e1c93364a413049cf20f623136c30e87f896593e3ba95e5",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam3/lab_knee_angles.csv",
+          "size": 111056,
+          "sha256": "dbf5b3b42cf11a47d4caf512c16f09bd294df2af4f56ed16c0bb2d1c73f78edf",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam3/lab_mot_biomechanical.csv",
+          "size": 127514,
+          "sha256": "85b6d7183a9b461b934a1133b7f4a033352578049d64ce814a7837fbe5e114a7",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam3/synchronized_scoring_angles.csv",
+          "size": 59724,
+          "sha256": "46718a79e09c6199cc87e62077009a6ee5b231ce01f5ca218a760e0e61e17931",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam3/synchronized_biomechanical_scoring.csv",
+          "size": 167234,
+          "sha256": "783812f9638765a94d10e3e3dc6048ad6c866123b4564d1324856612dac23e25",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject10/MarkerData/Mocap/squats1.trc",
+          "size": 2113019,
+          "sha256": "b6691928e1d1ae71fe8a517a35584bf63461301cd80ac38c56f2637b256f9a1f",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject10/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 790280,
+          "sha256": "2486ff482f2e5cc66b6b8170bf712e70eaef7327e396fbd5833189eedb4e4ca9",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject10/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+          "size": 15705828,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject10",
+      "camera": "Cam4",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam4/metrics.json",
+          "size": 11002,
+          "sha256": "f5deb4c74ed481f4d0000c26b5729a57f32f386e8a590ac2927f0e00fd2f063d",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam4/synchronization.json",
+          "size": 356,
+          "sha256": "e3501563d90548d05b8bb9e55e246353a2f6dace9aeb8e8279c6c09ff47c2ae9",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam4/mediapipe_landmarks.csv",
+          "size": 2009522,
+          "sha256": "5b223d23f4720dbe4a8cda943ea938341bde65c76597f5a4dfb6a60d58017950",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam4/mediapipe_landmarks_smoothed.csv",
+          "size": 1978951,
+          "sha256": "e3007c5670424308e44094fb62e3e4c02a519efcd27fd4925a5c9184609aae18",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam4/mediapipe_knee_angles.csv",
+          "size": 46853,
+          "sha256": "d9580f67b0a48a7dfb3377cfc54a4d8324ab52c88fd33464f215d54dea7a6395",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam4/mediapipe_biomechanical_angles.csv",
+          "size": 88789,
+          "sha256": "a37a5700d9c42e3b0879749e93282f8e7c9da50697956c65bf266c13a44e8d5e",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam4/lab_knee_angles.csv",
+          "size": 111056,
+          "sha256": "dbf5b3b42cf11a47d4caf512c16f09bd294df2af4f56ed16c0bb2d1c73f78edf",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam4/lab_mot_biomechanical.csv",
+          "size": 127514,
+          "sha256": "85b6d7183a9b461b934a1133b7f4a033352578049d64ce814a7837fbe5e114a7",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam4/synchronized_scoring_angles.csv",
+          "size": 59753,
+          "sha256": "fe2c2ad4ffefdf97fc304e961700ef2a6e54eaa1a58cc842740729d8237ac424",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject10/Cam4/synchronized_biomechanical_scoring.csv",
+          "size": 167185,
+          "sha256": "493c9d911519704ec3c120082ba515289e9781b97b28db460ef0faaa1ab9fdd8",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject10/MarkerData/Mocap/squats1.trc",
+          "size": 2113019,
+          "sha256": "b6691928e1d1ae71fe8a517a35584bf63461301cd80ac38c56f2637b256f9a1f",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject10/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 790280,
+          "sha256": "2486ff482f2e5cc66b6b8170bf712e70eaef7327e396fbd5833189eedb4e4ca9",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject10/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+          "size": 17845636,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam0",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam0/metrics.json",
+          "size": 11017,
+          "sha256": "11ae404c6727fe56ce1dfa610f90d7ffa2cb3d2e4e834f581643654c5161eac4",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam0/synchronization.json",
+          "size": 368,
+          "sha256": "c91865922373bd470782aec0b807f87dd7f2ca52da61becddf762dc7147099cd",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam0/mediapipe_landmarks.csv",
+          "size": 2066207,
+          "sha256": "5afdd8be32c3b4cf1900e582b56c601fb9cceeb8a6d8e6c49c4b827399f9cbbc",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam0/mediapipe_landmarks_smoothed.csv",
+          "size": 2046421,
+          "sha256": "012539f74504aa1865ed427c623e9b5ef88c3de54ce7464b84599c28fb05a530",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam0/mediapipe_knee_angles.csv",
+          "size": 48551,
+          "sha256": "0f272013902f1ac442b04531a07b6fc385fc2170fdb3561a2495179a3097fe8d",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam0/mediapipe_biomechanical_angles.csv",
+          "size": 91754,
+          "sha256": "cb7d7a7b8bc28a044b28209221fabf580d4b023b5a21d17bf6d8dcac41765916",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam0/lab_knee_angles.csv",
+          "size": 116172,
+          "sha256": "1d005db5a6ca7e971506097739af6c9df3107ff0f1a827d401f3940c93c7b5f3",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam0/lab_mot_biomechanical.csv",
+          "size": 132759,
+          "sha256": "bfa6eac5ee9d15ece56ec5ba871a6d097565b9db35a75d69baa4412ba506aec7",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam0/synchronized_scoring_angles.csv",
+          "size": 61966,
+          "sha256": "fdc064b7860996ee6e86cc63809c7824685a8e5cde6bf851ff3c7ed202c209a0",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam0/synchronized_biomechanical_scoring.csv",
+          "size": 173508,
+          "sha256": "e2b884327339aa238fdce9a15a5202f63691621e5a231ccdf566ec4e74a1a9d9",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject11/MarkerData/Mocap/squats1.trc",
+          "size": 2209640,
+          "sha256": "db6df141e4612f5e4a8341ee6e068e7a7a0eafa9449ad795ccec4374d96ebf58",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject11/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 827673,
+          "sha256": "ea2fcaf7c38a58653361e1d9ab67c4f0fea178e91b942ba3a64bf153c887ba3c",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject11/VideoData/Session0/Cam0/squats1/squats1_syncdWithMocap.avi",
+          "size": 17020064,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam1",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam1/metrics.json",
+          "size": 11000,
+          "sha256": "d5fbd7307f289c0a99a683748340b6aafc317469438b93b4debf498adf453b2f",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam1/synchronization.json",
+          "size": 367,
+          "sha256": "10e5c7038bd449eb3a80a32ca89eb41373dfb7d58977cbc0cabb9474c98b0474",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam1/mediapipe_landmarks.csv",
+          "size": 2058991,
+          "sha256": "4df1173c16e56ff1d3b16740f7d65e3fb14e72ab9a705188b5eb9b8aa84b4996",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam1/mediapipe_landmarks_smoothed.csv",
+          "size": 2047354,
+          "sha256": "8dfd5ea49ac84927b34357c62aea0b74362409b39dce9fb37a73def801d46a0e",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam1/mediapipe_knee_angles.csv",
+          "size": 48417,
+          "sha256": "c05b687242b68481e28d8f40df5b19a520ec8532b4a3e04a4f3fc44b5772ce0b",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam1/mediapipe_biomechanical_angles.csv",
+          "size": 92894,
+          "sha256": "e1d4590943f010eb2f910fa3bb53b6d8c1952e8894655672126d918a477ca8c6",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam1/lab_knee_angles.csv",
+          "size": 116172,
+          "sha256": "1d005db5a6ca7e971506097739af6c9df3107ff0f1a827d401f3940c93c7b5f3",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam1/lab_mot_biomechanical.csv",
+          "size": 132759,
+          "sha256": "bfa6eac5ee9d15ece56ec5ba871a6d097565b9db35a75d69baa4412ba506aec7",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam1/synchronized_scoring_angles.csv",
+          "size": 61842,
+          "sha256": "6c4d927a142ba8b6bc79c075a10602f3447fb93ff60f16c437d19fe6438019a3",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam1/synchronized_biomechanical_scoring.csv",
+          "size": 173705,
+          "sha256": "bd1dc0bd1584dba46e87bab90f3130255ceab4bdbe2efe44ce9f1581f847ba32",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject11/MarkerData/Mocap/squats1.trc",
+          "size": 2209640,
+          "sha256": "db6df141e4612f5e4a8341ee6e068e7a7a0eafa9449ad795ccec4374d96ebf58",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject11/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 827673,
+          "sha256": "ea2fcaf7c38a58653361e1d9ab67c4f0fea178e91b942ba3a64bf153c887ba3c",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject11/VideoData/Session0/Cam1/squats1/squats1_syncdWithMocap.avi",
+          "size": 17012976,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam2",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam2/metrics.json",
+          "size": 11016,
+          "sha256": "314a3cd7b76fb875c57053d8b0982acf2cc7c489993849a043ea339c93fd0371",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam2/synchronization.json",
+          "size": 367,
+          "sha256": "e48808ecbf6d4fb73c1ae36a531571270b59a0d10715012df76e32b5fa667b0a",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam2/mediapipe_landmarks.csv",
+          "size": 2069432,
+          "sha256": "7fd4265c25e0d7dbb3c2c7bca775db7282c117af86a52af0a7208b80586fa645",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam2/mediapipe_landmarks_smoothed.csv",
+          "size": 2053008,
+          "sha256": "a7d096e09250e017b608498e7d4a4448f8c777406b6c00f0ace8902cac92bd14",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam2/mediapipe_knee_angles.csv",
+          "size": 48485,
+          "sha256": "01b4f24df16c346757f099e7e8e3844d06bd0af9dbc3347614e66df47a8480b7",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam2/mediapipe_biomechanical_angles.csv",
+          "size": 93328,
+          "sha256": "87dbb6999d3a4508ea6c24c88752ed84290f33d02c338f918075a551bd3f4388",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam2/lab_knee_angles.csv",
+          "size": 116172,
+          "sha256": "1d005db5a6ca7e971506097739af6c9df3107ff0f1a827d401f3940c93c7b5f3",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam2/lab_mot_biomechanical.csv",
+          "size": 132759,
+          "sha256": "bfa6eac5ee9d15ece56ec5ba871a6d097565b9db35a75d69baa4412ba506aec7",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam2/synchronized_scoring_angles.csv",
+          "size": 61861,
+          "sha256": "8c9467c81fd462dd057427b958f3df2296762139b7e188e2cbc2baebfb4f9c3b",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam2/synchronized_biomechanical_scoring.csv",
+          "size": 174471,
+          "sha256": "a3df7877894b4c8c5253a748bff4bf0c2bbfa66ce678b85b82ae5b0663183588",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject11/MarkerData/Mocap/squats1.trc",
+          "size": 2209640,
+          "sha256": "db6df141e4612f5e4a8341ee6e068e7a7a0eafa9449ad795ccec4374d96ebf58",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject11/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 827673,
+          "sha256": "ea2fcaf7c38a58653361e1d9ab67c4f0fea178e91b942ba3a64bf153c887ba3c",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject11/VideoData/Session0/Cam2/squats1/squats1_syncdWithMocap.avi",
+          "size": 15489382,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam3",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam3/metrics.json",
+          "size": 11015,
+          "sha256": "f67a617b63ba058b916a386a4e236886be90a479f92b45c5f36a96fabdd3e85b",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam3/synchronization.json",
+          "size": 352,
+          "sha256": "e1a075c391fab50a73d9c507ea2f0e9b9ab2d49015922a05abb6f3b6bd24d4d6",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam3/mediapipe_landmarks.csv",
+          "size": 2068235,
+          "sha256": "d1e1016d068498705017518cbda3ee8948da8247ba052ae93f27d62417a21410",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam3/mediapipe_landmarks_smoothed.csv",
+          "size": 2048947,
+          "sha256": "977460be76e9191468bb421b840ada43f5b2543bd2241dac321ae2bfdbd6ab17",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam3/mediapipe_knee_angles.csv",
+          "size": 48411,
+          "sha256": "1e98e72afed30d8d8c75bee14b4b9ab6f1dddc03487cebb6ddbe5c08bf4df02b",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam3/mediapipe_biomechanical_angles.csv",
+          "size": 92811,
+          "sha256": "8539a2a1d2a6fdf850a15f39350f7b1d9d9e95708c290e940f84f864c4372bf1",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam3/lab_knee_angles.csv",
+          "size": 116172,
+          "sha256": "1d005db5a6ca7e971506097739af6c9df3107ff0f1a827d401f3940c93c7b5f3",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam3/lab_mot_biomechanical.csv",
+          "size": 132759,
+          "sha256": "bfa6eac5ee9d15ece56ec5ba871a6d097565b9db35a75d69baa4412ba506aec7",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam3/synchronized_scoring_angles.csv",
+          "size": 62042,
+          "sha256": "e257734e6d18011921b5fb3910b521b5dd3204788fa2a2773610757b973d8955",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam3/synchronized_biomechanical_scoring.csv",
+          "size": 173879,
+          "sha256": "5973849b7cc567c97f040ff9238a71d12894e609b806f1edb98ec757d0f54b55",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject11/MarkerData/Mocap/squats1.trc",
+          "size": 2209640,
+          "sha256": "db6df141e4612f5e4a8341ee6e068e7a7a0eafa9449ad795ccec4374d96ebf58",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject11/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 827673,
+          "sha256": "ea2fcaf7c38a58653361e1d9ab67c4f0fea178e91b942ba3a64bf153c887ba3c",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject11/VideoData/Session0/Cam3/squats1/squats1_syncdWithMocap.avi",
+          "size": 16615272,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    },
+    {
+      "subject": "subject11",
+      "camera": "Cam4",
+      "sources": {
+        "metrics.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam4/metrics.json",
+          "size": 11020,
+          "sha256": "234e2615f436d5f7c803a3cb84ac98db7da4340430caa93e93bb3f6086d6e54e",
+          "optional_for_numerical_tests": false
+        },
+        "synchronization.json": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam4/synchronization.json",
+          "size": 367,
+          "sha256": "f303c4110bd4db9fa690b783a26f7e496a0fad6c1017c65a17f3e63ad3b766bb",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam4/mediapipe_landmarks.csv",
+          "size": 2079627,
+          "sha256": "1089927ad63ca88646b000996c72f795a59c6a0b3b50a327061e45f8d566d05c",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_landmarks_smoothed.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam4/mediapipe_landmarks_smoothed.csv",
+          "size": 2050949,
+          "sha256": "3766e6717944e3f4383104230399e3180b311089b085a86280c504016b4d4fe1",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam4/mediapipe_knee_angles.csv",
+          "size": 48405,
+          "sha256": "22909505f21ecd4bbffde0dde03d8de833cf7b5d99c10987b9268a5284936030",
+          "optional_for_numerical_tests": false
+        },
+        "mediapipe_biomechanical_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam4/mediapipe_biomechanical_angles.csv",
+          "size": 91873,
+          "sha256": "856e868d925bfb0f9d4752e4c4b08ec82d140cf82ad040bd55768e45ea9bdddb",
+          "optional_for_numerical_tests": false
+        },
+        "lab_knee_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam4/lab_knee_angles.csv",
+          "size": 116172,
+          "sha256": "1d005db5a6ca7e971506097739af6c9df3107ff0f1a827d401f3940c93c7b5f3",
+          "optional_for_numerical_tests": false
+        },
+        "lab_mot_biomechanical.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam4/lab_mot_biomechanical.csv",
+          "size": 132759,
+          "sha256": "bfa6eac5ee9d15ece56ec5ba871a6d097565b9db35a75d69baa4412ba506aec7",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_scoring_angles.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam4/synchronized_scoring_angles.csv",
+          "size": 62136,
+          "sha256": "148bca595e8be6a3fdb3aa453c6e726fcaccd320a7a2d149317c2b1ff83cd648",
+          "optional_for_numerical_tests": false
+        },
+        "synchronized_biomechanical_scoring.csv": {
+          "path": "outputs/lab_validation/v4/squats1/subject11/Cam4/synchronized_biomechanical_scoring.csv",
+          "size": 174059,
+          "sha256": "7f02e32fe719780fc088ab0a92a6a2e846ebfff547d1e16b237cb36904829050",
+          "optional_for_numerical_tests": false
+        },
+        "trc": {
+          "path": "LabValidation_withVideos/subject11/MarkerData/Mocap/squats1.trc",
+          "size": 2209640,
+          "sha256": "db6df141e4612f5e4a8341ee6e068e7a7a0eafa9449ad795ccec4374d96ebf58",
+          "optional_for_numerical_tests": true
+        },
+        "mot": {
+          "path": "LabValidation_withVideos/subject11/OpenSimData/Video/OpenPose_highAccuracy/2-cameras/IK/squats1.mot",
+          "size": 827673,
+          "sha256": "ea2fcaf7c38a58653361e1d9ab67c4f0fea178e91b942ba3a64bf153c887ba3c",
+          "optional_for_numerical_tests": true
+        },
+        "video": {
+          "path": "LabValidation_withVideos/subject11/VideoData/Session0/Cam4/squats1/squats1_syncdWithMocap.avi",
+          "size": 21459198,
+          "sha256": null,
+          "optional_for_numerical_tests": true
+        }
+      }
+    }
+  ],
+  "pair_count": 45,
+  "qc_manifest_path": "outputs/secondary_analyses/lab_validation_sync_qc/qc_exclusion_manifest.json",
+  "qc_manifest_sha256": "cf1e7e2017473f1bf47335429feb0d00254fe5798679acbf586840468a68930c"
+}

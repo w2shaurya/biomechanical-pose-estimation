@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "analysis": "table4_parity",
+  "rows": [
+    {
+      "geometry": "straight_on",
+      "measurement": "right_knee",
+      "subset": "complete_icc",
+      "n": 20,
+      "df": 40,
+      "saved_RC": 18.025927129503565,
+      "reconstructed_RC": 18.025927129503565,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "straight_on",
+      "measurement": "right_knee",
+      "subset": "available_2plus",
+      "n": 21,
+      "df": 41,
+      "saved_RC": 18.53085150784351,
+      "reconstructed_RC": 18.53085150784351,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "straight_on",
+      "measurement": "left_knee",
+      "subset": "complete_icc",
+      "n": 20,
+      "df": 40,
+      "saved_RC": 20.16470667121397,
+      "reconstructed_RC": 20.16470667121397,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "straight_on",
+      "measurement": "left_knee",
+      "subset": "available_2plus",
+      "n": 21,
+      "df": 41,
+      "saved_RC": 20.733927118407163,
+      "reconstructed_RC": 20.733927118407163,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "straight_on",
+      "measurement": "right_hip",
+      "subset": "complete_icc",
+      "n": 20,
+      "df": 40,
+      "saved_RC": 25.938237676163528,
+      "reconstructed_RC": 25.938237676163528,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "straight_on",
+      "measurement": "right_hip",
+      "subset": "available_2plus",
+      "n": 21,
+      "df": 41,
+      "saved_RC": 26.490110439975094,
+      "reconstructed_RC": 26.490110439975094,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "straight_on",
+      "measurement": "left_hip",
+      "subset": "complete_icc",
+      "n": 20,
+      "df": 40,
+      "saved_RC": 25.749359637791315,
+      "reconstructed_RC": 25.749359637791315,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "straight_on",
+      "measurement": "left_hip",
+      "subset": "available_2plus",
+      "n": 21,
+      "df": 41,
+      "saved_RC": 26.477651941678946,
+      "reconstructed_RC": 26.477651941678946,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "straight_on",
+      "measurement": "trunk_inclination",
+      "subset": "complete_icc",
+      "n": 20,
+      "df": 40,
+      "saved_RC": 1.4966043046785928,
+      "reconstructed_RC": 1.4966043046785928,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "straight_on",
+      "measurement": "trunk_inclination",
+      "subset": "available_2plus",
+      "n": 21,
+      "df": 41,
+      "saved_RC": 1.526336980401048,
+      "reconstructed_RC": 1.526336980401048,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "straight_on",
+      "measurement": "squat_depth",
+      "subset": "complete_icc",
+      "n": 20,
+      "df": 40,
+      "saved_RC": 0.043009215233558884,
+      "reconstructed_RC": 0.043009215233558884,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "straight_on",
+      "measurement": "squat_depth",
+      "subset": "available_2plus",
+      "n": 21,
+      "df": 41,
+      "saved_RC": 0.042487010816256214,
+      "reconstructed_RC": 0.042487010816256214,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "45_degree",
+      "measurement": "right_knee",
+      "subset": "complete_icc",
+      "n": 19,
+      "df": 38,
+      "saved_RC": 7.383605128441233,
+      "reconstructed_RC": 7.383605128441233,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "45_degree",
+      "measurement": "right_knee",
+      "subset": "available_2plus",
+      "n": 19,
+      "df": 38,
+      "saved_RC": 7.383605128441233,
+      "reconstructed_RC": 7.383605128441233,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "45_degree",
+      "measurement": "left_knee",
+      "subset": "complete_icc",
+      "n": 19,
+      "df": 38,
+      "saved_RC": 6.738382545045688,
+      "reconstructed_RC": 6.738382545045688,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "45_degree",
+      "measurement": "left_knee",
+      "subset": "available_2plus",
+      "n": 19,
+      "df": 38,
+      "saved_RC": 6.738382545045688,
+      "reconstructed_RC": 6.738382545045688,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "45_degree",
+      "measurement": "right_hip",
+      "subset": "complete_icc",
+      "n": 19,
+      "df": 38,
+      "saved_RC": 7.0045435846792365,
+      "reconstructed_RC": 7.0045435846792365,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "45_degree",
+      "measurement": "right_hip",
+      "subset": "available_2plus",
+      "n": 19,
+      "df": 38,
+      "saved_RC": 7.0045435846792365,
+      "reconstructed_RC": 7.0045435846792365,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "45_degree",
+      "measurement": "left_hip",
+      "subset": "complete_icc",
+      "n": 19,
+      "df": 38,
+      "saved_RC": 6.992018116446553,
+      "reconstructed_RC": 6.992018116446553,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "45_degree",
+      "measurement": "left_hip",
+      "subset": "available_2plus",
+      "n": 19,
+      "df": 38,
+      "saved_RC": 6.992018116446553,
+      "reconstructed_RC": 6.992018116446553,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "45_degree",
+      "measurement": "trunk_inclination",
+      "subset": "complete_icc",
+      "n": 19,
+      "df": 38,
+      "saved_RC": 3.7374841749600387,
+      "reconstructed_RC": 3.7374841749600387,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "45_degree",
+      "measurement": "trunk_inclination",
+      "subset": "available_2plus",
+      "n": 19,
+      "df": 38,
+      "saved_RC": 3.7374841749600387,
+      "reconstructed_RC": 3.7374841749600387,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "45_degree",
+      "measurement": "squat_depth",
+      "subset": "complete_icc",
+      "n": 19,
+      "df": 38,
+      "saved_RC": 0.04195760835240905,
+      "reconstructed_RC": 0.04195760835240905,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "geometry": "45_degree",
+      "measurement": "squat_depth",
+      "subset": "available_2plus",
+      "n": 19,
+      "df": 38,
+      "saved_RC": 0.04195760835240905,
+      "reconstructed_RC": 0.04195760835240905,
+      "maximum_absolute_difference": 0.0
+    }
+  ]
+}

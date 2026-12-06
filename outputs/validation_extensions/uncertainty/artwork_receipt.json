@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "stage": "artwork",
+  "files": {
+    "outputs/validation_extensions/uncertainty/lab_uncertainty_holdout_publication.png": "99cbea6cbd0fe90c40cd321f7c5fbb79a3e8dd8e7464ff78eddfdeed79d76d11",
+    "outputs/validation_extensions/uncertainty/figure_verification.json": "e99e6fe410554291147450ac4698dc4d014713a505d00e3dbb2d52adb9b11af4",
+    "outputs/validation_extensions/uncertainty/figure_data.json": "243d0d07d30cab560319e757d0d5d4dc2778865c304e245dee0cedde875cf113"
+  },
+  "statistical_core_sha256": "75b8abe67cde4540bf063e2f48d2aec8bbb0b4c3bcafcd27ff3434496e88908b",
+  "implementation_sha256": {
+    "tools/secondary_analysis/analyze_uncertainty_holdout.py": "8dd30e81dc7c778f78cec3249661525f1bed83b6774ccc268a3fd00c0d73174d",
+    "tools/secondary_analysis/test_uncertainty_holdout.py": "97be937b4d5360a1330ff6c4096d9037a06fb302406d781398e5458adfec3cd4"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "protocol_id": "coordinate_representation_v2",
+  "status": "passed",
+  "component_tests": {
+    "phase": "component",
+    "public_numerical": false,
+    "tests_run": 62,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "seconds": 27.768122900044546,
+    "diagnostics_and_raw_access_blocked": false,
+    "implementation_sha256": {
+      "tools/secondary_analysis/analyze_lab_coordinates.py": "c82100fc1484448ddb660109112db3ba81ac14f06179078e92f44b6ec8a41175",
+      "tools/secondary_analysis/test_lab_coordinates.py": "e283a5cc31e22f9138b7690e55c2179a38e40598f88a830431502e8aa3b515a3"
+    },
+    "prepare_receipt_sha256": "568404de2787187cd629814c3219341e0844fb405805d6592df17db4ce8e0f75"
+  },
+  "coordinate_preflight": {
+    "phase": "preflight",
+    "public_numerical": false,
+    "tests_run": 54,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "seconds": 18.503885500016622,
+    "diagnostics_and_raw_access_blocked": false
+  },
+  "coordinate_pilot": {
+    "phase": "pilot",
+    "public_numerical": false,
+    "tests_run": 61,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "seconds": 29.525101499981247,
+    "diagnostics_and_raw_access_blocked": false
+  },
+  "coordinate_final": {
+    "phase": "final",
+    "public_numerical": false,
+    "tests_run": 75,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "seconds": 263.24761959991883,
+    "diagnostics_and_raw_access_blocked": false
+  },
+  "public_numerical": {
+    "phase": "final",
+    "public_numerical": true,
+    "tests_run": 75,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "passed": true,
+    "seconds": 264.630419800058,
+    "diagnostics_and_raw_access_blocked": true
+  },
+  "method1_maximum_trial_metric_difference": 2.842170943040401e-14,
+  "method1_maximum_view_difference": 1.4210854715202004e-14,
+  "method1_maximum_camera_balanced_difference": 7.105427357601002e-15,
+  "figure": {
+    "minimum_font_points": 9.0,
+    "clipped_text": [],
+    "text_overlaps": [],
+    "zero_clipping": true,
+    "zero_text_overlap": true,
+    "pixels": [
+      1833,
+      2280
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "inches": [
+      6.11,
+      7.6
+    ],
+    "axis_title_points": 10,
+    "panel_title_points": 10,
+    "tick_points": 9,
+    "legend_points": 9,
+    "font_family": "DejaVu Sans",
+    "bbox_inches": null
+  },
+  "extraction": {
+    "pairs": 45,
+    "frames": 34195,
+    "all_passed": true,
+    "maximum_XYZ_difference": 2.220446049250313e-16,
+    "maximum_visibility_difference": 1.1102230246251565e-16,
+    "NaN_masks_exact": true
+  },
+  "integrity": {
+    "preexisting_files": 24664,
+    "hashed_files": 10989,
+    "session_a_files": 642,
+    "modified_existing_paths": [
+      "tools/secondary_analysis/analyze_lab_coordinates.py",
+      "tools/secondary_analysis/test_lab_coordinates.py"
+    ],
+    "unauthorized_changes": []
+  },
+  "public_dependencies": {
+    "outputs/validation_extensions/coordinates/v2/protocol.json": "51e4957ec6bf8221196ec66d1feffb3c6cc3dfa33b559a54c525dd13c15aefb4",
+    "outputs/validation_extensions/coordinates/v2/coordinate_handoff.json": "5a4d022cca91f0ebaad3ca89aa7bde9696adc8a4cfe7d2f42e3695cfcee1146e",
+    "outputs/validation_extensions/coordinates/v2/finalize_receipt.json": "de7aaceaf645bee5b9c704fc701ffb6b703a12ce6ae8e5041f51a47fa70c58a8",
+    "outputs/validation_extensions/coordinates/v2/method1_baseline_parity.json": "144cc40cb09911da7431a0eb100fee374e5ea91fe5f9c294a3505a03fac3cc17",
+    "outputs/validation_extensions/coordinates/v2/manuscript_results.md": "faf2454f36f686877a9c255fc238a34e8d967bee3df9d29d01d63c7f3b70355c"
+  },
+  "provenance_policy": {
+    "diagnostics_required_for_numerical_replay": false,
+    "videos_required_for_numerical_replay": false
+  },
+  "optional_local_provenance": {
+    "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/final_coordinate_tests_1796272005484275600.json": {
+      "sha256": "d602ff43e591e9a44ced1d4b04e4e3a27fd5bb8f3307ce7051463dade73e9d36",
+      "scope": "local_only",
+      "required": false
+    },
+    "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/final_public_coordinate_tests_1796272006866901900.json": {
+      "sha256": "3d1ef83f60f0a1b338d631998f6bb9e67b8b51cbf8a479f262f68196c8010865",
+      "scope": "local_only",
+      "required": false
+    },
+    "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/integrity_before.json": {
+      "sha256": "32a6386329bf2256edb02e13aef440f0b24f471f87907be2a2e8ddf736815830",
+      "scope": "local_only",
+      "required": false
+    },
+    "diagnostics/validation_extensions_coordinates/v2_20261203T020641Z/integrity_after.json": {
+      "sha256": "2c97da0f392e7d5ca348ffabb1758ba899f1cc1766aeb11cf2133ee94300eff6",
+      "scope": "local_only",
+      "required": false
+    }
+  },
+  "full_pytest": "deferred to v1.1.0 release verification"
+}

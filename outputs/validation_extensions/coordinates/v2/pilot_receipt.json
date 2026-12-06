@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "stage": "pilot",
+  "files": {
+    "outputs/validation_extensions/coordinates/v2/pilot_report.json": "4555eebffd288ce3368e150ade6a5ba6c0e996fcabdedcc63031095cc31ae704",
+    "outputs/validation_extensions/coordinates/v2/pilot_summary.csv": "cad7d33d1418d8104fc49c1acdecb8a19c56cbe0c26ae5737b398b536b69cd49",
+    "outputs/validation_extensions/coordinates/v2/subject2_Cam0_receipt.json": "511e47187fc6a57f81c487177d1217af0f167a8fdac8a154a141b073137ee29c",
+    "outputs/validation_extensions/coordinates/v2/subject2_Cam1_receipt.json": "523ab0f54e6548cdb3962cc16dc2aa259946d3db57e8b246c1a672b3f4964d11",
+    "outputs/validation_extensions/coordinates/v2/subject2_Cam2_receipt.json": "ea51eda5306ed848193446bda0cb71f0279b4f4c5a88996d048b701c55aca6c4",
+    "outputs/validation_extensions/coordinates/v2/subject2_Cam3_receipt.json": "5b9214179687635828821e4c4810020e4bda8011b8fedd9adfc045ffd6496a45",
+    "outputs/validation_extensions/coordinates/v2/subject2_Cam4_receipt.json": "ed793a62627d68eddfb9dde7b9758c8b702267c6d25186090f58b4d47e438634"
+  },
+  "implementation_sha256": {
+    "tools/secondary_analysis/analyze_lab_coordinates.py": "c82100fc1484448ddb660109112db3ba81ac14f06179078e92f44b6ec8a41175",
+    "tools/secondary_analysis/test_lab_coordinates.py": "e283a5cc31e22f9138b7690e55c2179a38e40598f88a830431502e8aa3b515a3"
+  }
+}

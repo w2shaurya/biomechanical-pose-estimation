@@ -1,0 +1,48 @@
+{
+  "required_public_dependencies": {
+    "outputs/secondary_analyses/student_cohort/absolute_peak_repeatability.json": "044aaf9ded1255c42ecdb7c73c3a22828544116aec8a1a018261ea426bf73c16",
+    "outputs/secondary_analyses/student_cohort/absolute_peak_repeatability.csv": "9204ceb2c47d4c117654326e4b866534abfb455e48e43b4f1b0df48615fb4a0d",
+    "outputs/secondary_analyses/student_cohort/whole_clip_holdout.json": "5b6dc0d9967cae6eafe8434ca5a0e4be39361e4dce9c62f56227e4191e771cf2",
+    "outputs/secondary_analyses/student_cohort/whole_clip_holdout.csv": "86ebed82b80155afe324618c8dd320e90fcf0267cff35ab0d8029cab9a87dd2c",
+    "outputs/statistical_analysis/participant1/repeatability.json": "3a8761d67591918684bb462e70180039e9037804af8a1b9dcb3c89d9e368bb96",
+    "outputs/statistical_analysis/participant2/repeatability.json": "18e43904d94653517433a7182177dc752a686d34626b07de28b7221168f75b8b",
+    "outputs/statistical_analysis/participant3/repeatability.json": "3b5423265bba430c3d47129a3cffe1faf35ea6820fbca895b00e21e7f6f82d96",
+    "outputs/statistical_analysis/participant4/repeatability.json": "916f3357377a6b8ccce61f74a89410841cdb05c1cfd37eea5b7de86e4517f0f1",
+    "outputs/statistical_analysis/participant5/repeatability.json": "55e15b4b465aedf51b58f23fec211156e7dcec1ea79d62e7aa5825d21d41a906",
+    "outputs/statistical_analysis/participant6/repeatability.json": "11371b5dcc5eec2bccd08a0cd41fa96cc698eed601f0d33e63dd78b1d5aff9ea",
+    "outputs/statistical_analysis/participant7/repeatability.json": "e009fa58517012f903e0186fd41dfca15fb1da35b55f267aaf47cbb78ba1faf0",
+    "outputs/statistical_analysis/participant8/repeatability.json": "aa14ccaaf9376f98802acc58ad17d163f0b5770e3014533f9d8e880fd0b604c0",
+    "outputs/statistical_analysis/participant9/repeatability.json": "c60b6813814f4bc69a7254349266cf3817dcd84d3545e9b2be051ec827ef23f4",
+    "outputs/statistical_analysis/participant10/repeatability.json": "86fc2dcb6345050a38bd3a0e24f82fcbfd1e6496a23e53126142e4bf6957e56d",
+    "outputs/statistical_analysis/participant11/repeatability.json": "7209216378c67054c538f009bba917434ec10fef583f994726b12919885d3097",
+    "outputs/statistical_analysis/participant12/repeatability.json": "d363151ba8a7b40dae6f53f5d1a2e6b3fd3f28feb08cf7ea262d93fc7b92b580",
+    "outputs/statistical_analysis/participant13/repeatability.json": "d0deb7f5b6b37dea9d2a82a0cd8e1ce7fb4ed83c602884f8a063d918bb9376dc",
+    "outputs/statistical_analysis/participant14/repeatability.json": "70216a07cff25f0b5f35c2acbedf76225febcbb7804b93003e3dbee4b9f236d6",
+    "outputs/statistical_analysis/participant15/repeatability.json": "77226e62eed39d5a4ed99891a11114f8ab313e41b5c40f832d04a3c869361fb7",
+    "outputs/statistical_analysis/participant16/repeatability.json": "c9ccf3fc3682c2414f5777c00d6093b2ccc5d57eba854d0f65402d9ed0f22638",
+    "outputs/statistical_analysis/participant17/repeatability.json": "5baad3ca54795c24ea74d67d7c3304ca0260e9dde9f62d90435570a94ec46611",
+    "outputs/statistical_analysis/participant18/repeatability.json": "9bfbc645ee40ccbb0ce35acbf48f27381645e7123fae43daac7d5e9c8ea687b4",
+    "outputs/statistical_analysis/participant19/repeatability.json": "4310ce8675c1c935da4b83cf06b6897dc3547b9b4bae55e6be84ef5031537b11",
+    "outputs/statistical_analysis/participant20/repeatability.json": "9e5ecd51d6b69271f393db7fcad077bdcffb77c7bd412a9072ff4e566fd98747",
+    "outputs/statistical_analysis/participant21/repeatability.json": "319fa5aa521c8a5dcdcf34a62595613035df42d623ec82d2e83296afa88715d7",
+    "outputs/publication_summary/cohort_icc_results.json": "50898cbc7317d94ef299325f4c84f6b0ed9609ce0f8f3df68d732cfd3e2d223e",
+    "outputs/secondary_analyses/verification/figure_polish_verification.json": "2741266882fb2b23917a34369e8740f39d0ec6556bed0312cda6c2ab747489e3",
+    "outputs/secondary_analyses/verification/input_manifest.json": "aa156f61584aa8889698263f4585b3a9b3f5a28272c336f94087214cb371a3fd"
+  },
+  "historical_hash_verification": {
+    "analytical_bundles": 4,
+    "production_repeatability_reports": 21,
+    "passed": true
+  },
+  "optional_local_provenance": {
+    "required": false,
+    "local_only": true,
+    "directory": "diagnostics/validation_extensions_field_ci/20261204T062500Z",
+    "integrity_before": "diagnostics/validation_extensions_field_ci/20261204T062500Z/integrity_before.json",
+    "integrity_after": "diagnostics/validation_extensions_field_ci/20261204T062500Z/workspace_integrity.json"
+  },
+  "implementation_provenance": {
+    "tools/secondary_analysis/analyze_field_table4_table5_ci.py": "d2418ce6a7fab9d9a6d09a8bad6e5065c9bee79f6d194cd422bfc0ef1bb9c676",
+    "tools/secondary_analysis/test_field_table4_table5_ci.py": "4ff46d103eecea78a9a592155a1e443a8a74398cad1d1afc23ae0d867808f9cb"
+  }
+}

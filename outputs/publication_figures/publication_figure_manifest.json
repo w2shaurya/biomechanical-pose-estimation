@@ -1,0 +1,1032 @@
+{
+  "schema_version": 1,
+  "run_id": "20261205T170806Z",
+  "selection": "six final revised-manuscript/supplement figures",
+  "figures": [
+    {
+      "filename": "lab_paired_camera_errors_publication.png",
+      "action": "kept",
+      "source": "outputs/publication_figures/lab_paired_camera_errors_publication.png",
+      "source_sha256": "1a006d6952e1bfd2b13a7c59c6ac5f0948806b45a2cd8968817ba37f8030607d",
+      "sha256": "1a006d6952e1bfd2b13a7c59c6ac5f0948806b45a2cd8968817ba37f8030607d",
+      "pixels": [
+        1833,
+        1200
+      ],
+      "inches": [
+        6.11,
+        4.0
+      ],
+      "dpi": 300,
+      "font_family": "DejaVu Sans",
+      "minimum_font_points": 9,
+      "tick_points": 9,
+      "legend_points": 9,
+      "axis_label_points": 10,
+      "panel_title_points": 10,
+      "bbox_inches": null,
+      "layout_verification": "existing sealed publication verification"
+    },
+    {
+      "filename": "student_signed_phase_deviations_publication.png",
+      "action": "kept",
+      "source": "outputs/publication_figures/student_signed_phase_deviations_publication.png",
+      "source_sha256": "b1780e210608494fdf2c2786adddf34e537232764b45359456df0939d466030d",
+      "sha256": "b1780e210608494fdf2c2786adddf34e537232764b45359456df0939d466030d",
+      "pixels": [
+        1833,
+        1680
+      ],
+      "inches": [
+        6.11,
+        5.6
+      ],
+      "dpi": 300,
+      "font_family": "DejaVu Sans",
+      "minimum_font_points": 9,
+      "tick_points": 9,
+      "legend_points": 9,
+      "axis_label_points": 10,
+      "panel_title_points": 10,
+      "bbox_inches": null,
+      "layout_verification": "existing sealed publication verification"
+    },
+    {
+      "filename": "lab_depth_bias_and_range_publication.png",
+      "action": "kept",
+      "source": "outputs/publication_figures/lab_depth_bias_and_range_publication.png",
+      "source_sha256": "55acbdaee23824105aa425343738e3b40fac5e840e9762da4ae4c5657c65b9d1",
+      "sha256": "55acbdaee23824105aa425343738e3b40fac5e840e9762da4ae4c5657c65b9d1",
+      "pixels": [
+        1755,
+        1920
+      ],
+      "inches": [
+        5.85,
+        6.4
+      ],
+      "dpi": 300,
+      "font_family": "DejaVu Sans",
+      "minimum_font_points": 9,
+      "tick_points": 9,
+      "legend_points": 9,
+      "axis_label_points": 10,
+      "panel_title_points": 10,
+      "bbox_inches": null,
+      "layout_verification": "existing sealed publication verification"
+    },
+    {
+      "filename": "smoothing_sensitivity_comparison_publication.png",
+      "action": "rerendered",
+      "source": "outputs/secondary_analyses/lab_validation_sync_qc/figures/smoothing_sensitivity_comparison_qc.png",
+      "source_sha256": "fe62dc099bc54f5adfc9b172afeaf259ebe844b920e2f82645f3222868647df1",
+      "sha256": "1bc86d5bdcbfeb696cbc9b63c23623527793c522b0e3b3ac42537185110fa9a7",
+      "pixels": [
+        1833,
+        2280
+      ],
+      "inches": [
+        6.11,
+        7.6
+      ],
+      "dpi": 300,
+      "font_family": "DejaVu Sans",
+      "minimum_font_points": 9,
+      "tick_points": 9,
+      "legend_points": 9,
+      "axis_label_points": 10,
+      "panel_title_points": 10,
+      "bbox_inches": null,
+      "layout_verification": "measured in this assembly"
+    },
+    {
+      "filename": "lab_coordinate_comparison_publication.png",
+      "action": "copied",
+      "source": "outputs/validation_extensions/coordinates/v2/lab_coordinate_comparison_publication.png",
+      "source_sha256": "449542fc4c2a39c027dbe000740842fb517b840f2093e4c1d03d5c15554b1411",
+      "sha256": "449542fc4c2a39c027dbe000740842fb517b840f2093e4c1d03d5c15554b1411",
+      "pixels": [
+        1833,
+        2280
+      ],
+      "inches": [
+        6.11,
+        7.6
+      ],
+      "dpi": 300,
+      "font_family": "DejaVu Sans",
+      "minimum_font_points": 9,
+      "tick_points": 9,
+      "legend_points": 9,
+      "axis_label_points": 10,
+      "panel_title_points": 10,
+      "bbox_inches": null,
+      "layout_verification": "existing sealed publication verification"
+    },
+    {
+      "filename": "lab_uncertainty_holdout_publication.png",
+      "action": "copied",
+      "source": "outputs/validation_extensions/uncertainty/lab_uncertainty_holdout_publication.png",
+      "source_sha256": "99cbea6cbd0fe90c40cd321f7c5fbb79a3e8dd8e7464ff78eddfdeed79d76d11",
+      "sha256": "99cbea6cbd0fe90c40cd321f7c5fbb79a3e8dd8e7464ff78eddfdeed79d76d11",
+      "pixels": [
+        1833,
+        2280
+      ],
+      "inches": [
+        6.11,
+        7.6
+      ],
+      "dpi": 300,
+      "font_family": "DejaVu Sans",
+      "minimum_font_points": 9,
+      "tick_points": 9,
+      "legend_points": 9,
+      "axis_label_points": 10,
+      "panel_title_points": 10,
+      "bbox_inches": null,
+      "layout_verification": "existing sealed publication verification"
+    }
+  ],
+  "required_public_dependencies": {
+    "outputs/secondary_analyses/lab_validation_sync_qc/lab_smoothing_sensitivity_qc.json": "9801309f02a65e3a828f118d4ad0aeec9d650b77038a641ab2bebc2824627f1c",
+    "outputs/secondary_analyses/smoothing_sensitivity/student_smoothing_sensitivity.json": "30c042c11e55c7f34863d08ec502f19f388d19d861550060cdedfe1a7441629e",
+    "outputs/secondary_analyses/lab_validation_sync_qc/qc_exclusion_manifest.json": "cf1e7e2017473f1bf47335429feb0d00254fe5798679acbf586840468a68930c",
+    "outputs/publication_figures/lab_paired_camera_errors_publication.png": "1a006d6952e1bfd2b13a7c59c6ac5f0948806b45a2cd8968817ba37f8030607d",
+    "outputs/publication_figures/student_signed_phase_deviations_publication.png": "b1780e210608494fdf2c2786adddf34e537232764b45359456df0939d466030d",
+    "outputs/publication_figures/lab_depth_bias_and_range_publication.png": "55acbdaee23824105aa425343738e3b40fac5e840e9762da4ae4c5657c65b9d1",
+    "outputs/validation_extensions/coordinates/v2/lab_coordinate_comparison_publication.png": "449542fc4c2a39c027dbe000740842fb517b840f2093e4c1d03d5c15554b1411",
+    "outputs/validation_extensions/uncertainty/lab_uncertainty_holdout_publication.png": "99cbea6cbd0fe90c40cd321f7c5fbb79a3e8dd8e7464ff78eddfdeed79d76d11",
+    "outputs/secondary_analyses/lab_validation_sync_qc/figures/smoothing_sensitivity_comparison_qc.png": "fe62dc099bc54f5adfc9b172afeaf259ebe844b920e2f82645f3222868647df1",
+    "outputs/secondary_analyses/lab_validation_sync_qc/verification/sync_qc_verification.json": "8444b0291f259f2011160de82569031629f53ff02b962f8aeffdae770f15876c",
+    "outputs/validation_extensions/coordinates/v2/finalize_receipt.json": "de7aaceaf645bee5b9c704fc701ffb6b703a12ce6ae8e5041f51a47fa70c58a8",
+    "outputs/validation_extensions/uncertainty/artwork_receipt.json": "4af69db61670c3abdeb158f109f0c7d93569f5f41535f087ea5c8f70207cbd80"
+  },
+  "optional_local_provenance": {
+    "required": false,
+    "local_only": true,
+    "directory": "diagnostics/publication_figures_final/20261205T170806Z",
+    "historical_publication_receipt": "diagnostics/publication_figures_v1_1_0/verification.json"
+  },
+  "table_s2": {
+    "original": "outputs/secondary_analyses/lab_validation_sync_qc/figures/smoothing_sensitivity_comparison_qc.png",
+    "source_values": "saved JSON, no analysis rerun",
+    "laboratory_aggregation": "saved per-camera subject-balanced means; no regrouping",
+    "laboratory_camera_denominators": {
+      "Cam0": 9,
+      "Cam1": 8,
+      "Cam2": 9,
+      "Cam3": 8,
+      "Cam4": 8
+    },
+    "student_ICC": "fixed-window cohort ICC(A,1), straight-on n=20 and 45-degree n=19",
+    "geometry": {
+      "pixels": [
+        1833,
+        2280
+      ],
+      "inches": [
+        6.11,
+        7.6
+      ],
+      "dpi": 300,
+      "bbox_inches": null,
+      "layout": "3x2",
+      "font_family": "DejaVu Sans",
+      "minimum_font_points": 9.0,
+      "tick_points": 9,
+      "legend_points": 9,
+      "annotation_points": 9,
+      "axis_label_points": 10,
+      "panel_title_points": 10,
+      "zero_clipping": true,
+      "zero_text_overlap": true,
+      "legend_clearance_points": [
+        10.776000000000021,
+        4.769600000000028
+      ],
+      "text_artists": [
+        {
+          "text": "Landmark filter",
+          "points": 10.0,
+          "bounds": [
+            393.2825,
+            1457.3494623655915,
+            712.1575,
+            1499.3494623655915
+          ]
+        },
+        {
+          "text": "Raw",
+          "points": 9.0,
+          "bounds": [
+            244.16318181818184,
+            1553.4494623655914,
+            322.91318181818184,
+            1589.4494623655914
+          ]
+        },
+        {
+          "text": "w7",
+          "points": 9.0,
+          "bounds": [
+            435.6802272727273,
+            1553.4494623655914,
+            490.3052272727273,
+            1589.4494623655914
+          ]
+        },
+        {
+          "text": "w11\nlocked",
+          "points": 9.0,
+          "bounds": [
+            581.7597727272728,
+            1511.8494623655915,
+            703.1347727272728,
+            1589.4494623655914
+          ]
+        },
+        {
+          "text": "w15",
+          "points": 9.0,
+          "bounds": [
+            782.776818181818,
+            1553.4494623655914,
+            861.026818181818,
+            1589.4494623655914
+          ]
+        },
+        {
+          "text": "MAE (degrees)",
+          "points": 10.0,
+          "bounds": [
+            116.87,
+            1620.4830645161292,
+            158.87,
+            1924.7330645161292
+          ]
+        },
+        {
+          "text": "15",
+          "points": 9.0,
+          "bounds": [
+            179.82833333333335,
+            1622.8529315297994,
+            227.45333333333335,
+            1658.8529315297994
+          ]
+        },
+        {
+          "text": "30",
+          "points": 9.0,
+          "bounds": [
+            179.82833333333335,
+            1714.3554911130714,
+            227.45333333333335,
+            1750.3554911130714
+          ]
+        },
+        {
+          "text": "45",
+          "points": 9.0,
+          "bounds": [
+            179.95333333333335,
+            1805.8580506963433,
+            227.45333333333335,
+            1841.8580506963433
+          ]
+        },
+        {
+          "text": "60",
+          "points": 9.0,
+          "bounds": [
+            179.70333333333335,
+            1897.3606102796152,
+            227.45333333333335,
+            1933.3606102796152
+          ]
+        },
+        {
+          "text": "A  Lab right knee\n(n=8–9 per view)",
+          "points": 10.0,
+          "bounds": [
+            373.345,
+            1942.6,
+            732.095,
+            2033.1999999999998
+          ]
+        },
+        {
+          "text": "Landmark filter",
+          "points": 10.0,
+          "bounds": [
+            1340.8024999999998,
+            1457.3494623655915,
+            1659.6774999999998,
+            1499.3494623655915
+          ]
+        },
+        {
+          "text": "Raw",
+          "points": 9.0,
+          "bounds": [
+            1191.6831818181818,
+            1553.4494623655914,
+            1270.4331818181818,
+            1589.4494623655914
+          ]
+        },
+        {
+          "text": "w7",
+          "points": 9.0,
+          "bounds": [
+            1383.2002272727273,
+            1553.4494623655914,
+            1437.8252272727273,
+            1589.4494623655914
+          ]
+        },
+        {
+          "text": "w11\nlocked",
+          "points": 9.0,
+          "bounds": [
+            1529.2797727272725,
+            1511.8494623655915,
+            1650.6547727272725,
+            1589.4494623655914
+          ]
+        },
+        {
+          "text": "w15",
+          "points": 9.0,
+          "bounds": [
+            1730.296818181818,
+            1553.4494623655914,
+            1808.546818181818,
+            1589.4494623655914
+          ]
+        },
+        {
+          "text": "MAE (degrees)",
+          "points": 10.0,
+          "bounds": [
+            1064.3899999999999,
+            1620.4830645161292,
+            1106.3899999999999,
+            1924.7330645161292
+          ]
+        },
+        {
+          "text": "15",
+          "points": 9.0,
+          "bounds": [
+            1127.3483333333331,
+            1598.430041945028,
+            1174.9733333333331,
+            1634.430041945028
+          ]
+        },
+        {
+          "text": "20",
+          "points": 9.0,
+          "bounds": [
+            1127.2233333333331,
+            1677.1047655626849,
+            1174.9733333333331,
+            1713.1047655626849
+          ]
+        },
+        {
+          "text": "25",
+          "points": 9.0,
+          "bounds": [
+            1127.3483333333331,
+            1755.779489180342,
+            1174.9733333333331,
+            1791.779489180342
+          ]
+        },
+        {
+          "text": "30",
+          "points": 9.0,
+          "bounds": [
+            1127.3483333333331,
+            1834.454212797999,
+            1174.9733333333331,
+            1870.454212797999
+          ]
+        },
+        {
+          "text": "B  Lab right hip proxy\n(n=8–9 per view)",
+          "points": 10.0,
+          "bounds": [
+            1276.2399999999998,
+            1942.6,
+            1724.2399999999998,
+            2033.1999999999998
+          ]
+        },
+        {
+          "text": "Landmark filter",
+          "points": 10.0,
+          "bounds": [
+            393.2825,
+            847.5413978494623,
+            712.1575,
+            889.5413978494623
+          ]
+        },
+        {
+          "text": "Raw",
+          "points": 9.0,
+          "bounds": [
+            244.16318181818184,
+            943.6413978494624,
+            322.91318181818184,
+            979.6413978494624
+          ]
+        },
+        {
+          "text": "w7",
+          "points": 9.0,
+          "bounds": [
+            435.6802272727273,
+            943.6413978494624,
+            490.3052272727273,
+            979.6413978494624
+          ]
+        },
+        {
+          "text": "w11\nlocked",
+          "points": 9.0,
+          "bounds": [
+            581.7597727272728,
+            902.0413978494623,
+            703.1347727272728,
+            979.6413978494624
+          ]
+        },
+        {
+          "text": "w15",
+          "points": 9.0,
+          "bounds": [
+            782.776818181818,
+            943.6413978494624,
+            861.026818181818,
+            979.6413978494624
+          ]
+        },
+        {
+          "text": "Peak-depth MAE\n(ratio)",
+          "points": 10.0,
+          "bounds": [
+            8.77000000000001,
+            993.2375,
+            99.37000000000002,
+            1332.3625
+          ]
+        },
+        {
+          "text": "0.040",
+          "points": 9.0,
+          "bounds": [
+            120.20333333333335,
+            1047.544159961411,
+            227.45333333333335,
+            1083.544159961411
+          ]
+        },
+        {
+          "text": "0.048",
+          "points": 9.0,
+          "bounds": [
+            120.20333333333335,
+            1133.9329203629727,
+            227.45333333333335,
+            1169.9329203629727
+          ]
+        },
+        {
+          "text": "0.056",
+          "points": 9.0,
+          "bounds": [
+            120.20333333333335,
+            1220.3216807645342,
+            227.45333333333335,
+            1256.3216807645342
+          ]
+        },
+        {
+          "text": "C  Lab squat depth\n(n=8–9 per view)",
+          "points": 10.0,
+          "bounds": [
+            355.345,
+            1332.791935483871,
+            750.095,
+            1423.3919354838708
+          ]
+        },
+        {
+          "text": "Landmark filter",
+          "points": 10.0,
+          "bounds": [
+            1340.8024999999998,
+            847.5413978494623,
+            1659.6774999999998,
+            889.5413978494623
+          ]
+        },
+        {
+          "text": "Raw",
+          "points": 9.0,
+          "bounds": [
+            1191.6831818181818,
+            943.6413978494624,
+            1270.4331818181818,
+            979.6413978494624
+          ]
+        },
+        {
+          "text": "w7",
+          "points": 9.0,
+          "bounds": [
+            1383.2002272727273,
+            943.6413978494624,
+            1437.8252272727273,
+            979.6413978494624
+          ]
+        },
+        {
+          "text": "w11\nlocked",
+          "points": 9.0,
+          "bounds": [
+            1529.2797727272725,
+            902.0413978494623,
+            1650.6547727272725,
+            979.6413978494624
+          ]
+        },
+        {
+          "text": "w15",
+          "points": 9.0,
+          "bounds": [
+            1730.296818181818,
+            943.6413978494624,
+            1808.546818181818,
+            979.6413978494624
+          ]
+        },
+        {
+          "text": "Peak ICC(A,1)",
+          "points": 10.0,
+          "bounds": [
+            1028.6399999999999,
+            1021.05,
+            1070.6399999999999,
+            1304.55
+          ]
+        },
+        {
+          "text": "0.85",
+          "points": 9.0,
+          "bounds": [
+            1091.5983333333331,
+            1062.5381503178758,
+            1174.9733333333331,
+            1098.5381503178758
+          ]
+        },
+        {
+          "text": "0.90",
+          "points": 9.0,
+          "bounds": [
+            1091.4733333333331,
+            1143.2632986301917,
+            1174.9733333333331,
+            1179.2632986301917
+          ]
+        },
+        {
+          "text": "0.95",
+          "points": 9.0,
+          "bounds": [
+            1091.5983333333331,
+            1223.9884469425078,
+            1174.9733333333331,
+            1259.9884469425078
+          ]
+        },
+        {
+          "text": "D  Student straight-on\n(n=20)",
+          "points": 10.0,
+          "bounds": [
+            1267.8649999999998,
+            1332.791935483871,
+            1732.6149999999998,
+            1423.3919354838708
+          ]
+        },
+        {
+          "text": "Landmark filter",
+          "points": 10.0,
+          "bounds": [
+            393.2825,
+            237.73333333333346,
+            712.1575,
+            279.73333333333346
+          ]
+        },
+        {
+          "text": "Raw",
+          "points": 9.0,
+          "bounds": [
+            244.16318181818184,
+            333.8333333333334,
+            322.91318181818184,
+            369.8333333333334
+          ]
+        },
+        {
+          "text": "w7",
+          "points": 9.0,
+          "bounds": [
+            435.6802272727273,
+            333.8333333333334,
+            490.3052272727273,
+            369.8333333333334
+          ]
+        },
+        {
+          "text": "w11\nlocked",
+          "points": 9.0,
+          "bounds": [
+            581.7597727272728,
+            292.23333333333346,
+            703.1347727272728,
+            369.8333333333334
+          ]
+        },
+        {
+          "text": "w15",
+          "points": 9.0,
+          "bounds": [
+            782.776818181818,
+            333.8333333333334,
+            861.026818181818,
+            369.8333333333334
+          ]
+        },
+        {
+          "text": "Peak ICC(A,1)",
+          "points": 10.0,
+          "bounds": [
+            57.12000000000001,
+            411.241935483871,
+            99.12000000000003,
+            694.741935483871
+          ]
+        },
+        {
+          "text": "0.968",
+          "points": 9.0,
+          "bounds": [
+            120.07833333333335,
+            456.2139640063615,
+            227.45333333333335,
+            492.2139640063615
+          ]
+        },
+        {
+          "text": "0.976",
+          "points": 9.0,
+          "bounds": [
+            119.95333333333335,
+            549.5907929419154,
+            227.45333333333335,
+            585.5907929419154
+          ]
+        },
+        {
+          "text": "0.984",
+          "points": 9.0,
+          "bounds": [
+            120.20333333333335,
+            642.9676218774694,
+            227.45333333333335,
+            678.9676218774694
+          ]
+        },
+        {
+          "text": "E  Student 45°\n(n=19)",
+          "points": 10.0,
+          "bounds": [
+            400.72,
+            722.9838709677418,
+            704.72,
+            813.5838709677419
+          ]
+        },
+        {
+          "text": "520",
+          "points": 9.0,
+          "bounds": [
+            1251.9780382775118,
+            645.3870967741935,
+            1323.4780382775118,
+            681.3870967741935
+          ]
+        },
+        {
+          "text": "527",
+          "points": 9.0,
+          "bounds": [
+            1393.590179425837,
+            648.6535923753665,
+            1465.215179425837,
+            684.6535923753665
+          ]
+        },
+        {
+          "text": "530",
+          "points": 9.0,
+          "bounds": [
+            1535.3898205741625,
+            650.0535190615835,
+            1606.7648205741625,
+            686.0535190615835
+          ]
+        },
+        {
+          "text": "532",
+          "points": 9.0,
+          "bounds": [
+            1677.0644617224877,
+            650.9868035190616,
+            1748.4394617224877,
+            686.9868035190616
+          ]
+        },
+        {
+          "text": "Landmark filter",
+          "points": 10.0,
+          "bounds": [
+            1340.8024999999998,
+            237.73333333333346,
+            1659.6774999999998,
+            279.73333333333346
+          ]
+        },
+        {
+          "text": "Raw",
+          "points": 9.0,
+          "bounds": [
+            1248.3530382775118,
+            333.8333333333334,
+            1327.1030382775118,
+            369.8333333333334
+          ]
+        },
+        {
+          "text": "w7",
+          "points": 9.0,
+          "bounds": [
+            1402.090179425837,
+            333.8333333333334,
+            1456.715179425837,
+            369.8333333333334
+          ]
+        },
+        {
+          "text": "w11\nlocked",
+          "points": 9.0,
+          "bounds": [
+            1510.3898205741625,
+            292.23333333333346,
+            1631.7648205741625,
+            369.8333333333334
+          ]
+        },
+        {
+          "text": "w15",
+          "points": 9.0,
+          "bounds": [
+            1673.6269617224877,
+            333.8333333333334,
+            1751.8769617224877,
+            369.8333333333334
+          ]
+        },
+        {
+          "text": "Accepted\nrepetitions",
+          "points": 10.0,
+          "bounds": [
+            991.9149999999998,
+            441.429435483871,
+            1082.5149999999999,
+            664.554435483871
+          ]
+        },
+        {
+          "text": "0",
+          "points": 9.0,
+          "bounds": [
+            1151.0983333333331,
+            377.0000000000001,
+            1174.9733333333331,
+            413.0000000000001
+          ]
+        },
+        {
+          "text": "200",
+          "points": 9.0,
+          "bounds": [
+            1103.3483333333331,
+            470.32844574780063,
+            1174.9733333333331,
+            506.32844574780063
+          ]
+        },
+        {
+          "text": "400",
+          "points": 9.0,
+          "bounds": [
+            1103.4733333333331,
+            563.6568914956011,
+            1174.9733333333331,
+            599.6568914956011
+          ]
+        },
+        {
+          "text": "600",
+          "points": 9.0,
+          "bounds": [
+            1103.3483333333331,
+            656.9853372434018,
+            1174.9733333333331,
+            692.9853372434018
+          ]
+        },
+        {
+          "text": "F  Student segmentation\nreplay",
+          "points": 10.0,
+          "bounds": [
+            1242.4899999999998,
+            722.9838709677418,
+            1757.9899999999998,
+            813.5838709677419
+          ]
+        },
+        {
+          "text": "Laboratory camera view",
+          "points": 9.0,
+          "bounds": [
+            761.6325,
+            2198.85,
+            1218.0075000000002,
+            2234.85
+          ]
+        },
+        {
+          "text": "−70° (n=9)",
+          "points": 9.0,
+          "bounds": [
+            585.6325,
+            2145.975,
+            803.8825,
+            2181.975
+          ]
+        },
+        {
+          "text": "−45° (n=8)",
+          "points": 9.0,
+          "bounds": [
+            585.6325,
+            2093.1,
+            803.5075,
+            2129.1
+          ]
+        },
+        {
+          "text": "0° (n=9)",
+          "points": 9.0,
+          "bounds": [
+            920.1325,
+            2145.975,
+            1083.0075000000002,
+            2181.975
+          ]
+        },
+        {
+          "text": "+45° (n=8)",
+          "points": 9.0,
+          "bounds": [
+            920.1325,
+            2093.1,
+            1138.1325000000002,
+            2129.1
+          ]
+        },
+        {
+          "text": "+70° (n=8)",
+          "points": 9.0,
+          "bounds": [
+            1254.3825000000002,
+            2145.975,
+            1472.7575000000002,
+            2181.975
+          ]
+        },
+        {
+          "text": "Student ICC outcome",
+          "points": 9.0,
+          "bounds": [
+            790.2575,
+            166.86,
+            1189.3825000000002,
+            202.86
+          ]
+        },
+        {
+          "text": "Right knee",
+          "points": 9.0,
+          "bounds": [
+            515.945,
+            113.98500000000001,
+            717.82,
+            149.985
+          ]
+        },
+        {
+          "text": "Left knee",
+          "points": 9.0,
+          "bounds": [
+            515.945,
+            61.110000000000014,
+            689.945,
+            97.11000000000001
+          ]
+        },
+        {
+          "text": "Right hip proxy",
+          "points": 9.0,
+          "bounds": [
+            834.07,
+            113.98500000000001,
+            1118.8200000000002,
+            149.985
+          ]
+        },
+        {
+          "text": "Left hip proxy",
+          "points": 9.0,
+          "bounds": [
+            834.07,
+            61.110000000000014,
+            1090.9450000000002,
+            97.11000000000001
+          ]
+        },
+        {
+          "text": "Trunk inclination",
+          "points": 9.0,
+          "bounds": [
+            1235.0700000000002,
+            113.98500000000001,
+            1542.4450000000002,
+            149.985
+          ]
+        },
+        {
+          "text": "Squat depth",
+          "points": 9.0,
+          "bounds": [
+            1235.0700000000002,
+            61.110000000000014,
+            1464.9450000000002,
+            97.11000000000001
+          ]
+        }
+      ]
+    },
+    "data_parity": {
+      "laboratory_points": 60,
+      "icc_points": 48,
+      "bars": 4,
+      "annotations": 4,
+      "atol": 1e-12,
+      "rtol": 0,
+      "maximum_absolute_difference": 0.0,
+      "passed": true
+    }
+  },
+  "implementation_sha256": {
+    "tools/secondary_analysis/assemble_publication_figures.py": "5e1a400346bf284a0b6937c6ee5cc0e711a81f85448a6c8ab47c93d1455f4d41",
+    "tools/secondary_analysis/test_publication_figure_assembly.py": "8265953fe52cdf330a7d9f8a1dc8f0ddb3111c8d182e68d90824847016b96410"
+  },
+  "verification": {
+    "copied_png_bytes_identical": true,
+    "retained_pngs_unchanged": true,
+    "pngs": 6,
+    "pytest": "deferred to v1.1.0 release verification"
+  }
+}

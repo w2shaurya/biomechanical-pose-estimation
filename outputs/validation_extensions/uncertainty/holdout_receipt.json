@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "stage": "holdout",
+  "files": {
+    "outputs/validation_extensions/uncertainty/loso_transfer_trials.json": "c91b99f639fdd96357074e5eadbb9bdfe6255c000e1f7f535c3ca243c2af8f2c",
+    "outputs/validation_extensions/uncertainty/loso_transfer_trials.csv": "a019ad2bb30d6137c18821f172c989e2c67ab306f18de0ec566ae83471c0e5e6",
+    "outputs/validation_extensions/uncertainty/loso_coefficients.json": "2282d7651748e91e0a0abbba309953b197ad3ab66f3c163ff92bf5b1de9ebce2",
+    "outputs/validation_extensions/uncertainty/loso_coefficients.csv": "e545e9a7f4f70f9b7a6c5854d954684e34ebbd7253d3e2e8bc362cde50c0b358",
+    "outputs/validation_extensions/uncertainty/loso_unavailable_folds.json": "4698489eaba4283a0b64008122fa31de949c81d891a83e76ee5a04ff46cec278",
+    "outputs/validation_extensions/uncertainty/loso_unavailable_folds.csv": "9ab8c11793cd003701da65703c359388c486a96837dbac4297a5bf89c55b9e95",
+    "outputs/validation_extensions/uncertainty/loso_transfer_summary.json": "1ae51bcf117caec5c80bed0ffd508d5b0b90d3e5e62501a7e025da083552c19f",
+    "outputs/validation_extensions/uncertainty/loso_transfer_summary.csv": "fd98dd70925cbd98f74d01f0608a2dc330853c2e983a61bf74ef05dd7c8cd15a",
+    "outputs/validation_extensions/uncertainty/loso_influence_folds.json": "bd93c22d7a8048efef723e8e748e97b2379f480027ddc153a5f5553af1124596",
+    "outputs/validation_extensions/uncertainty/loso_influence_folds.csv": "23168bd9bb905c49df359f386d5c6259209883bf740df1a8a2e3aeacab69e4db",
+    "outputs/validation_extensions/uncertainty/loso_influence_ranges.json": "b718c16dfae086ea286b9e29f2fc0eac122a0fc8603f3cf18cf125b54d3586cf",
+    "outputs/validation_extensions/uncertainty/loso_influence_ranges.csv": "557de57a2e34d48a3b13ec1d1630e797c7c317f09e21dcc4a467e7d195e9cc6b",
+    "outputs/validation_extensions/uncertainty/subject8_azimuth_sensitivity.json": "5d64f3abc5590ef6af2ce56860c708165ac32f7496ceb09bd67a3ae86f7a262b",
+    "outputs/validation_extensions/uncertainty/subject8_overall.json": "a1050b16d1213f19cb48c98137e4bc85a21f715231db2846f43c308f53a3c9b9",
+    "outputs/validation_extensions/uncertainty/subject8_overall.csv": "714d390597327feacceac350e684d8da0910b85cd18e7cb543f509b8a22c6396",
+    "outputs/validation_extensions/uncertainty/subject8_views.json": "b6854d204c7560341bc50439119db6c56bc9a5f3804bb8d87e7238b161cc3367",
+    "outputs/validation_extensions/uncertainty/subject8_views.csv": "96330a148429a4fce82211ea2a669b0c1aadd34310745f1380a54844521c23c8",
+    "outputs/validation_extensions/uncertainty/subject8_paired.json": "a5dfed55b679237305f879f5fa3f197df773b9977483ed7cf979a6f9be9840f1",
+    "outputs/validation_extensions/uncertainty/subject8_paired.csv": "34b472e8ff3f4c881a14eebd167378a02b8b76d45be7cb566e3eee3969e0aa21",
+    "outputs/validation_extensions/uncertainty/subject8_paired_values.json": "e6064b6a86a63d144717bea1cb7e5718aaf706fde580c24b46f418a677e3c5a9",
+    "outputs/validation_extensions/uncertainty/subject8_paired_values.csv": "86ce52e221f2c808481a0e521207d42b0304ac2ab3f392814fd9e39e3609c322"
+  },
+  "statistical_core_sha256": "75b8abe67cde4540bf063e2f48d2aec8bbb0b4c3bcafcd27ff3434496e88908b",
+  "implementation_sha256": {
+    "tools/secondary_analysis/analyze_uncertainty_holdout.py": "8dd30e81dc7c778f78cec3249661525f1bed83b6774ccc268a3fd00c0d73174d",
+    "tools/secondary_analysis/test_uncertainty_holdout.py": "97be937b4d5360a1330ff6c4096d9037a06fb302406d781398e5458adfec3cd4"
+  }
+}

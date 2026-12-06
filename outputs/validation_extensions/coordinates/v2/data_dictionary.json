@@ -1,0 +1,18 @@
+{
+  "protocol_id": "coordinate_representation_v2",
+  "coordinate_units": {
+    "image": "xW,yH,zW pixels; 2D omits z",
+    "world": "metres",
+    "laboratory": "millimetres"
+  },
+  "angular_units": "degrees",
+  "knee": "same-side HJC/hip-knee-ankle included angle; straight knee 180 degrees",
+  "geometric_hip_proxy": "180 minus shoulder-hip-knee included angle; not anatomical hip joint rotation",
+  "trunk": "unsigned shoulder-minus-hip inclination from camera up; orthographic vector reference is not pinhole projection",
+  "error_sign": "MediaPipe minus laboratory reference",
+  "weighting": "mean of five camera-specific participant means",
+  "missingness": "NaN rows preserved; missing frozen scoring evidence blocks rather than shrinking windows",
+  "world_trunk": "withheld without independently established axis registration",
+  "nominal_view_exception": "subject8 physical optical order reversed; original nominal labels retained",
+  "public_replay": "required outputs dependencies only; diagnostic provenance and raw extraction inputs optional for numerical replay"
+}

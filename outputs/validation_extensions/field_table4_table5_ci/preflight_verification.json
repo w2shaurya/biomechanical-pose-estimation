@@ -1,0 +1,26 @@
+{
+  "component": {
+    "phase": "component",
+    "tests_run": 62,
+    "successes": 62,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "public_numerical": false,
+    "historical_diagnostics_and_raw_reads_blocked": false,
+    "seconds": 76.05506259994581
+  },
+  "addendum": {
+    "phase": "preflight",
+    "tests_run": 52,
+    "successes": 52,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "public_numerical": false,
+    "historical_diagnostics_and_raw_reads_blocked": false,
+    "seconds": 9.143860999960452
+  }
+}

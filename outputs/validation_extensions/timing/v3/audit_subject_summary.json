@@ -1,0 +1,581 @@
+{
+  "schema_version": 3,
+  "subjects": [
+    {
+      "subject": "subject2",
+      "pair_count": 5,
+      "verified_pair_count": 5,
+      "original_offset_range_seconds": [
+        -1.3699999999999994,
+        0.06000000000000183
+      ],
+      "original_offset_span_seconds": 1.4300000000000013,
+      "audited_offset_range_seconds": [
+        0.0500000000000016,
+        0.15000000000000213
+      ],
+      "audited_offset_span_seconds": 0.10000000000000053,
+      "original_overlap_total": 468,
+      "fitting_support_total": 560,
+      "fixed_support_overlap_total": 560,
+      "matched_cycle_count": 25,
+      "maximum_matched_bottom_residual_seconds": 0.053333333333334565,
+      "maximum_matched_upright_gap_seconds": 0.0,
+      "following_plateau_truncated_count": 1,
+      "preceding_plateau_truncated_count": 0,
+      "strict_precision_pair_count": 5,
+      "strict_precision_cycle_failure_count": 0
+    },
+    {
+      "subject": "subject3",
+      "pair_count": 5,
+      "verified_pair_count": 5,
+      "original_offset_range_seconds": [
+        0.2500000000000018,
+        0.4800000000000022
+      ],
+      "original_offset_span_seconds": 0.23000000000000043,
+      "audited_offset_range_seconds": [
+        0.280000000000002,
+        0.4700000000000024
+      ],
+      "audited_offset_span_seconds": 0.1900000000000004,
+      "original_overlap_total": 1050,
+      "fitting_support_total": 900,
+      "fixed_support_overlap_total": 900,
+      "matched_cycle_count": 25,
+      "maximum_matched_bottom_residual_seconds": 0.08000000000000362,
+      "maximum_matched_upright_gap_seconds": 0.0,
+      "following_plateau_truncated_count": 0,
+      "preceding_plateau_truncated_count": 3,
+      "strict_precision_pair_count": 5,
+      "strict_precision_cycle_failure_count": 0
+    },
+    {
+      "subject": "subject4",
+      "pair_count": 5,
+      "verified_pair_count": 5,
+      "original_offset_range_seconds": [
+        0.04000000000000181,
+        0.20000000000000195
+      ],
+      "original_offset_span_seconds": 0.16000000000000014,
+      "audited_offset_range_seconds": [
+        0.010000000000001563,
+        0.1700000000000017
+      ],
+      "audited_offset_span_seconds": 0.16000000000000014,
+      "original_overlap_total": 1200,
+      "fitting_support_total": 1050,
+      "fixed_support_overlap_total": 1050,
+      "matched_cycle_count": 25,
+      "maximum_matched_bottom_residual_seconds": 0.14333333333333442,
+      "maximum_matched_upright_gap_seconds": 0.0,
+      "following_plateau_truncated_count": 0,
+      "preceding_plateau_truncated_count": 0,
+      "strict_precision_pair_count": 3,
+      "strict_precision_cycle_failure_count": 3
+    },
+    {
+      "subject": "subject5",
+      "pair_count": 5,
+      "verified_pair_count": 5,
+      "original_offset_range_seconds": [
+        0.07000000000000206,
+        0.16000000000000192
+      ],
+      "original_offset_span_seconds": 0.08999999999999986,
+      "audited_offset_range_seconds": [
+        0.08000000000000185,
+        0.15000000000000213
+      ],
+      "audited_offset_span_seconds": 0.07000000000000028,
+      "original_overlap_total": 1450,
+      "fitting_support_total": 1300,
+      "fixed_support_overlap_total": 1300,
+      "matched_cycle_count": 30,
+      "maximum_matched_bottom_residual_seconds": 0.19000000000000172,
+      "maximum_matched_upright_gap_seconds": 0.0,
+      "following_plateau_truncated_count": 0,
+      "preceding_plateau_truncated_count": 0,
+      "strict_precision_pair_count": 3,
+      "strict_precision_cycle_failure_count": 2
+    },
+    {
+      "subject": "subject7",
+      "pair_count": 5,
+      "verified_pair_count": 0,
+      "original_offset_range_seconds": [
+        -0.14999999999999836,
+        0.0500000000000016
+      ],
+      "original_offset_span_seconds": 0.19999999999999996,
+      "audited_offset_range_seconds": [
+        -0.16999999999999837,
+        0.020000000000001794
+      ],
+      "audited_offset_span_seconds": 0.19000000000000017,
+      "original_overlap_total": 1133,
+      "fitting_support_total": 1005,
+      "fixed_support_overlap_total": 1005,
+      "matched_cycle_count": 24,
+      "maximum_matched_bottom_residual_seconds": 0.24666666666666792,
+      "maximum_matched_upright_gap_seconds": 0.0,
+      "following_plateau_truncated_count": 0,
+      "preceding_plateau_truncated_count": 0,
+      "strict_precision_pair_count": 1,
+      "strict_precision_cycle_failure_count": 8
+    },
+    {
+      "subject": "subject8",
+      "pair_count": 5,
+      "verified_pair_count": 5,
+      "original_offset_range_seconds": [
+        -0.12999999999999834,
+        0.030000000000002025
+      ],
+      "original_offset_span_seconds": 0.16000000000000036,
+      "audited_offset_range_seconds": [
+        -0.11999999999999833,
+        0.04000000000000181
+      ],
+      "audited_offset_span_seconds": 0.16000000000000014,
+      "original_overlap_total": 1168,
+      "fitting_support_total": 1035,
+      "fixed_support_overlap_total": 1035,
+      "matched_cycle_count": 25,
+      "maximum_matched_bottom_residual_seconds": 0.10333333333333528,
+      "maximum_matched_upright_gap_seconds": 0.0,
+      "following_plateau_truncated_count": 0,
+      "preceding_plateau_truncated_count": 0,
+      "strict_precision_pair_count": 4,
+      "strict_precision_cycle_failure_count": 1
+    },
+    {
+      "subject": "subject9",
+      "pair_count": 5,
+      "verified_pair_count": 5,
+      "original_offset_range_seconds": [
+        -0.11999999999999833,
+        0.06000000000000183
+      ],
+      "original_offset_span_seconds": 0.18000000000000016,
+      "audited_offset_range_seconds": [
+        -0.11999999999999833,
+        0.030000000000002025
+      ],
+      "audited_offset_span_seconds": 0.15000000000000036,
+      "original_overlap_total": 1154,
+      "fitting_support_total": 1020,
+      "fixed_support_overlap_total": 1020,
+      "matched_cycle_count": 25,
+      "maximum_matched_bottom_residual_seconds": 0.060000000000002274,
+      "maximum_matched_upright_gap_seconds": 0.0,
+      "following_plateau_truncated_count": 0,
+      "preceding_plateau_truncated_count": 0,
+      "strict_precision_pair_count": 5,
+      "strict_precision_cycle_failure_count": 0
+    },
+    {
+      "subject": "subject10",
+      "pair_count": 5,
+      "verified_pair_count": 5,
+      "original_offset_range_seconds": [
+        -0.06999999999999829,
+        0.020000000000001794
+      ],
+      "original_offset_span_seconds": 0.09000000000000008,
+      "audited_offset_range_seconds": [
+        -0.09999999999999831,
+        1.7763568394002505e-15
+      ],
+      "audited_offset_span_seconds": 0.10000000000000009,
+      "original_overlap_total": 1142,
+      "fitting_support_total": 1010,
+      "fixed_support_overlap_total": 1010,
+      "matched_cycle_count": 25,
+      "maximum_matched_bottom_residual_seconds": 0.0799999999999983,
+      "maximum_matched_upright_gap_seconds": 0.0,
+      "following_plateau_truncated_count": 0,
+      "preceding_plateau_truncated_count": 0,
+      "strict_precision_pair_count": 5,
+      "strict_precision_cycle_failure_count": 0
+    },
+    {
+      "subject": "subject11",
+      "pair_count": 5,
+      "verified_pair_count": 5,
+      "original_offset_range_seconds": [
+        0.010000000000001563,
+        0.1700000000000017
+      ],
+      "original_offset_span_seconds": 0.16000000000000014,
+      "audited_offset_range_seconds": [
+        0.06000000000000183,
+        0.1400000000000019
+      ],
+      "audited_offset_span_seconds": 0.08000000000000007,
+      "original_overlap_total": 1200,
+      "fitting_support_total": 1050,
+      "fixed_support_overlap_total": 1050,
+      "matched_cycle_count": 25,
+      "maximum_matched_bottom_residual_seconds": 0.04333333333333522,
+      "maximum_matched_upright_gap_seconds": 0.0,
+      "following_plateau_truncated_count": 0,
+      "preceding_plateau_truncated_count": 1,
+      "strict_precision_pair_count": 5,
+      "strict_precision_cycle_failure_count": 0
+    }
+  ],
+  "original_overlap_total": 9965,
+  "fitting_support_total": 8930,
+  "fixed_support_overlap_total": 8930,
+  "original_partial_overlap_pair_count": 3,
+  "full_fixed_support_pair_count": 45,
+  "non_verified_pairs": [
+    {
+      "subject": "subject7",
+      "camera": "Cam0",
+      "reasons": [
+        "five_view_quantitative_consistency_gate_failed"
+      ],
+      "independent_correlation": 0.9991715959556554,
+      "nearest_unmatched_events": [],
+      "visual_review": {
+        "camera": "Cam0",
+        "status": "pass",
+        "notes": "All five fresh cycle sheets inspected; no ordinal-cycle slip is visible. Numerical gates, including Cam2 Cycle 3 failure, remain binding.",
+        "cycles": [
+          {
+            "lab_cycle_id": 1,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_01"
+            ],
+            "notes": "Inspected new v3 cycle 1: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 2,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_02"
+            ],
+            "notes": "Inspected new v3 cycle 2: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 3,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_03"
+            ],
+            "notes": "Inspected new v3 cycle 3: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 4,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_04"
+            ],
+            "notes": "Inspected new v3 cycle 4: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 5,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_05"
+            ],
+            "notes": "Inspected new v3 cycle 5: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          }
+        ]
+      }
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam1",
+      "reasons": [
+        "five_view_quantitative_consistency_gate_failed"
+      ],
+      "independent_correlation": 0.997983942269247,
+      "nearest_unmatched_events": [],
+      "visual_review": {
+        "camera": "Cam1",
+        "status": "pass",
+        "notes": "All five fresh cycle sheets inspected; no ordinal-cycle slip is visible. Numerical gates, including Cam2 Cycle 3 failure, remain binding.",
+        "cycles": [
+          {
+            "lab_cycle_id": 1,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_01"
+            ],
+            "notes": "Inspected new v3 cycle 1: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 2,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_02"
+            ],
+            "notes": "Inspected new v3 cycle 2: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 3,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_03"
+            ],
+            "notes": "Inspected new v3 cycle 3: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 4,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_04"
+            ],
+            "notes": "Inspected new v3 cycle 4: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 5,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_05"
+            ],
+            "notes": "Inspected new v3 cycle 5: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          }
+        ]
+      }
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam2",
+      "reasons": [
+        "video_cycle_3: no_matching_lab_cycle",
+        "video_cycle_3: bottom_residual_exceeds_0.25_s",
+        "unmatched_complete_laboratory_cycles",
+        "five_view_quantitative_consistency_gate_failed"
+      ],
+      "independent_correlation": 0.9983647956088822,
+      "nearest_unmatched_events": [
+        {
+          "video_cycle_id": 3,
+          "video_bottom_time": 6.95,
+          "video_upright_interval": [
+            4.8,
+            5.866666666666666
+          ],
+          "unique_match": false,
+          "candidate_match_count": 0,
+          "nearest_or_matched": {
+            "lab_cycle_id": 3,
+            "bottom_residual_seconds": 0.3600000000000021,
+            "strict_0_10s_precision": false,
+            "preceding_plateau_truncated_at_boundary": false,
+            "lab_bottom_time": 6.42,
+            "shifted_video_bottom_time": 6.780000000000002,
+            "upright_interval_gap_seconds": 0.0,
+            "following_interval_gap_seconds": 0.0,
+            "original_video_preceding": [
+              4.8,
+              5.866666666666666
+            ],
+            "original_lab_preceding": [
+              4.64,
+              5.71
+            ],
+            "original_video_following": [
+              7.466666666666667,
+              8.416666666666666
+            ],
+            "original_lab_following": [
+              7.3,
+              8.23
+            ],
+            "clipped_video_preceding": [
+              4.630000000000002,
+              5.696666666666668
+            ],
+            "clipped_lab_preceding": [
+              4.64,
+              5.71
+            ],
+            "clipped_video_following": [
+              7.296666666666669,
+              8.246666666666668
+            ],
+            "clipped_lab_following": [
+              7.3,
+              8.23
+            ],
+            "preceding_plateau_clipped_at_boundary": false,
+            "following_plateau_clipped_at_boundary": false,
+            "following_plateau_truncated_at_boundary": false,
+            "following_check": "passed",
+            "failure_reasons": [
+              "bottom_residual_exceeds_0.25_s"
+            ],
+            "passes": false
+          }
+        }
+      ],
+      "visual_review": {
+        "camera": "Cam2",
+        "status": "pass",
+        "notes": "All five fresh cycle sheets inspected; no ordinal-cycle slip is visible. Numerical gates, including Cam2 Cycle 3 failure, remain binding.",
+        "cycles": [
+          {
+            "lab_cycle_id": 1,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_01"
+            ],
+            "notes": "Inspected new v3 cycle 1: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 2,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_02"
+            ],
+            "notes": "Inspected new v3 cycle 2: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 3,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_03"
+            ],
+            "notes": "Inspected new v3 cycle 3: physical repetition identity and standing-to-squat-to-recovery order agree across all five views. The same third physical squat is visible, but its detected video-height minimum occurs 0.3600000000000021 s after the laboratory minimum. This visual identity decision does not waive the failed 0.25 s Tier 1 point-to-point rule."
+          },
+          {
+            "lab_cycle_id": 4,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_04"
+            ],
+            "notes": "Inspected new v3 cycle 4: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 5,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_05"
+            ],
+            "notes": "Inspected new v3 cycle 5: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          }
+        ]
+      }
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam3",
+      "reasons": [
+        "five_view_quantitative_consistency_gate_failed"
+      ],
+      "independent_correlation": 0.997574228981675,
+      "nearest_unmatched_events": [],
+      "visual_review": {
+        "camera": "Cam3",
+        "status": "pass",
+        "notes": "All five fresh cycle sheets inspected; no ordinal-cycle slip is visible. Numerical gates, including Cam2 Cycle 3 failure, remain binding.",
+        "cycles": [
+          {
+            "lab_cycle_id": 1,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_01"
+            ],
+            "notes": "Inspected new v3 cycle 1: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 2,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_02"
+            ],
+            "notes": "Inspected new v3 cycle 2: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 3,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_03"
+            ],
+            "notes": "Inspected new v3 cycle 3: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 4,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_04"
+            ],
+            "notes": "Inspected new v3 cycle 4: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 5,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_05"
+            ],
+            "notes": "Inspected new v3 cycle 5: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          }
+        ]
+      }
+    },
+    {
+      "subject": "subject7",
+      "camera": "Cam4",
+      "reasons": [
+        "five_view_quantitative_consistency_gate_failed"
+      ],
+      "independent_correlation": 0.9970515232088308,
+      "nearest_unmatched_events": [],
+      "visual_review": {
+        "camera": "Cam4",
+        "status": "pass",
+        "notes": "All five fresh cycle sheets inspected; no ordinal-cycle slip is visible. Numerical gates, including Cam2 Cycle 3 failure, remain binding.",
+        "cycles": [
+          {
+            "lab_cycle_id": 1,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_01"
+            ],
+            "notes": "Inspected new v3 cycle 1: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 2,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_02"
+            ],
+            "notes": "Inspected new v3 cycle 2: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 3,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_03"
+            ],
+            "notes": "Inspected new v3 cycle 3: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 4,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_04"
+            ],
+            "notes": "Inspected new v3 cycle 4: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          },
+          {
+            "lab_cycle_id": 5,
+            "status": "pass",
+            "evidence_ids": [
+              "subject7_cycle_05"
+            ],
+            "notes": "Inspected new v3 cycle 5: physical repetition identity and standing-to-squat-to-recovery order agree across all five views."
+          }
+        ]
+      }
+    }
+  ]
+}

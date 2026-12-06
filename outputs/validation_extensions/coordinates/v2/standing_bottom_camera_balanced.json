@@ -1,0 +1,134 @@
+{
+  "rows": [
+    {
+      "measurement": "left_hip",
+      "method": "image_2d_plane",
+      "weighting": "equal mean of five camera means; each camera mean uses participant repetition-mean anchor errors",
+      "standing_bias": -13.37131949612025,
+      "bottom_bias": -28.48258879465457,
+      "repetition_view_windows": 131,
+      "error_convention": "MediaPipe minus laboratory; knee is included angle, hip is geometric flexion proxy"
+    },
+    {
+      "measurement": "left_hip",
+      "method": "image_3d_scaled",
+      "weighting": "equal mean of five camera means; each camera mean uses participant repetition-mean anchor errors",
+      "standing_bias": 17.396775221416174,
+      "bottom_bias": 23.71139841731811,
+      "repetition_view_windows": 131,
+      "error_convention": "MediaPipe minus laboratory; knee is included angle, hip is geometric flexion proxy"
+    },
+    {
+      "measurement": "left_hip",
+      "method": "world_3d_metric",
+      "weighting": "equal mean of five camera means; each camera mean uses participant repetition-mean anchor errors",
+      "standing_bias": -2.7802403453473112,
+      "bottom_bias": -6.959367201810588,
+      "repetition_view_windows": 131,
+      "error_convention": "MediaPipe minus laboratory; knee is included angle, hip is geometric flexion proxy"
+    },
+    {
+      "measurement": "left_knee",
+      "method": "image_2d_plane",
+      "weighting": "equal mean of five camera means; each camera mean uses participant repetition-mean anchor errors",
+      "standing_bias": 7.155853510684895,
+      "bottom_bias": 28.896714269454613,
+      "repetition_view_windows": 131,
+      "error_convention": "MediaPipe minus laboratory; knee is included angle, hip is geometric flexion proxy"
+    },
+    {
+      "measurement": "left_knee",
+      "method": "image_3d_scaled",
+      "weighting": "equal mean of five camera means; each camera mean uses participant repetition-mean anchor errors",
+      "standing_bias": -20.45162158066686,
+      "bottom_bias": -27.83476918957576,
+      "repetition_view_windows": 131,
+      "error_convention": "MediaPipe minus laboratory; knee is included angle, hip is geometric flexion proxy"
+    },
+    {
+      "measurement": "left_knee",
+      "method": "world_3d_metric",
+      "weighting": "equal mean of five camera means; each camera mean uses participant repetition-mean anchor errors",
+      "standing_bias": -9.559140911410307,
+      "bottom_bias": 8.681077471218043,
+      "repetition_view_windows": 131,
+      "error_convention": "MediaPipe minus laboratory; knee is included angle, hip is geometric flexion proxy"
+    },
+    {
+      "measurement": "right_hip",
+      "method": "image_2d_plane",
+      "weighting": "equal mean of five camera means; each camera mean uses participant repetition-mean anchor errors",
+      "standing_bias": -11.836821857299444,
+      "bottom_bias": -30.540542427319718,
+      "repetition_view_windows": 131,
+      "error_convention": "MediaPipe minus laboratory; knee is included angle, hip is geometric flexion proxy"
+    },
+    {
+      "measurement": "right_hip",
+      "method": "image_3d_scaled",
+      "weighting": "equal mean of five camera means; each camera mean uses participant repetition-mean anchor errors",
+      "standing_bias": 11.27278650615465,
+      "bottom_bias": 26.62329341733165,
+      "repetition_view_windows": 131,
+      "error_convention": "MediaPipe minus laboratory; knee is included angle, hip is geometric flexion proxy"
+    },
+    {
+      "measurement": "right_hip",
+      "method": "world_3d_metric",
+      "weighting": "equal mean of five camera means; each camera mean uses participant repetition-mean anchor errors",
+      "standing_bias": -7.658336048086179,
+      "bottom_bias": -8.065415837250919,
+      "repetition_view_windows": 131,
+      "error_convention": "MediaPipe minus laboratory; knee is included angle, hip is geometric flexion proxy"
+    },
+    {
+      "measurement": "right_knee",
+      "method": "image_2d_plane",
+      "weighting": "equal mean of five camera means; each camera mean uses participant repetition-mean anchor errors",
+      "standing_bias": 6.883075579832877,
+      "bottom_bias": 27.84529906632423,
+      "repetition_view_windows": 131,
+      "error_convention": "MediaPipe minus laboratory; knee is included angle, hip is geometric flexion proxy"
+    },
+    {
+      "measurement": "right_knee",
+      "method": "image_3d_scaled",
+      "weighting": "equal mean of five camera means; each camera mean uses participant repetition-mean anchor errors",
+      "standing_bias": -23.973441944236278,
+      "bottom_bias": -33.78957371408143,
+      "repetition_view_windows": 131,
+      "error_convention": "MediaPipe minus laboratory; knee is included angle, hip is geometric flexion proxy"
+    },
+    {
+      "measurement": "right_knee",
+      "method": "world_3d_metric",
+      "weighting": "equal mean of five camera means; each camera mean uses participant repetition-mean anchor errors",
+      "standing_bias": -7.013264711955733,
+      "bottom_bias": 0.562705948053169,
+      "repetition_view_windows": 131,
+      "error_convention": "MediaPipe minus laboratory; knee is included angle, hip is geometric flexion proxy"
+    },
+    {
+      "measurement": "trunk_inclination",
+      "method": "original_2d_vs_3d",
+      "weighting": "equal mean of five camera means; each camera mean uses participant repetition-mean anchor errors",
+      "standing_bias": -1.63750685931628,
+      "bottom_bias": -12.19901293349439,
+      "repetition_view_windows": 131,
+      "error_convention": "MediaPipe minus laboratory; knee is included angle, hip is geometric flexion proxy"
+    },
+    {
+      "measurement": "trunk_inclination",
+      "method": "orthographic_camera_plane",
+      "weighting": "equal mean of five camera means; each camera mean uses participant repetition-mean anchor errors",
+      "standing_bias": -0.306543907550588,
+      "bottom_bias": 1.9166570904619409,
+      "repetition_view_windows": 131,
+      "error_convention": "MediaPipe minus laboratory; knee is included angle, hip is geometric flexion proxy"
+    }
+  ],
+  "public_dependencies": {
+    "outputs/validation_extensions/coordinates/v2/protocol.json": "51e4957ec6bf8221196ec66d1feffb3c6cc3dfa33b559a54c525dd13c15aefb4"
+  },
+  "optional_local_provenance": {}
+}

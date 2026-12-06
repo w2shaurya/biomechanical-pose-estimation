@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "stage": "prepare",
+  "files": {
+    "outputs/validation_extensions/uncertainty/protocol.json": "e462c93e25a75b518a8ca8207dc5670bc18e3f19df377eacaa03f48ae9566140",
+    "outputs/validation_extensions/uncertainty/input_inventory.json": "d8d76fd0c5dcbbc6d3ce5079decb8931571c53f481d5de28c20931ff7a5c582d",
+    "outputs/validation_extensions/uncertainty/baseline_parity.json": "02b8c59d46fcd95b26f6918059a518882c42a207f80bbaee8f0d3a84e3aa5005",
+    "outputs/validation_extensions/uncertainty/frozen_42_manifest.json": "805b1af6100b5f4b0d1fda0df04c43b6a310c5e7662abbb28fbd6c0802920e02"
+  },
+  "statistical_core_sha256": "75b8abe67cde4540bf063e2f48d2aec8bbb0b4c3bcafcd27ff3434496e88908b",
+  "implementation_sha256": {
+    "tools/secondary_analysis/analyze_uncertainty_holdout.py": "8dd30e81dc7c778f78cec3249661525f1bed83b6774ccc268a3fd00c0d73174d",
+    "tools/secondary_analysis/test_uncertainty_holdout.py": "97be937b4d5360a1330ff6c4096d9037a06fb302406d781398e5458adfec3cd4"
+  }
+}

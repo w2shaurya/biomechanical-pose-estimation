@@ -1,0 +1,78 @@
+{
+  "schema_version": 3,
+  "kind": "non_methodological_overlap_denominator_erratum",
+  "timing_handoff_sha256": "8b2ddcd77fe5b07d61ffaf0d07e1660ab3e7eb6ee8ac683d55ab8c385303afab",
+  "subjects": [
+    {
+      "subject": "subject2",
+      "original_overlap": 468,
+      "original_total": 710,
+      "interior_overlap": 560,
+      "interior_total": 560
+    },
+    {
+      "subject": "subject3",
+      "original_overlap": 1050,
+      "original_total": 1050,
+      "interior_overlap": 900,
+      "interior_total": 900
+    },
+    {
+      "subject": "subject4",
+      "original_overlap": 1200,
+      "original_total": 1200,
+      "interior_overlap": 1050,
+      "interior_total": 1050
+    },
+    {
+      "subject": "subject5",
+      "original_overlap": 1450,
+      "original_total": 1450,
+      "interior_overlap": 1300,
+      "interior_total": 1300
+    },
+    {
+      "subject": "subject7",
+      "original_overlap": 1133,
+      "original_total": 1155,
+      "interior_overlap": 1005,
+      "interior_total": 1005
+    },
+    {
+      "subject": "subject8",
+      "original_overlap": 1168,
+      "original_total": 1185,
+      "interior_overlap": 1035,
+      "interior_total": 1035
+    },
+    {
+      "subject": "subject9",
+      "original_overlap": 1154,
+      "original_total": 1170,
+      "interior_overlap": 1020,
+      "interior_total": 1020
+    },
+    {
+      "subject": "subject10",
+      "original_overlap": 1142,
+      "original_total": 1160,
+      "interior_overlap": 1010,
+      "interior_total": 1010
+    },
+    {
+      "subject": "subject11",
+      "original_overlap": 1200,
+      "original_total": 1200,
+      "interior_overlap": 1050,
+      "interior_total": 1050
+    }
+  ],
+  "original_overlap_total": 9965,
+  "original_fitting_total": 10280,
+  "original_partial_overlap_pair_count": 17,
+  "interior_overlap_total": 8930,
+  "interior_fitting_total": 8930,
+  "superseded_summary_field": "audit_subject_summary.json and timing_handoff.json.audit_summary.original_partial_overlap_pair_count",
+  "superseded_value": 3,
+  "explanation": "The sealed summary compares original overlap counts against the shorter interior fitting totals. Interpret historical partial overlap only against original_fitting_total; this sidecar corrects that descriptive counter without modifying sealed bytes. Per-pair data, fitted offsets, event matches, Tier 1/Tier 2 decisions and withheld rescoring are unaffected."
+}

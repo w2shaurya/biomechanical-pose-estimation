@@ -1,0 +1,54 @@
+{
+  "subject": "subject8",
+  "camera": "Cam0",
+  "view_angle_degrees": -70,
+  "extraction_parity": {
+    "saved_frames": 790,
+    "fresh_frames": 790,
+    "frame_count_agreement": true,
+    "frame_ids_equal": true,
+    "timestamp_maximum_difference": 1.7763568394002505e-15,
+    "dimensions_equal": true,
+    "pose_detected_equal": true,
+    "NaN_mask_agreement": true,
+    "NaN_mask_agreement_fraction": 1.0,
+    "compared_NaN_mask_cells": 104280,
+    "coordinates_xyz": {
+      "count": 78210,
+      "maximum_absolute_difference": 1.1102230246251565e-16,
+      "median_absolute_difference": 0.0
+    },
+    "visibility": {
+      "count": 26070,
+      "maximum_absolute_difference": 1.1102230246251565e-16,
+      "median_absolute_difference": 0.0
+    },
+    "passed": true,
+    "reasons": [],
+    "absolute_tolerance": 1e-06,
+    "compared_landmarks": 33
+  },
+  "decoder": {
+    "decoded_frame_count": 790,
+    "reported_frame_count": 792,
+    "fps": 60.0,
+    "orientation_metadata_degrees": 0,
+    "manual_rotation": false,
+    "decoded_dimensions": [
+      [
+        720,
+        1280
+      ]
+    ],
+    "video_sha256": "8aae2830c6c9b2177ddf62ce36114c5ba9aa889314d301c72022a2bb9f555112",
+    "one_uninterrupted_pass": true,
+    "selected_frame_ids": {}
+  },
+  "retained_frozen_pair": true,
+  "numerical_files": {
+    "outputs/validation_extensions/coordinates/v2/fresh_image_landmarks/subject8/Cam0.csv": "eb79cfc2912bcfa56bce6cd54a508ef952a28dec5e599bf330f3a80f74697bad",
+    "outputs/validation_extensions/coordinates/v2/world_landmarks/subject8/Cam0/pose_world_landmarks.csv": "3c2899c8aa6dca164a0f6a79fd28250dd9398b85da67bbe9f1026dda68bd864a",
+    "outputs/validation_extensions/coordinates/v2/world_landmarks/subject8/Cam0/pose_world_landmarks_smoothed.csv": "5d23518fe9b94b44c67620fbdd3c1363990ca601d11f43c383c24d47a2b49cb3"
+  },
+  "optional_local_provenance": {}
+}

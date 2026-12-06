@@ -1,0 +1,11 @@
+{
+  "phase": "component",
+  "public_numerical": false,
+  "tests_run": 62,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "seconds": 26.31885390006937,
+  "historical_diagnostics_and_raw_reads_blocked": false
+}
